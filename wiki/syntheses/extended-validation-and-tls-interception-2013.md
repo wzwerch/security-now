@@ -24,7 +24,7 @@ EV behavior and enterprise interception.
 
 # Related
 
-* [Extended validation certificates](../concepts/extended-validation-certificates.md)
+* [Extended validation certificates](../concepts/ev-certificates.md)
 
 # Citations
 

@@ -5,10 +5,10 @@ description: "US signals intelligence agency; source of leaked exploits and the 
 aliases: ["National Security Agency"]
 entity_type: organization
 tags: [government, intelligence, security-now, surveillance]
-timestamp: 2026-11-15T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0912.md, ../sources/sn-0705.md, ../sources/sn-0709.md, ../sources/sn-0609.md, ../sources/sn-0612.md, ../sources/sn-0613.md, ../sources/sn-0614.md, ../sources/sn-0617.md, ../sources/sn-0618.md, ../sources/sn-0626.md, ../sources/sn-0644.md, ../sources/sn-0649.md, ../sources/sn-0656.md, ../sources/sn-0503.md, ../sources/sn-0507.md, ../sources/sn-0509.md, ../sources/sn-0511.md, ../sources/sn-0529.md, ../sources/sn-0531.md, ../sources/sn-0539.md, ../sources/sn-0405.md, ../sources/sn-0406.md, ../sources/sn-0407.md, ../sources/sn-0408.md, ../sources/sn-0409.md, ../sources/sn-0410.md, ../sources/sn-0411.md, ../sources/sn-0412.md, ../sources/sn-0413.md, ../sources/sn-0414.md, ../sources/sn-0415.md, ../sources/sn-0416.md, ../sources/sn-0417.md, ../sources/sn-0418.md, ../sources/sn-0421.md, ../sources/sn-0422.md, ../sources/sn-0423.md, ../sources/sn-0425.md, ../sources/sn-0426.md, ../sources/sn-0428.md, ../sources/sn-0429.md, ../sources/sn-0433.md, ../sources/sn-0434.md, ../sources/sn-0435.md, ../sources/sn-0437.md, ../sources/sn-0438.md, ../sources/sn-0439.md, ../sources/sn-0440.md, ../sources/sn-0444.md, ../sources/sn-0445.md, ../sources/sn-0446.md, ../sources/sn-0448.md, ../sources/sn-0449.md, ../sources/sn-0474.md, ../sources/sn-0483.md]
+sources: [../sources/sn-0912.md, ../sources/sn-0705.md, ../sources/sn-0709.md, ../sources/sn-0609.md, ../sources/sn-0612.md, ../sources/sn-0613.md, ../sources/sn-0614.md, ../sources/sn-0617.md, ../sources/sn-0618.md, ../sources/sn-0626.md, ../sources/sn-0644.md, ../sources/sn-0649.md, ../sources/sn-0656.md, ../sources/sn-0503.md, ../sources/sn-0507.md, ../sources/sn-0509.md, ../sources/sn-0511.md, ../sources/sn-0529.md, ../sources/sn-0531.md, ../sources/sn-0539.md, ../sources/sn-0405.md, ../sources/sn-0406.md, ../sources/sn-0407.md, ../sources/sn-0408.md, ../sources/sn-0409.md, ../sources/sn-0410.md, ../sources/sn-0411.md, ../sources/sn-0412.md, ../sources/sn-0413.md, ../sources/sn-0414.md, ../sources/sn-0415.md, ../sources/sn-0416.md, ../sources/sn-0417.md, ../sources/sn-0418.md, ../sources/sn-0421.md, ../sources/sn-0422.md, ../sources/sn-0423.md, ../sources/sn-0425.md, ../sources/sn-0426.md, ../sources/sn-0428.md, ../sources/sn-0429.md, ../sources/sn-0433.md, ../sources/sn-0434.md, ../sources/sn-0435.md, ../sources/sn-0437.md, ../sources/sn-0438.md, ../sources/sn-0439.md, ../sources/sn-0440.md, ../sources/sn-0444.md, ../sources/sn-0445.md, ../sources/sn-0446.md, ../sources/sn-0448.md, ../sources/sn-0449.md, ../sources/sn-0474.md, ../sources/sn-0483.md, ../sources/sn-0345.md, ../sources/sn-0352.md]
 ---
 
 # NSA
@@ -38,6 +38,10 @@ Dominant topic of late 2013 and early 2014: tapped Google's unencrypted inter-da
 Subject of Dual EC, Optic Nerve, Huawei intrusion and certificate-authority speculation in these episodes.
 
 Steve notes governments need no cracking since they hold trusted roots; Regin is suspected Western intelligence work; a Utah bill targeted its data center's water.
+
+In March 2012 reports described a massive NSA computing center under construction in Utah. Steve said 256-bit AES remained safe, but reports suggested the center would target archived foreign communications encrypted years earlier with weaker methods.
+
+In May 2012 Steve and Leo discussed James Bamford's Wired report on the NSA's $2 billion Utah center, said to sift yottabytes of communications and focus on code-breaking. Steve said it would mostly mine unencrypted data and older, weaker-encrypted archives; the only real threat to current crypto would be a secret factoring breakthrough against RSA, so he recommended 2048-bit public keys and 256-bit symmetric keys.
 
 # Related
 
@@ -115,6 +119,8 @@ Steve notes governments need no cracking since they hold trusted roots; Regin is
 * [SN 0449 - Listener Feedback #185](../sources/sn-0449.md)
 * [SN 0474 - Listener Feedback #197](../sources/sn-0474.md)
 * [SN 0483 - Let's Encrypt](../sources/sn-0483.md)
+* [SN 0345 - Buffer Bloat](../sources/sn-0345.md)
+* [SN 0352 - Listener Feedback #143](../sources/sn-0352.md)
 
 # Citations
 
@@ -173,3 +179,5 @@ Steve notes governments need no cracking since they hold trusted roots; Regin is
 [53] [SN 0449 - Listener Feedback #185](../sources/sn-0449.md)
 [54] [SN 0474 - Listener Feedback #197](../sources/sn-0474.md)
 [55] [SN 0483 - Let's Encrypt](../sources/sn-0483.md)
+[56] [SN 0345 - Buffer Bloat](../sources/sn-0345.md)
+[57] [SN 0352 - Listener Feedback #143](../sources/sn-0352.md)

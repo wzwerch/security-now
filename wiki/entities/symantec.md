@@ -5,10 +5,10 @@ description: "Security vendor and certificate authority that issued five SHA-1 c
 aliases: ["Norton", "Symantec Endpoint Protection", "VeriSign (certificate business)"]
 entity_type: organization
 tags: [antivirus, certificate-authority, certificates, distrust, pki, security, sha-1, threat-report]
-timestamp: 2026-11-15T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0728.md, ../sources/sn-0738.md, ../sources/sn-0739.md, ../sources/sn-0605.md, ../sources/sn-0607.md, ../sources/sn-0610.md, ../sources/sn-0616.md, ../sources/sn-0623.md, ../sources/sn-0628.md, ../sources/sn-0640.md, ../sources/sn-0653.md, ../sources/sn-0656.md, ../sources/sn-0678.md, ../sources/sn-0528.md, ../sources/sn-0529.md, ../sources/sn-0531.md, ../sources/sn-0532.md, ../sources/sn-0538.md, ../sources/sn-0542.md, ../sources/sn-0596.md, ../sources/sn-0483.md]
+sources: [../sources/sn-0728.md, ../sources/sn-0738.md, ../sources/sn-0739.md, ../sources/sn-0605.md, ../sources/sn-0607.md, ../sources/sn-0610.md, ../sources/sn-0616.md, ../sources/sn-0623.md, ../sources/sn-0628.md, ../sources/sn-0640.md, ../sources/sn-0653.md, ../sources/sn-0656.md, ../sources/sn-0678.md, ../sources/sn-0528.md, ../sources/sn-0529.md, ../sources/sn-0531.md, ../sources/sn-0532.md, ../sources/sn-0538.md, ../sources/sn-0542.md, ../sources/sn-0596.md, ../sources/sn-0483.md, ../sources/sn-0300.md, ../sources/sn-0338.md, ../sources/sn-0370.md, ../sources/sn-0378.md, ../sources/sn-0382.md]
 ---
 
 # Symantec / Norton
@@ -34,6 +34,16 @@ A missing date check in an enterprise approval path let Symantec issue five SHA-
 Symantec-owned CAs issued 108 improper certificates detected via Certificate Transparency (SN 596).
 
 Published the analysis of the Regin espionage malware.
+
+In May 2011 (episode 300) Symantec revealed that Facebook apps had been leaking access tokens to advertisers and analytics providers through the Referer header. It estimated that hundreds of thousands of apps had leaked millions of tokens, and it advised users to change their passwords.
+
+In early 2012 Symantec was forced to acknowledge, after hackers posted the news, that source code for many Norton products and pcAnywhere had been stolen from its servers six years earlier, and urged pcAnywhere users to disable it.
+
+In September 2012 Symantec published a 14-page report on the Elderwood platform, mapping three years of linked zero-day attacks and coining the term watering-hole attack.
+
+In November 2012 Symantec Endpoint Protection 11 and 12.0 were found to be exploitable when their scan engine examined a deliberately malformed CAB archive; Symantec would not fix version 11, so users had to upgrade to 12.1.
+
+In episode 382 (2012) Steve recommended Symantec's free beta Norton Snap for iOS and Android, a QR code reader that shows the decoded URL and checks the destination's reputation before visiting it.
 
 # Related
 
@@ -74,6 +84,11 @@ Published the analysis of the Regin espionage malware.
 * [SN 0542 - Listener Feedback #227](../sources/sn-0542.md)
 * [SN 0596 - Password Complexity Calculations](../sources/sn-0596.md)
 * [SN 0483 - Let's Encrypt](../sources/sn-0483.md)
+* [SN 0300 - Listener Feedback #117](../sources/sn-0300.md)
+* [SN 0338 - Listener Feedback #136](../sources/sn-0338.md)
+* [SN 0370 - Mark Russinovich & Other News](../sources/sn-0370.md)
+* [SN 0378 - Microsoft: Security, Privacy & DNT](../sources/sn-0378.md)
+* [SN 0382 - QR Codes](../sources/sn-0382.md)
 
 # Citations
 
@@ -98,3 +113,8 @@ Published the analysis of the Regin espionage malware.
 [19] [SN 0542 - Listener Feedback #227](../sources/sn-0542.md)
 [20] [SN 0596 - Password Complexity Calculations](../sources/sn-0596.md)
 [21] [SN 0483 - Let's Encrypt](../sources/sn-0483.md)
+[22] [SN 0300 - Listener Feedback #117](../sources/sn-0300.md)
+[23] [SN 0338 - Listener Feedback #136](../sources/sn-0338.md)
+[24] [SN 0370 - Mark Russinovich & Other News](../sources/sn-0370.md)
+[25] [SN 0378 - Microsoft: Security, Privacy & DNT](../sources/sn-0378.md)
+[26] [SN 0382 - QR Codes](../sources/sn-0382.md)

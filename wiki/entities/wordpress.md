@@ -5,10 +5,10 @@ description: "Dominant content management system, with security trouble concentr
 aliases: ["WP"]
 entity_type: software
 tags: [cms, wordpress]
-timestamp: 2026-11-22T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0849.md, ../sources/sn-0853.md, ../sources/sn-0854.md, ../sources/sn-0855.md, ../sources/sn-0856.md, ../sources/sn-0783.md, ../sources/sn-0784.md, ../sources/sn-1088.md, ../sources/sn-1089.md]
+sources: [../sources/sn-0849.md, ../sources/sn-0853.md, ../sources/sn-0854.md, ../sources/sn-0855.md, ../sources/sn-0856.md, ../sources/sn-0783.md, ../sources/sn-0784.md, ../sources/sn-1088.md, ../sources/sn-1089.md, ../sources/sn-0306.md, ../sources/sn-0308.md]
 ---
 
 # WordPress
@@ -22,6 +22,10 @@ The File Manager plugin flaw exposed hundreds of thousands of sites to takeover 
 wp2shell, a pre-auth RCE in core since 6.9.0, forced emergency updates to 7.0.2 and 6.9.5 (#1088).
 
 wp2shell now actively exploited on servers that disabled forced updates (#1089).
+
+In June 2011 (episode 306) WordPress found cleverly disguised backdoors committed to the popular AddThis, WPtouch and W3 Total Cache plugins. It rolled them back, shut the plugin repository and force-reset every WordPress.org, bbPress.org and BuddyPress.org password.
+
+In episode 308 (July 2011) Leo explained that TWiT's live-site hack came through an old, unmaintained WordPress install left on one of three servers. It was used to modify jQuery to try to install a rootkit on visitors, and other defenses blocked that. Steve called it a textbook case of forgotten software staying online.
 
 # Related
 
@@ -40,6 +44,8 @@ wp2shell now actively exploited on servers that disabled forced updates (#1089).
 * [SN 0784 - BlindSide & BLURtooth](../sources/sn-0784.md)
 * [SN 1088 - A Nefarious Novel Use for AI](../sources/sn-1088.md)
 * [SN 1089 - Models Go Rogue and ExploitGym](../sources/sn-1089.md)
+* [SN 0306 - Listener Feedback #120](../sources/sn-0306.md)
+* [SN 0308 - Listener Feedback #121](../sources/sn-0308.md)
 
 # Citations
 
@@ -52,3 +58,5 @@ wp2shell now actively exploited on servers that disabled forced updates (#1089).
 [7] [SN 0784 - BlindSide & BLURtooth](../sources/sn-0784.md)
 [8] [SN 1088 - A Nefarious Novel Use for AI](../sources/sn-1088.md)
 [9] [SN 1089 - Models Go Rogue and ExploitGym](../sources/sn-1089.md)
+[10] [SN 0306 - Listener Feedback #120](../sources/sn-0306.md)
+[11] [SN 0308 - Listener Feedback #121](../sources/sn-0308.md)

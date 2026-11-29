@@ -5,10 +5,10 @@ description: "Vendor behind Chrome, Android and Threat Intelligence work; target
 aliases: ["Alphabet"]
 entity_type: organization
 tags: [advertising, android, big-tech, browser, chrome, cloud, google, security-now, vendor]
-timestamp: 2026-11-15T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1045.md, ../sources/sn-1046.md, ../sources/sn-1048.md, ../sources/sn-1057.md, ../sources/sn-1026.md, ../sources/sn-1039.md, ../sources/sn-1041.md, ../sources/sn-1042.md, ../sources/sn-1044.md, ../sources/sn-0915.md, ../sources/sn-0919.md, ../sources/sn-0922.md, ../sources/sn-0924.md, ../sources/sn-0925.md, ../sources/sn-0926.md, ../sources/sn-0927.md, ../sources/sn-0932.md, ../sources/sn-0935.md, ../sources/sn-0936.md, ../sources/sn-0938.md, ../sources/sn-0941.md, ../sources/sn-0958.md, ../sources/sn-0960.md, ../sources/sn-0968.md, ../sources/sn-0969.md, ../sources/sn-0970.md, ../sources/sn-0971.md, ../sources/sn-0802.md, ../sources/sn-0804.md, ../sources/sn-0809.md, ../sources/sn-0810.md, ../sources/sn-0811.md, ../sources/sn-0813.md, ../sources/sn-0871.md, ../sources/sn-0880.md, ../sources/sn-0882.md, ../sources/sn-0701.md, ../sources/sn-0702.md, ../sources/sn-0708.md, ../sources/sn-0711.md, ../sources/sn-0713.md, ../sources/sn-0729.md, ../sources/sn-0730.md, ../sources/sn-0731.md, ../sources/sn-0739.md, ../sources/sn-0757.md, ../sources/sn-0759.md, ../sources/sn-0766.md, ../sources/sn-0769.md, ../sources/sn-0659.md, ../sources/sn-0660.md, ../sources/sn-0664.md, ../sources/sn-0666.md, ../sources/sn-0668.md, ../sources/sn-0669.md, ../sources/sn-0673.md, ../sources/sn-0674.md, ../sources/sn-0676.md, ../sources/sn-0677.md, ../sources/sn-0678.md, ../sources/sn-0684.md, ../sources/sn-0500.md, ../sources/sn-0502.md, ../sources/sn-0504.md, ../sources/sn-0508.md, ../sources/sn-0510.md, ../sources/sn-0401.md, ../sources/sn-0406.md, ../sources/sn-0411.md, ../sources/sn-0412.md, ../sources/sn-0414.md, ../sources/sn-0418.md, ../sources/sn-0423.md, ../sources/sn-0427.md, ../sources/sn-0428.md, ../sources/sn-0429.md, ../sources/sn-0431.md, ../sources/sn-0434.md, ../sources/sn-0435.md, ../sources/sn-0443.md, ../sources/sn-0447.md, ../sources/sn-0448.md, ../sources/sn-0449.md, ../sources/sn-0451.md, ../sources/sn-0452.md, ../sources/sn-0454.md, ../sources/sn-0455.md, ../sources/sn-0473.md, ../sources/sn-0474.md, ../sources/sn-0478.md, ../sources/sn-0481.md]
+sources: [../sources/sn-1045.md, ../sources/sn-1046.md, ../sources/sn-1048.md, ../sources/sn-1057.md, ../sources/sn-1026.md, ../sources/sn-1039.md, ../sources/sn-1041.md, ../sources/sn-1042.md, ../sources/sn-1044.md, ../sources/sn-0915.md, ../sources/sn-0919.md, ../sources/sn-0922.md, ../sources/sn-0924.md, ../sources/sn-0925.md, ../sources/sn-0926.md, ../sources/sn-0927.md, ../sources/sn-0932.md, ../sources/sn-0935.md, ../sources/sn-0936.md, ../sources/sn-0938.md, ../sources/sn-0941.md, ../sources/sn-0958.md, ../sources/sn-0960.md, ../sources/sn-0968.md, ../sources/sn-0969.md, ../sources/sn-0970.md, ../sources/sn-0971.md, ../sources/sn-0802.md, ../sources/sn-0804.md, ../sources/sn-0809.md, ../sources/sn-0810.md, ../sources/sn-0811.md, ../sources/sn-0813.md, ../sources/sn-0871.md, ../sources/sn-0880.md, ../sources/sn-0882.md, ../sources/sn-0701.md, ../sources/sn-0702.md, ../sources/sn-0708.md, ../sources/sn-0711.md, ../sources/sn-0713.md, ../sources/sn-0729.md, ../sources/sn-0730.md, ../sources/sn-0731.md, ../sources/sn-0739.md, ../sources/sn-0757.md, ../sources/sn-0759.md, ../sources/sn-0766.md, ../sources/sn-0769.md, ../sources/sn-0659.md, ../sources/sn-0660.md, ../sources/sn-0664.md, ../sources/sn-0666.md, ../sources/sn-0668.md, ../sources/sn-0669.md, ../sources/sn-0673.md, ../sources/sn-0674.md, ../sources/sn-0676.md, ../sources/sn-0677.md, ../sources/sn-0678.md, ../sources/sn-0684.md, ../sources/sn-0500.md, ../sources/sn-0502.md, ../sources/sn-0504.md, ../sources/sn-0508.md, ../sources/sn-0510.md, ../sources/sn-0401.md, ../sources/sn-0406.md, ../sources/sn-0411.md, ../sources/sn-0412.md, ../sources/sn-0414.md, ../sources/sn-0418.md, ../sources/sn-0423.md, ../sources/sn-0427.md, ../sources/sn-0428.md, ../sources/sn-0429.md, ../sources/sn-0431.md, ../sources/sn-0434.md, ../sources/sn-0435.md, ../sources/sn-0443.md, ../sources/sn-0447.md, ../sources/sn-0448.md, ../sources/sn-0449.md, ../sources/sn-0451.md, ../sources/sn-0452.md, ../sources/sn-0454.md, ../sources/sn-0455.md, ../sources/sn-0473.md, ../sources/sn-0474.md, ../sources/sn-0478.md, ../sources/sn-0481.md, ../sources/sn-0323.md, ../sources/sn-0338.md, ../sources/sn-0346.md, ../sources/sn-0375.md, ../sources/sn-0383.md, ../sources/sn-0388.md]
 ---
 
 # Google
@@ -50,6 +50,18 @@ Engineers reacted angrily to the NSA tap of its data-centre links; moved to 2048
 Made Gmail HTTPS-only, cut cloud storage prices, discovered Heartbleed, and downplayed revocation checking in Chrome.
 
 Drove SHA-1 deprecation in Chrome, Certificate Transparency, FIDO U2F security keys and Simply Secure, and removed the Zedo malvertiser.
+
+In October 2011 Google began redirecting logged-in users to SSL search by default, and offered schools that must filter results a workaround of pointing google.com via CNAME to nosslsearch.google.com; Steve welcomed it as movement toward SSL everywhere.
+
+In February 2012 Google unified the privacy policies of about 60 services and combined user data across them; Gartner's John Pescatore questioned continuing to use Google, but Leo argued Google was transparent, offered the Google Dashboard, logging out and private browsing as opt-outs, and that ISPs know more with no privacy policy at all.
+
+In March 2012 Leo argued Google was abandoning its "Don't be evil" motto, pointing to Mat Honan's Gizmodo essay and to Google promoting its own properties in Search Plus Your World and the Google bar, while defending targeted advertising itself.
+
+In October 2012 Google's 512-bit DKIM key was factored by Zach Harris, who sent spoofed mail between Page and Brin; Google upgraded to a 2048-bit key the next day.
+
+In episode 383 (2012) Steve explained that Google is not a root CA but runs an intermediate 'Google Internet Authority' signed by Equifax, generating certificates so dynamically for its servers that Certificate Patrol warned constantly and he had to stop using it.
+
+In episode 388 (2013) Steve discussed Google's paper 'Authentication at Scale', which says no single thing can displace passwords and proposes risk-based checks, second factors, privacy-enhanced client certificates and delegation, along with its YubiKey experiments in Chrome. Google search also began showing 'what's my IP'; Steve advised using HTTPS so an ISP's caching proxy does not distort the answer.
 
 # Related
 
@@ -167,6 +179,12 @@ Drove SHA-1 deprecation in Chrome, Certificate Transparency, FIDO U2F security k
 * [SN 0474 - Listener Feedback #197](../sources/sn-0474.md)
 * [SN 0478 - Poodle Bites](../sources/sn-0478.md)
 * [SN 0481 - Certificate Transparency](../sources/sn-0481.md)
+* [SN 0323 - TCP Pt. 2 - Attacking TCP](../sources/sn-0323.md)
+* [SN 0338 - Listener Feedback #136](../sources/sn-0338.md)
+* [SN 0346 - Listener Feedback #140](../sources/sn-0346.md)
+* [SN 0375 - Listener Feedback #153](../sources/sn-0375.md)
+* [SN 0383 - Listener Feedback #157](../sources/sn-0383.md)
+* [SN 0388 - Memory Hard Problems](../sources/sn-0388.md)
 
 # Citations
 
@@ -261,3 +279,9 @@ Drove SHA-1 deprecation in Chrome, Certificate Transparency, FIDO U2F security k
 [89] [SN 0474 - Listener Feedback #197](../sources/sn-0474.md)
 [90] [SN 0478 - Poodle Bites](../sources/sn-0478.md)
 [91] [SN 0481 - Certificate Transparency](../sources/sn-0481.md)
+[92] [SN 0323 - TCP Pt. 2 - Attacking TCP](../sources/sn-0323.md)
+[93] [SN 0338 - Listener Feedback #136](../sources/sn-0338.md)
+[94] [SN 0346 - Listener Feedback #140](../sources/sn-0346.md)
+[95] [SN 0375 - Listener Feedback #153](../sources/sn-0375.md)
+[96] [SN 0383 - Listener Feedback #157](../sources/sn-0383.md)
+[97] [SN 0388 - Memory Hard Problems](../sources/sn-0388.md)

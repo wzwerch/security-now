@@ -4,10 +4,10 @@ title: "Perfect forward secrecy"
 description: "Rotating session keys so compromise of one key exposes limited traffic."
 aliases: ["key ratcheting", "double ratchet", "forward secrecy"]
 tags: [cryptography, security, security-now, tls]
-timestamp: 2026-11-15T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0964.md, ../sources/sn-0884.md, ../sources/sn-0653.md, ../sources/sn-0656.md, ../sources/sn-0509.md, ../sources/sn-0512.md, ../sources/sn-0516.md, ../sources/sn-0534.md, ../sources/sn-0535.md, ../sources/sn-0406.md, ../sources/sn-0409.md, ../sources/sn-0411.md, ../sources/sn-0412.md, ../sources/sn-0414.md, ../sources/sn-0418.md, ../sources/sn-0426.md, ../sources/sn-0428.md, ../sources/sn-0430.md, ../sources/sn-0431.md, ../sources/sn-0432.md, ../sources/sn-0433.md, ../sources/sn-0471.md, ../sources/sn-0472.md, ../sources/sn-0481.md]
+sources: [../sources/sn-0964.md, ../sources/sn-0884.md, ../sources/sn-0653.md, ../sources/sn-0656.md, ../sources/sn-0509.md, ../sources/sn-0512.md, ../sources/sn-0516.md, ../sources/sn-0534.md, ../sources/sn-0535.md, ../sources/sn-0406.md, ../sources/sn-0409.md, ../sources/sn-0411.md, ../sources/sn-0412.md, ../sources/sn-0414.md, ../sources/sn-0418.md, ../sources/sn-0426.md, ../sources/sn-0428.md, ../sources/sn-0430.md, ../sources/sn-0431.md, ../sources/sn-0432.md, ../sources/sn-0433.md, ../sources/sn-0471.md, ../sources/sn-0472.md, ../sources/sn-0481.md, ../sources/sn-0328.md, ../sources/sn-0394.md]
 ---
 
 # Perfect forward secrecy
@@ -33,6 +33,10 @@ Ephemeral Diffie-Hellman means a stolen server key cannot decrypt old sessions, 
 Explained repeatedly: GRC, Google and Twitter moved to ephemeral Diffie-Hellman suites in late 2013 after BEAST concerns faded; NSA capabilities were called fragile once forward secrecy spread.
 
 PGP and S/MIME lack it; Diffie-Hellman ephemeral key exchange provides it, and Microsoft's new cipher suites included it.
+
+In November 2011 Google added ephemeral Diffie-Hellman cipher suites to OpenSSL, supported by Chrome and Firefox and being adopted by Microsoft, so that keys change for every session; Steve explained that forward secrecy is a property rather than a protocol, meaning a key cracked today cannot decrypt previously recorded sessions, and praised SSL's design for letting such improvements slip in without breaking anything.
+
+Episode 394 (2013) explained that the original Tor lacked perfect forward secrecy because payloads were encrypted directly to routers' long-term public keys, so recorded traffic could be decrypted if those keys were later compromised; Tor 2.0 fixed this with per-link Diffie-Hellman session keys that are discarded after use.
 
 # Related
 
@@ -72,6 +76,8 @@ PGP and S/MIME lack it; Diffie-Hellman ephemeral key exchange provides it, and M
 * [SN 0471 - PGP: Time for an Upgrade?](../sources/sn-0471.md)
 * [SN 0472 - Listener Feedback #196](../sources/sn-0472.md)
 * [SN 0481 - Certificate Transparency](../sources/sn-0481.md)
+* [SN 0328 - Listener Feedback #131](../sources/sn-0328.md)
+* [SN 0394 - Tor 2.0 with Hidden Services](../sources/sn-0394.md)
 
 # Citations
 
@@ -99,3 +105,5 @@ PGP and S/MIME lack it; Diffie-Hellman ephemeral key exchange provides it, and M
 [22] [SN 0471 - PGP: Time for an Upgrade?](../sources/sn-0471.md)
 [23] [SN 0472 - Listener Feedback #196](../sources/sn-0472.md)
 [24] [SN 0481 - Certificate Transparency](../sources/sn-0481.md)
+[25] [SN 0328 - Listener Feedback #131](../sources/sn-0328.md)
+[26] [SN 0394 - Tor 2.0 with Hidden Services](../sources/sn-0394.md)

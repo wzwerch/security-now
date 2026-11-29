@@ -4,10 +4,10 @@ title: "Third-party cookies"
 description: "Cross-site tracking mechanism Google plans to replace with browser-side ad selection."
 aliases: ["Privacy Sandbox", "cookie phase-out"]
 tags: [advertising, chrome, privacy, tracking]
-timestamp: 2026-11-15T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0953.md, ../sources/sn-0957.md, ../sources/sn-0958.md, ../sources/sn-0960.md, ../sources/sn-0961.md, ../sources/sn-0968.md, ../sources/sn-0970.md, ../sources/sn-0971.md, ../sources/sn-0972.md, ../sources/sn-0973.md, ../sources/sn-0975.md, ../sources/sn-0980.md, ../sources/sn-0984.md, ../sources/sn-0985.md, ../sources/sn-0986.md, ../sources/sn-0999.md, ../sources/sn-0875.md, ../sources/sn-0876.md, ../sources/sn-0877.md, ../sources/sn-0882.md, ../sources/sn-0703.md, ../sources/sn-0405.md, ../sources/sn-0407.md, ../sources/sn-0410.md, ../sources/sn-0415.md, ../sources/sn-0416.md, ../sources/sn-0417.md]
+sources: [../sources/sn-0953.md, ../sources/sn-0957.md, ../sources/sn-0958.md, ../sources/sn-0960.md, ../sources/sn-0961.md, ../sources/sn-0968.md, ../sources/sn-0970.md, ../sources/sn-0971.md, ../sources/sn-0972.md, ../sources/sn-0973.md, ../sources/sn-0975.md, ../sources/sn-0980.md, ../sources/sn-0984.md, ../sources/sn-0985.md, ../sources/sn-0986.md, ../sources/sn-0999.md, ../sources/sn-0875.md, ../sources/sn-0876.md, ../sources/sn-0877.md, ../sources/sn-0882.md, ../sources/sn-0703.md, ../sources/sn-0405.md, ../sources/sn-0407.md, ../sources/sn-0410.md, ../sources/sn-0415.md, ../sources/sn-0416.md, ../sources/sn-0417.md, ../sources/sn-0341.md, ../sources/sn-0342.md, ../sources/sn-0344.md, ../sources/sn-0345.md, ../sources/sn-0378.md, ../sources/sn-0393.md]
 ---
 
 # Third-party cookies
@@ -29,6 +29,18 @@ Trackers flooding cookies evicted login cookies; Safari blocks them by default.
 Safari blocks, Firefox planned; sites that break.
 
 Firefox 23 did not block them; keep until exit option; iframe use cases.
+
+In February 2012 Jonathan Mayer showed that Google and three other ad companies sent Safari-only code that used JavaScript to submit a form inside an ad iframe, exploiting Safari's form-submission exception to get third-party cookies set despite Safari blocking them by default; Google said it would stop. Steve cited GRC's cookie data showing 84.59 percent of visitors accepted third-party cookies but only 26.65 percent of Safari users, and Leo argued tracking funds free content, a debate that continued into the next episode.
+
+In episode 342 (2012) Steve argued that cross-site tracking was an unintended abuse of cookies, which were meant to let a site keep state with its own visitors, and proposed "cookie jars": binding third-party cookies to the first-party site where they were received, so embedded widgets keep working but cannot follow users across sites. Leo countered that tracking helps pay for free content.
+
+In 2012 Steve told a listener that ads following him from site to site after an Amazon search are a direct product of third-party cookies, which every browser lets users disable. He also noted that if sites proxied ads through their own domain to evade blocking, the ads would only get first-party cookies and lose cross-site tracking.
+
+In 2012 Steve recommended Firefox's network.cookie.thirdparty.sessionOnly setting as a middle ground for people who need third-party cookies for Facebook apps or some Google services: the cookies work during a session but are discarded and never stored.
+
+Steve's GRC cookie test in November 2012 showed 85.6 percent of 57,529 weekly visitors had third-party cookies enabled, but only 30 percent of Safari users, because Safari blocks them by default, which he cited as proof of the tyranny of the default.
+
+In February 2013 (episode 393) Steve reported that Firefox 22, planned for June 25, would disable third-party cookies by default, joining Safari, thanks to Stanford's Jonathan Mayer; GRC's long-running cookie statistics showed how sharply Safari's default lowered third-party cookie use, illustrating 'the tyranny of the default'. In Firefox 19 the setting only appeared under 'Use custom settings for history'.
 
 # Related
 
@@ -70,6 +82,12 @@ Firefox 23 did not block them; keep until exit option; iframe use cases.
 * [SN 0415 - Listener Feedback #172](../sources/sn-0415.md)
 * [SN 0416 - Black Hat 2013, Tor & More](../sources/sn-0416.md)
 * [SN 0417 - Listener Feedback #173](../sources/sn-0417.md)
+* [SN 0341 - Can "Anonymous" Take Down the Internet?](../sources/sn-0341.md)
+* [SN 0342 - Listener Feedback #138](../sources/sn-0342.md)
+* [SN 0344 - Listener Feedback #139](../sources/sn-0344.md)
+* [SN 0345 - Buffer Bloat](../sources/sn-0345.md)
+* [SN 0378 - Microsoft: Security, Privacy & DNT](../sources/sn-0378.md)
+* [SN 0393 - Listener Feedback #162](../sources/sn-0393.md)
 
 # Citations
 
@@ -100,3 +118,9 @@ Firefox 23 did not block them; keep until exit option; iframe use cases.
 [25] [SN 0415 - Listener Feedback #172](../sources/sn-0415.md)
 [26] [SN 0416 - Black Hat 2013, Tor & More](../sources/sn-0416.md)
 [27] [SN 0417 - Listener Feedback #173](../sources/sn-0417.md)
+[28] [SN 0341 - Can "Anonymous" Take Down the Internet?](../sources/sn-0341.md)
+[29] [SN 0342 - Listener Feedback #138](../sources/sn-0342.md)
+[30] [SN 0344 - Listener Feedback #139](../sources/sn-0344.md)
+[31] [SN 0345 - Buffer Bloat](../sources/sn-0345.md)
+[32] [SN 0378 - Microsoft: Security, Privacy & DNT](../sources/sn-0378.md)
+[33] [SN 0393 - Listener Feedback #162](../sources/sn-0393.md)

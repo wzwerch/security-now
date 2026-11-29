@@ -5,10 +5,10 @@ description: "Steve Gibson's storage maintenance and recovery utility, version 6
 aliases: ["SpinRite 6.1", "SpinRite 7"]
 entity_type: product
 tags: [grc, security, security-now, spinrite, storage, tool]
-timestamp: 2026-11-22T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1010.md, ../sources/sn-1011.md, ../sources/sn-1023.md, ../sources/sn-1035.md, ../sources/sn-1036.md, ../sources/sn-1046.md, ../sources/sn-1061.md, ../sources/sn-1000.md, ../sources/sn-1005.md, ../sources/sn-1015.md, ../sources/sn-1018.md, ../sources/sn-1026.md, ../sources/sn-1030.md, ../sources/sn-1038.md, ../sources/sn-1041.md, ../sources/sn-1051.md, ../sources/sn-1054.md, ../sources/sn-1063.md, ../sources/sn-1064.md, ../sources/sn-1069.md, ../sources/sn-0900.md, ../sources/sn-0902.md, ../sources/sn-0904.md, ../sources/sn-0907.md, ../sources/sn-0908.md, ../sources/sn-0909.md, ../sources/sn-0912.md, ../sources/sn-0914.md, ../sources/sn-0918.md, ../sources/sn-0921.md, ../sources/sn-0923.md, ../sources/sn-0924.md, ../sources/sn-0925.md, ../sources/sn-0927.md, ../sources/sn-0928.md, ../sources/sn-0929.md, ../sources/sn-0930.md, ../sources/sn-0931.md, ../sources/sn-0935.md, ../sources/sn-0936.md, ../sources/sn-0937.md, ../sources/sn-0944.md, ../sources/sn-0945.md, ../sources/sn-0946.md, ../sources/sn-0947.md, ../sources/sn-0948.md, ../sources/sn-0953.md, ../sources/sn-0955.md, ../sources/sn-0956.md, ../sources/sn-0957.md, ../sources/sn-0959.md, ../sources/sn-0963.md, ../sources/sn-0964.md, ../sources/sn-0965.md, ../sources/sn-0967.md, ../sources/sn-0968.md, ../sources/sn-0969.md, ../sources/sn-0970.md, ../sources/sn-0971.md, ../sources/sn-0977.md, ../sources/sn-0978.md, ../sources/sn-0989.md, ../sources/sn-0992.md, ../sources/sn-0993.md, ../sources/sn-0994.md, ../sources/sn-0998.md, ../sources/sn-0999.md, ../sources/sn-0800.md, ../sources/sn-0801.md, ../sources/sn-0805.md, ../sources/sn-0806.md, ../sources/sn-0807.md, ../sources/sn-0808.md, ../sources/sn-0810.md, ../sources/sn-0812.md, ../sources/sn-0834.md, ../sources/sn-0837.md, ../sources/sn-0839.md, ../sources/sn-0840.md, ../sources/sn-0841.md, ../sources/sn-0842.md, ../sources/sn-0843.md, ../sources/sn-0844.md, ../sources/sn-0845.md, ../sources/sn-0846.md, ../sources/sn-0847.md, ../sources/sn-0848.md, ../sources/sn-0849.md, ../sources/sn-0850.md, ../sources/sn-0852.md, ../sources/sn-0853.md, ../sources/sn-0854.md, ../sources/sn-0855.md, ../sources/sn-0856.md, ../sources/sn-0857.md, ../sources/sn-0859.md, ../sources/sn-0860.md, ../sources/sn-0862.md, ../sources/sn-0865.md, ../sources/sn-0867.md, ../sources/sn-0868.md, ../sources/sn-0869.md, ../sources/sn-0871.md, ../sources/sn-0880.md, ../sources/sn-0881.md, ../sources/sn-0882.md, ../sources/sn-0884.md, ../sources/sn-0886.md, ../sources/sn-0887.md, ../sources/sn-0888.md, ../sources/sn-0890.md, ../sources/sn-0891.md, ../sources/sn-0892.md, ../sources/sn-0893.md, ../sources/sn-0894.md, ../sources/sn-0895.md, ../sources/sn-0896.md, ../sources/sn-0897.md, ../sources/sn-0898.md, ../sources/sn-0899.md, ../sources/sn-0700.md, ../sources/sn-0705.md, ../sources/sn-0706.md, ../sources/sn-0710.md, ../sources/sn-0711.md, ../sources/sn-0714.md, ../sources/sn-0717.md, ../sources/sn-0719.md, ../sources/sn-0722.md, ../sources/sn-0727.md, ../sources/sn-0745.md, ../sources/sn-0748.md, ../sources/sn-0749.md, ../sources/sn-0751.md, ../sources/sn-0752.md, ../sources/sn-0754.md, ../sources/sn-0755.md, ../sources/sn-0756.md, ../sources/sn-0758.md, ../sources/sn-0762.md, ../sources/sn-0763.md, ../sources/sn-0764.md, ../sources/sn-0765.md, ../sources/sn-0766.md, ../sources/sn-0767.md, ../sources/sn-0769.md, ../sources/sn-0770.md, ../sources/sn-0771.md, ../sources/sn-0772.md, ../sources/sn-0774.md, ../sources/sn-0776.md, ../sources/sn-0777.md, ../sources/sn-0779.md, ../sources/sn-0780.md, ../sources/sn-0781.md, ../sources/sn-0783.md, ../sources/sn-0784.md, ../sources/sn-0600.md, ../sources/sn-0601.md, ../sources/sn-0603.md, ../sources/sn-0605.md, ../sources/sn-0607.md, ../sources/sn-0611.md, ../sources/sn-0613.md, ../sources/sn-0614.md, ../sources/sn-0615.md, ../sources/sn-0616.md, ../sources/sn-0617.md, ../sources/sn-0618.md, ../sources/sn-0619.md, ../sources/sn-0620.md, ../sources/sn-0621.md, ../sources/sn-0622.md, ../sources/sn-0623.md, ../sources/sn-0624.md, ../sources/sn-0625.md, ../sources/sn-0626.md, ../sources/sn-0627.md, ../sources/sn-0628.md, ../sources/sn-0629.md, ../sources/sn-0630.md, ../sources/sn-0631.md, ../sources/sn-0632.md, ../sources/sn-0633.md, ../sources/sn-0634.md, ../sources/sn-0635.md, ../sources/sn-0636.md, ../sources/sn-0637.md, ../sources/sn-0638.md, ../sources/sn-0639.md, ../sources/sn-0640.md, ../sources/sn-0641.md, ../sources/sn-0642.md, ../sources/sn-0644.md, ../sources/sn-0646.md, ../sources/sn-0647.md, ../sources/sn-0648.md, ../sources/sn-0649.md, ../sources/sn-0651.md, ../sources/sn-0652.md, ../sources/sn-0653.md, ../sources/sn-0654.md, ../sources/sn-0655.md, ../sources/sn-0657.md, ../sources/sn-0658.md, ../sources/sn-0659.md, ../sources/sn-0660.md, ../sources/sn-0661.md, ../sources/sn-0662.md, ../sources/sn-0663.md, ../sources/sn-0664.md, ../sources/sn-0665.md, ../sources/sn-0666.md, ../sources/sn-0667.md, ../sources/sn-0668.md, ../sources/sn-0669.md, ../sources/sn-0670.md, ../sources/sn-0671.md, ../sources/sn-0672.md, ../sources/sn-0673.md, ../sources/sn-0674.md, ../sources/sn-0676.md, ../sources/sn-0677.md, ../sources/sn-0678.md, ../sources/sn-0679.md, ../sources/sn-0680.md, ../sources/sn-0681.md, ../sources/sn-0682.md, ../sources/sn-0684.md, ../sources/sn-0500.md, ../sources/sn-0501.md, ../sources/sn-0502.md, ../sources/sn-0503.md, ../sources/sn-0504.md, ../sources/sn-0505.md, ../sources/sn-0506.md, ../sources/sn-0507.md, ../sources/sn-0508.md, ../sources/sn-0509.md, ../sources/sn-0510.md, ../sources/sn-0511.md, ../sources/sn-0512.md, ../sources/sn-0513.md, ../sources/sn-0514.md, ../sources/sn-0515.md, ../sources/sn-0516.md, ../sources/sn-0517.md, ../sources/sn-0518.md, ../sources/sn-0519.md, ../sources/sn-0520.md, ../sources/sn-0521.md, ../sources/sn-0522.md, ../sources/sn-0523.md, ../sources/sn-0524.md, ../sources/sn-0525.md, ../sources/sn-0526.md, ../sources/sn-0527.md, ../sources/sn-0528.md, ../sources/sn-0529.md, ../sources/sn-0530.md, ../sources/sn-0531.md, ../sources/sn-0532.md, ../sources/sn-0533.md, ../sources/sn-0534.md, ../sources/sn-0535.md, ../sources/sn-0536.md, ../sources/sn-0537.md, ../sources/sn-0538.md, ../sources/sn-0542.md, ../sources/sn-0543.md, ../sources/sn-0544.md, ../sources/sn-0546.md, ../sources/sn-0547.md, ../sources/sn-0549.md, ../sources/sn-0552.md, ../sources/sn-0554.md, ../sources/sn-0555.md, ../sources/sn-0584.md, ../sources/sn-0585.md, ../sources/sn-0586.md, ../sources/sn-0587.md, ../sources/sn-0588.md, ../sources/sn-0589.md, ../sources/sn-0590.md, ../sources/sn-0593.md, ../sources/sn-0594.md, ../sources/sn-0596.md, ../sources/sn-0597.md, ../sources/sn-0598.md, ../sources/sn-0599.md, ../sources/sn-0400.md, ../sources/sn-0401.md, ../sources/sn-0402.md, ../sources/sn-0403.md, ../sources/sn-0404.md, ../sources/sn-0405.md, ../sources/sn-0406.md, ../sources/sn-0407.md, ../sources/sn-0408.md, ../sources/sn-0409.md, ../sources/sn-0410.md, ../sources/sn-0411.md, ../sources/sn-0412.md, ../sources/sn-0413.md, ../sources/sn-0414.md, ../sources/sn-0415.md, ../sources/sn-0416.md, ../sources/sn-0417.md, ../sources/sn-0418.md, ../sources/sn-0419.md, ../sources/sn-0420.md, ../sources/sn-0421.md, ../sources/sn-0422.md, ../sources/sn-0423.md, ../sources/sn-0427.md, ../sources/sn-0428.md, ../sources/sn-0430.md, ../sources/sn-0431.md, ../sources/sn-0432.md, ../sources/sn-0433.md, ../sources/sn-0434.md, ../sources/sn-0435.md, ../sources/sn-0437.md, ../sources/sn-0438.md, ../sources/sn-0439.md, ../sources/sn-0440.md, ../sources/sn-0441.md, ../sources/sn-0442.md, ../sources/sn-0443.md, ../sources/sn-0444.md, ../sources/sn-0445.md, ../sources/sn-0446.md, ../sources/sn-0447.md, ../sources/sn-0448.md, ../sources/sn-0449.md, ../sources/sn-0450.md, ../sources/sn-0451.md, ../sources/sn-0452.md, ../sources/sn-0453.md, ../sources/sn-0454.md, ../sources/sn-0455.md, ../sources/sn-0456.md, ../sources/sn-0457.md, ../sources/sn-0459.md, ../sources/sn-0460.md, ../sources/sn-0461.md, ../sources/sn-0463.md, ../sources/sn-0464.md, ../sources/sn-0466.md, ../sources/sn-0468.md, ../sources/sn-0469.md, ../sources/sn-0470.md, ../sources/sn-0471.md, ../sources/sn-0472.md, ../sources/sn-0473.md, ../sources/sn-0474.md, ../sources/sn-0475.md, ../sources/sn-0476.md, ../sources/sn-0477.md, ../sources/sn-0479.md, ../sources/sn-0480.md, ../sources/sn-0481.md, ../sources/sn-0482.md, ../sources/sn-0483.md, ../sources/sn-1094.md, ../sources/sn-1101.md, ../sources/sn-1104.md]
+sources: [../sources/sn-1010.md, ../sources/sn-1011.md, ../sources/sn-1023.md, ../sources/sn-1035.md, ../sources/sn-1036.md, ../sources/sn-1046.md, ../sources/sn-1061.md, ../sources/sn-1000.md, ../sources/sn-1005.md, ../sources/sn-1015.md, ../sources/sn-1018.md, ../sources/sn-1026.md, ../sources/sn-1030.md, ../sources/sn-1038.md, ../sources/sn-1041.md, ../sources/sn-1051.md, ../sources/sn-1054.md, ../sources/sn-1063.md, ../sources/sn-1064.md, ../sources/sn-1069.md, ../sources/sn-0900.md, ../sources/sn-0902.md, ../sources/sn-0904.md, ../sources/sn-0907.md, ../sources/sn-0908.md, ../sources/sn-0909.md, ../sources/sn-0912.md, ../sources/sn-0914.md, ../sources/sn-0918.md, ../sources/sn-0921.md, ../sources/sn-0923.md, ../sources/sn-0924.md, ../sources/sn-0925.md, ../sources/sn-0927.md, ../sources/sn-0928.md, ../sources/sn-0929.md, ../sources/sn-0930.md, ../sources/sn-0931.md, ../sources/sn-0935.md, ../sources/sn-0936.md, ../sources/sn-0937.md, ../sources/sn-0944.md, ../sources/sn-0945.md, ../sources/sn-0946.md, ../sources/sn-0947.md, ../sources/sn-0948.md, ../sources/sn-0953.md, ../sources/sn-0955.md, ../sources/sn-0956.md, ../sources/sn-0957.md, ../sources/sn-0959.md, ../sources/sn-0963.md, ../sources/sn-0964.md, ../sources/sn-0965.md, ../sources/sn-0967.md, ../sources/sn-0968.md, ../sources/sn-0969.md, ../sources/sn-0970.md, ../sources/sn-0971.md, ../sources/sn-0977.md, ../sources/sn-0978.md, ../sources/sn-0989.md, ../sources/sn-0992.md, ../sources/sn-0993.md, ../sources/sn-0994.md, ../sources/sn-0998.md, ../sources/sn-0999.md, ../sources/sn-0800.md, ../sources/sn-0801.md, ../sources/sn-0805.md, ../sources/sn-0806.md, ../sources/sn-0807.md, ../sources/sn-0808.md, ../sources/sn-0810.md, ../sources/sn-0812.md, ../sources/sn-0834.md, ../sources/sn-0837.md, ../sources/sn-0839.md, ../sources/sn-0840.md, ../sources/sn-0841.md, ../sources/sn-0842.md, ../sources/sn-0843.md, ../sources/sn-0844.md, ../sources/sn-0845.md, ../sources/sn-0846.md, ../sources/sn-0847.md, ../sources/sn-0848.md, ../sources/sn-0849.md, ../sources/sn-0850.md, ../sources/sn-0852.md, ../sources/sn-0853.md, ../sources/sn-0854.md, ../sources/sn-0855.md, ../sources/sn-0856.md, ../sources/sn-0857.md, ../sources/sn-0859.md, ../sources/sn-0860.md, ../sources/sn-0862.md, ../sources/sn-0865.md, ../sources/sn-0867.md, ../sources/sn-0868.md, ../sources/sn-0869.md, ../sources/sn-0871.md, ../sources/sn-0880.md, ../sources/sn-0881.md, ../sources/sn-0882.md, ../sources/sn-0884.md, ../sources/sn-0886.md, ../sources/sn-0887.md, ../sources/sn-0888.md, ../sources/sn-0890.md, ../sources/sn-0891.md, ../sources/sn-0892.md, ../sources/sn-0893.md, ../sources/sn-0894.md, ../sources/sn-0895.md, ../sources/sn-0896.md, ../sources/sn-0897.md, ../sources/sn-0898.md, ../sources/sn-0899.md, ../sources/sn-0700.md, ../sources/sn-0705.md, ../sources/sn-0706.md, ../sources/sn-0710.md, ../sources/sn-0711.md, ../sources/sn-0714.md, ../sources/sn-0717.md, ../sources/sn-0719.md, ../sources/sn-0722.md, ../sources/sn-0727.md, ../sources/sn-0745.md, ../sources/sn-0748.md, ../sources/sn-0749.md, ../sources/sn-0751.md, ../sources/sn-0752.md, ../sources/sn-0754.md, ../sources/sn-0755.md, ../sources/sn-0756.md, ../sources/sn-0758.md, ../sources/sn-0762.md, ../sources/sn-0763.md, ../sources/sn-0764.md, ../sources/sn-0765.md, ../sources/sn-0766.md, ../sources/sn-0767.md, ../sources/sn-0769.md, ../sources/sn-0770.md, ../sources/sn-0771.md, ../sources/sn-0772.md, ../sources/sn-0774.md, ../sources/sn-0776.md, ../sources/sn-0777.md, ../sources/sn-0779.md, ../sources/sn-0780.md, ../sources/sn-0781.md, ../sources/sn-0783.md, ../sources/sn-0784.md, ../sources/sn-0600.md, ../sources/sn-0601.md, ../sources/sn-0603.md, ../sources/sn-0605.md, ../sources/sn-0607.md, ../sources/sn-0611.md, ../sources/sn-0613.md, ../sources/sn-0614.md, ../sources/sn-0615.md, ../sources/sn-0616.md, ../sources/sn-0617.md, ../sources/sn-0618.md, ../sources/sn-0619.md, ../sources/sn-0620.md, ../sources/sn-0621.md, ../sources/sn-0622.md, ../sources/sn-0623.md, ../sources/sn-0624.md, ../sources/sn-0625.md, ../sources/sn-0626.md, ../sources/sn-0627.md, ../sources/sn-0628.md, ../sources/sn-0629.md, ../sources/sn-0630.md, ../sources/sn-0631.md, ../sources/sn-0632.md, ../sources/sn-0633.md, ../sources/sn-0634.md, ../sources/sn-0635.md, ../sources/sn-0636.md, ../sources/sn-0637.md, ../sources/sn-0638.md, ../sources/sn-0639.md, ../sources/sn-0640.md, ../sources/sn-0641.md, ../sources/sn-0642.md, ../sources/sn-0644.md, ../sources/sn-0646.md, ../sources/sn-0647.md, ../sources/sn-0648.md, ../sources/sn-0649.md, ../sources/sn-0651.md, ../sources/sn-0652.md, ../sources/sn-0653.md, ../sources/sn-0654.md, ../sources/sn-0655.md, ../sources/sn-0657.md, ../sources/sn-0658.md, ../sources/sn-0659.md, ../sources/sn-0660.md, ../sources/sn-0661.md, ../sources/sn-0662.md, ../sources/sn-0663.md, ../sources/sn-0664.md, ../sources/sn-0665.md, ../sources/sn-0666.md, ../sources/sn-0667.md, ../sources/sn-0668.md, ../sources/sn-0669.md, ../sources/sn-0670.md, ../sources/sn-0671.md, ../sources/sn-0672.md, ../sources/sn-0673.md, ../sources/sn-0674.md, ../sources/sn-0676.md, ../sources/sn-0677.md, ../sources/sn-0678.md, ../sources/sn-0679.md, ../sources/sn-0680.md, ../sources/sn-0681.md, ../sources/sn-0682.md, ../sources/sn-0684.md, ../sources/sn-0500.md, ../sources/sn-0501.md, ../sources/sn-0502.md, ../sources/sn-0503.md, ../sources/sn-0504.md, ../sources/sn-0505.md, ../sources/sn-0506.md, ../sources/sn-0507.md, ../sources/sn-0508.md, ../sources/sn-0509.md, ../sources/sn-0510.md, ../sources/sn-0511.md, ../sources/sn-0512.md, ../sources/sn-0513.md, ../sources/sn-0514.md, ../sources/sn-0515.md, ../sources/sn-0516.md, ../sources/sn-0517.md, ../sources/sn-0518.md, ../sources/sn-0519.md, ../sources/sn-0520.md, ../sources/sn-0521.md, ../sources/sn-0522.md, ../sources/sn-0523.md, ../sources/sn-0524.md, ../sources/sn-0525.md, ../sources/sn-0526.md, ../sources/sn-0527.md, ../sources/sn-0528.md, ../sources/sn-0529.md, ../sources/sn-0530.md, ../sources/sn-0531.md, ../sources/sn-0532.md, ../sources/sn-0533.md, ../sources/sn-0534.md, ../sources/sn-0535.md, ../sources/sn-0536.md, ../sources/sn-0537.md, ../sources/sn-0538.md, ../sources/sn-0542.md, ../sources/sn-0543.md, ../sources/sn-0544.md, ../sources/sn-0546.md, ../sources/sn-0547.md, ../sources/sn-0549.md, ../sources/sn-0552.md, ../sources/sn-0554.md, ../sources/sn-0555.md, ../sources/sn-0584.md, ../sources/sn-0585.md, ../sources/sn-0586.md, ../sources/sn-0587.md, ../sources/sn-0588.md, ../sources/sn-0589.md, ../sources/sn-0590.md, ../sources/sn-0593.md, ../sources/sn-0594.md, ../sources/sn-0596.md, ../sources/sn-0597.md, ../sources/sn-0598.md, ../sources/sn-0599.md, ../sources/sn-0400.md, ../sources/sn-0401.md, ../sources/sn-0402.md, ../sources/sn-0403.md, ../sources/sn-0404.md, ../sources/sn-0405.md, ../sources/sn-0406.md, ../sources/sn-0407.md, ../sources/sn-0408.md, ../sources/sn-0409.md, ../sources/sn-0410.md, ../sources/sn-0411.md, ../sources/sn-0412.md, ../sources/sn-0413.md, ../sources/sn-0414.md, ../sources/sn-0415.md, ../sources/sn-0416.md, ../sources/sn-0417.md, ../sources/sn-0418.md, ../sources/sn-0419.md, ../sources/sn-0420.md, ../sources/sn-0421.md, ../sources/sn-0422.md, ../sources/sn-0423.md, ../sources/sn-0427.md, ../sources/sn-0428.md, ../sources/sn-0430.md, ../sources/sn-0431.md, ../sources/sn-0432.md, ../sources/sn-0433.md, ../sources/sn-0434.md, ../sources/sn-0435.md, ../sources/sn-0437.md, ../sources/sn-0438.md, ../sources/sn-0439.md, ../sources/sn-0440.md, ../sources/sn-0441.md, ../sources/sn-0442.md, ../sources/sn-0443.md, ../sources/sn-0444.md, ../sources/sn-0445.md, ../sources/sn-0446.md, ../sources/sn-0447.md, ../sources/sn-0448.md, ../sources/sn-0449.md, ../sources/sn-0450.md, ../sources/sn-0451.md, ../sources/sn-0452.md, ../sources/sn-0453.md, ../sources/sn-0454.md, ../sources/sn-0455.md, ../sources/sn-0456.md, ../sources/sn-0457.md, ../sources/sn-0459.md, ../sources/sn-0460.md, ../sources/sn-0461.md, ../sources/sn-0463.md, ../sources/sn-0464.md, ../sources/sn-0466.md, ../sources/sn-0468.md, ../sources/sn-0469.md, ../sources/sn-0470.md, ../sources/sn-0471.md, ../sources/sn-0472.md, ../sources/sn-0473.md, ../sources/sn-0474.md, ../sources/sn-0475.md, ../sources/sn-0476.md, ../sources/sn-0477.md, ../sources/sn-0479.md, ../sources/sn-0480.md, ../sources/sn-0481.md, ../sources/sn-0482.md, ../sources/sn-0483.md, ../sources/sn-1094.md, ../sources/sn-1101.md, ../sources/sn-1104.md, ../sources/sn-0300.md, ../sources/sn-0303.md, ../sources/sn-0312.md, ../sources/sn-0313.md, ../sources/sn-0320.md, ../sources/sn-0323.md, ../sources/sn-0332.md, ../sources/sn-0336.md, ../sources/sn-0338.md, ../sources/sn-0339.md, ../sources/sn-0340.md, ../sources/sn-0343.md, ../sources/sn-0344.md, ../sources/sn-0345.md, ../sources/sn-0346.md, ../sources/sn-0348.md, ../sources/sn-0349.md, ../sources/sn-0352.md, ../sources/sn-0354.md, ../sources/sn-0355.md, ../sources/sn-0356.md, ../sources/sn-0358.md, ../sources/sn-0359.md, ../sources/sn-0360.md, ../sources/sn-0362.md, ../sources/sn-0363.md, ../sources/sn-0364.md, ../sources/sn-0365.md, ../sources/sn-0368.md, ../sources/sn-0370.md, ../sources/sn-0371.md, ../sources/sn-0372.md, ../sources/sn-0373.md, ../sources/sn-0374.md, ../sources/sn-0376.md, ../sources/sn-0377.md, ../sources/sn-0378.md, ../sources/sn-0381.md, ../sources/sn-0382.md, ../sources/sn-0384.md, ../sources/sn-0385.md, ../sources/sn-0387.md, ../sources/sn-0388.md, ../sources/sn-0389.md]
 ---
 
 # SpinRite
@@ -100,6 +100,94 @@ Listener Taylor Hornby's 4 TB WD SSD lost its slow regions and system freezes af
 A listener proposes a "continuous SpinRite" driver that rewrites stale SSD sectors; Steve says he has plans along those lines (#1101).
 
 A tester and Claude extended CSMWrap so SpinRite runs on UEFI-only PCs; Steve plans a free 6.2 and a SpinRite 7 with native NVMe and USB drivers (#1104).
+
+In episode 300 (May 2011) a listener shared a tip: when SpinRite paused because a laptop drive was overheating, he placed the laptop over a washcloth-covered bag of ice, and SpinRite completed the repair.
+
+In episode 303 (June 2011) a listener reported that both of his network cards came back to life after a three-hour SpinRite Level 2 run. Steve attributed this to drive problems SpinRite fixed silently plus an intermittent connection.
+
+In August 2011 (episode 312) Steve explained that SpinRite's occasional red division-overflow errors come from bugs in rarely exercised BIOS code, since SpinRite still uses the BIOS. The next major SpinRite would stop using the BIOS entirely. A listener in Afghanistan also used VNC and a phone call to guide his mother through a SpinRite repair.
+
+In August 2011 (episode 313) a business owner reported that SpinRite made his failed drive readable enough to save critical customer files, though Windows itself had to be reinstalled. Steve's moral was to run SpinRite routinely before drives degrade too far.
+
+In 2011 a listener used SpinRite to revive a failed USB hard drive in under two hours. In the same episode Steve said drives stored unused risk stiction and startup failures rather than magnetic bit decay, and that SpinRite's read and rewrite pass reverifies the data.
+
+In October 2011 a listener used SpinRite 6.0 to recover his wife's Android phone SD card after professional recovery was quoted at over $800, which Steve called another unexpected use.
+
+In December 2011 Steve explained that running SpinRite before cloning a failing drive lets imaging tools such as Clonezilla succeed where a single read error would stop them, as SpinRite once rescued Microsoft's FAT16-to-FAT32 conversions; a consultant also reported running SpinRite remotely on a client's PC 72 miles away.
+
+In January 2012 Steve explained to a new listener what SpinRite does: drives silently correct small, growing media defects with error correction, and SpinRite's passes that read, invert, rewrite and reread every sector show the drive which sectors are deteriorating so it relocates them early; for sectors the drive cannot read, SpinRite approaches from different directions and uses DynaStat to reconstruct missing data. He said SpinRite 6.1 would be a free update.
+
+In February 2012 Steve called chkdsk plus defrag a "poor man's SpinRite" because it makes a drive read and rewrite its data, advised never defragging SSDs since writes wear them, and said for the first time that a SpinRite Level 1 read-only pass benefits SSDs by letting their controllers detect weakening cells; he also noted SpinRite works with DOS screen readers added to its bootable USB.
+
+In February 2012 a one-man computer business reported that, after quick fixes and a Level 2 scan failed, an 18-hour SpinRite Level 3 run brought back all the folders and files on a client's dead external drive.
+
+In early 2012 a listener used SpinRite Level 2 to revive a grinding Windows 98 drive so DBAN could wipe it. Steve said SpinRite 6.1 would be a free upgrade for 6.0 owners aimed at 4K-sector, SATA and hybrid drives, and that a later version would add secure wiping.
+
+In March 2012 a listener shared a SpinRite tip: for drives that stall at levels 2 through 5, first run the read-only Level 1, which lets the drive discover and relocate bad spots, then run the higher levels; this fully repaired a failing Western Digital MyBook drive.
+
+In March 2012 Steve told a would-be buyer not to wait for SpinRite 6.1: it would be free for 6.0 owners and would update SpinRite for SATA, larger drives, buggy BIOSes, Ultra DMA, hybrid drives and 4K sectors, but would only start after his testimonials, Off The Grid and cookie projects.
+
+In a March 2012 listener story, a college network administrator who insists clients buy SpinRite when it saves their drive used a Level 2 run to revive a student's laptop that hung at the Windows start screen, even though no bad sectors were reported.
+
+In 2012 Steve recalled that Compaq used SpinRite on its loading dock to prequalify over-ordered drives and return the weaker ones, which pushed manufacturers to create SMART; SpinRite shows SMART parameters and the rate of error correction while it runs.
+
+In 2012 Steve explained that SpinRite's x86 assembly code ties it to Intel processors, so Apple's move to Intel made a Mac version feasible; SpinRite 6.1 would remove its remaining BIOS dependence and add 4K-sector, hybrid-drive, secure-erase and SATA improvements as a free upgrade, with EFI support later. A listener used it to recover an iMac drive an Apple Store genius had declared beyond repair.
+
+In April 2012 a listener ran SpinRite at Level 5 on the 80GB drives of two eight-year-old DirecTV TiVos that were acting up; no errors were reported, but both TiVos returned to normal.
+
+In 2012 Steve explained that SpinRite's "cabling errors" count SATA transfer checksum failures that nothing else reports: a listener's bad motherboard SATA cables caused retries, a 1,028-hour estimate and undetected corruption, and new cables let SpinRite finish in under five hours. Because the checksum is simple, bad data can be written without either side noticing; reseating connectors often helps.
+
+In 2012 a Bulgarian listener revived a laptop drive damaged in a car crash by running SpinRite Level 1, then Level 4 for 96 hours and again, recovering the one folder his cousin needed.
+
+After a magnitude 5.8 earthquake struck Bulgaria in May 2012, a technician in Sofia reported using SpinRite at Level 4, often twice, to revive more than 180 drives damaged when running PCs fell over, from 20GB UDMA/33 to 1TB SATA drives.
+
+In 2012 Steve explained SpinRite's DynaStat screen: it visualizes the statistical database SpinRite builds while sampling an unreadable 4,096-bit sector up to 2,000 times, starting at the first bad bit, and SpinRite returns whatever bits it can even when the sector never reads correctly. He also described breadboarding a breath ketone meter, the "Ketoflute."
+
+In June 2012 a listener revived a 16GB SD card that would not boot his Raspberry Pi by running SpinRite at Level 2; Steve advised Level 1 or 2 for flash media so the controller verifies and relocates weak sectors, and avoiding Level 4's write cycles.
+
+In June 2012 a motorcyclist reported SpinRite recovered three days of photos from a corrupted 32GB USB thumb drive after a 7,000-mile trip; Steve noted that flash media relies on error correction for drifting multi-level cell voltages, so SpinRite remains useful as storage stops spinning.
+
+Episode 360 (2012) featured an IT manager who revived a family friend's Windows XP PC that froze at the splash screen by running SpinRite at Level 2 for about three hours.
+
+In 2012 a dental-industry computer technician used SpinRite to recover bad sectors on a machine that would not fully boot Windows, which let him image the drive to a new one.
+
+In 2012 Steve began building HTML5 canvas animations in hand-written JavaScript for a short video explaining how drives store data and what SpinRite does. A Dallas network admin also fixed a lab PC with an unmountable volume using SpinRite Level 2.
+
+In 2012 a newsgroup user ran SpinRite 6 for about five hours on a Dell that reported "Primary hard disk 0 not found," after which Windows booted again.
+
+In August 2012 a listener ran SpinRite for over 113 hours across eight sessions, once 13 hours on a single sector, on a failing HP drive that would not boot, and recovered more than 99.999 percent of his files. Steve was also building HTML5 canvas animations for a SpinRite explainer video.
+
+In 2012 Steve recalled that SpinRite began as a nondestructive low-level reformatter that found the optimal MFM interleave (IBM's XT shipped at 6:1, Western Digital's 1003 controller at 3:1 when clones needed 4:1), giving up to 425 percent speedups. A listener's daily freezes also stopped after a SpinRite run that reported nothing fixed.
+
+In September 2012 a listener whose drive showed an unmountable boot volume, after a Dell tech and Maxtor's utility said to replace it and recovery quotes of 400 to 2,700 dollars, let SpinRite run over a weekend and booted normally.
+
+In 2012 Steve explained that SpinRite Level 1 is read-only, yet can still recover a sector: when a read fails, it disables caching, seeks elsewhere and returns from a different position, repeating until the drive succeeds once, at which point the drive itself relocates the data to a spare and SpinRite marks a green R. He also announced a free SpinRite 6.1 update.
+
+In October 2012 a listener tweeted that SpinRite recovered his entire 1.5 TB main drive, OS and all, after it crashed overnight.
+
+In October 2012 a consultant reported that SpinRite Level 1 revived an aging Intel X25-M SSD that was causing OS problems. Steve recommended Level 1 for SSDs and Level 2 for hard drives, explaining that SSD controllers also rely on error correction and will rewrite or remap marginal cells after SpinRite reads them.
+
+In October 2012 Steve explained that because modern PRML drives whiten and encode data in several stages, SpinRite no longer writes worst-case test patterns; Level 4 reads each sector, writes its inverse, verifies, then rewrites and verifies the original, so it writes about twice the drive's capacity, which is why Levels 1 or 2 are recommended for SSDs.
+
+In 2012 a UK security company used SpinRite overnight on the proprietary-format drive of an overheated CCTV recorder, recovered the evidential images, and the criminals pleaded guilty; the firm added twice-yearly SpinRite checks to its maintenance contract.
+
+In November 2012 a Connecticut listener whose motherboard was fried by storm surges and whose drive and backup image partition became unreadable used SpinRite to repair 12 sectors and restored his system with no files lost.
+
+In November 2012 a listener whose new Lenovo's mSATA SSD lost its ground connection (he had taped it instead of using the missing screw) found the drive hosed; after fixing the mounting, SpinRite Level 2 repaired it in half an hour.
+
+In episode 381 (2012) Steve explained why a data center lost whole drive arrays when its fire-suppression gas released at 2,200 PSI: track densities are now so high that sound and vibration push heads off track, and data written during vibration ends up permanently off track, which SpinRite is designed to recover. A listener's 'SpinRite fixed my drive, and nobody cares' story described fixing a boot error with a partial level 2 run.
+
+In episode 382 Steve announced that the 2012 Christmas special would be a restored 1990 Hi8 video of him explaining at a SofSel 'SofTeach' event how hard drives die and how SpinRite deals with it; a listener's 'SpinRite Equals Cookies' story told of reviving a Vista laptop holding the only photos of Hurricane Sandy damage.
+
+The 2012 holiday special (episode 384) replayed Steve's 1990 SofSel SofTeach talk on SpinRite's origins: his SPINTEST tool showed that many clone PCs needed 17 revolutions per track because of a too-tight interleave, reformatting at 4:1 gave a 425 percent speedup, and a planned long weekend became a year of work on the first non-destructive low-level reformatter, written in about 500 KB of assembly language. In 1990 SpinRite optimized interleave, refreshed the low-level format against alignment drift and scrubbed the surface for defects.
+
+In episode 385 (2013) Steve explained that SpinRite's benefit on modern drives is to get the drive to notice sectors whose error correction is growing and relocate them before they become uncorrectable, and that SpinRite 6 is the first version to monitor SMART in real time while it works.
+
+In episode 387 (2013) Steve explained a listener's tweet showing SpinRite's map of a six-month-old Crucial 500 GB SSD full of unrecovered sectors: run on level 2, which is read-only but allowed to repair, SpinRite got the Mac booting again within an hour. Read-only scans are as good for SSDs as for hard drives because the controller only discovers weak sectors when it reads them; level 4's writes are pointless on SSDs.
+
+In episode 388 (2013) Steve shared Troy Thompson's 2007 'SpinRite - Review by a Fan', reporting about four drive recoveries a year at his company under a site license, preventive runs on new systems, a recovery from a clicking drive, and advice to watch SMART reallocation events and rising ECC or seek error rates, which SpinRite shows per megabyte.
+
+In episode 389 (2013) listener Dan Fox published a how-to for running SpinRite in a VirtualBox VM on Windows 7, Mac or Linux (bit.ly/srvm), and another listener reported a three-week SpinRite run that recovered 500 irreplaceable photos from his father-in-law's dead drive.
 
 # Related
 
@@ -487,6 +575,50 @@ A tester and Claude extended CSMWrap so SpinRite runs on UEFI-only PCs; Steve pl
 * [SN 1094 - AI Patching Shortcomings](../sources/sn-1094.md)
 * [SN 1101 - ECDSA'S CURVES ORIGIN](../sources/sn-1101.md)
 * [SN 1104 - The Hole in OpenSSH](../sources/sn-1104.md)
+* [SN 0300 - Listener Feedback #117](../sources/sn-0300.md)
+* [SN 0303 - Password Haystacks](../sources/sn-0303.md)
+* [SN 0312 - Listener Feedback #123](../sources/sn-0312.md)
+* [SN 0313 - How The Internet Works: ICMP & UDP](../sources/sn-0313.md)
+* [SN 0320 - Listener Feedback #127](../sources/sn-0320.md)
+* [SN 0323 - TCP Pt. 2 - Attacking TCP](../sources/sn-0323.md)
+* [SN 0332 - Listener Feedback #133](../sources/sn-0332.md)
+* [SN 0336 - Listener Feedback #135](../sources/sn-0336.md)
+* [SN 0338 - Listener Feedback #136](../sources/sn-0338.md)
+* [SN 0339 - "ScriptNo" for Chrome](../sources/sn-0339.md)
+* [SN 0340 - Listener Feedback #137](../sources/sn-0340.md)
+* [SN 0343 - HTTP & SPDY](../sources/sn-0343.md)
+* [SN 0344 - Listener Feedback #139](../sources/sn-0344.md)
+* [SN 0345 - Buffer Bloat](../sources/sn-0345.md)
+* [SN 0346 - Listener Feedback #140](../sources/sn-0346.md)
+* [SN 0348 - Listener Feedback #141](../sources/sn-0348.md)
+* [SN 0349 - Cloud Solutions](../sources/sn-0349.md)
+* [SN 0352 - Listener Feedback #143](../sources/sn-0352.md)
+* [SN 0354 - Listener Feedback #144](../sources/sn-0354.md)
+* [SN 0355 - Poking Holes in TCP](../sources/sn-0355.md)
+* [SN 0356 - Listener Feedback #145](../sources/sn-0356.md)
+* [SN 0358 - Listener Feedback #146](../sources/sn-0358.md)
+* [SN 0359 - Coddling Our Buffers](../sources/sn-0359.md)
+* [SN 0360 - Listener Feedback #147](../sources/sn-0360.md)
+* [SN 0362 - Listener Feedback #148](../sources/sn-0362.md)
+* [SN 0363 - Ali Baba's Cave ... and Zero-Knowledge Interactive Proofs](../sources/sn-0363.md)
+* [SN 0364 - Mat Honan's Weekend](../sources/sn-0364.md)
+* [SN 0365 - Listener Feedback #149](../sources/sn-0365.md)
+* [SN 0368 - Listener Feedback #150](../sources/sn-0368.md)
+* [SN 0370 - Mark Russinovich & Other News](../sources/sn-0370.md)
+* [SN 0371 - Listener Feedback #151](../sources/sn-0371.md)
+* [SN 0372 - NFC - Near Field Communications](../sources/sn-0372.md)
+* [SN 0373 - Listener Feedback #152](../sources/sn-0373.md)
+* [SN 0374 - ECC - Elliptic Curve Cryptography](../sources/sn-0374.md)
+* [SN 0376 - Fully Homomorphic Encryption (FHE)](../sources/sn-0376.md)
+* [SN 0377 - Listener Feedback #154](../sources/sn-0377.md)
+* [SN 0378 - Microsoft: Security, Privacy & DNT](../sources/sn-0378.md)
+* [SN 0381 - Listener Feedback #156](../sources/sn-0381.md)
+* [SN 0382 - QR Codes](../sources/sn-0382.md)
+* [SN 0384 - Once Upon a Time](../sources/sn-0384.md)
+* [SN 0385 - Listener Feedback #158](../sources/sn-0385.md)
+* [SN 0387 - Listener Feedback #159](../sources/sn-0387.md)
+* [SN 0388 - Memory Hard Problems](../sources/sn-0388.md)
+* [SN 0389 - Listener Feedback #160](../sources/sn-0389.md)
 
 # Citations
 
@@ -857,3 +989,47 @@ A tester and Claude extended CSMWrap so SpinRite runs on UEFI-only PCs; Steve pl
 [365] [SN 1094 - AI Patching Shortcomings](../sources/sn-1094.md)
 [366] [SN 1101 - ECDSA'S CURVES ORIGIN](../sources/sn-1101.md)
 [367] [SN 1104 - The Hole in OpenSSH](../sources/sn-1104.md)
+[368] [SN 0300 - Listener Feedback #117](../sources/sn-0300.md)
+[369] [SN 0303 - Password Haystacks](../sources/sn-0303.md)
+[370] [SN 0312 - Listener Feedback #123](../sources/sn-0312.md)
+[371] [SN 0313 - How The Internet Works: ICMP & UDP](../sources/sn-0313.md)
+[372] [SN 0320 - Listener Feedback #127](../sources/sn-0320.md)
+[373] [SN 0323 - TCP Pt. 2 - Attacking TCP](../sources/sn-0323.md)
+[374] [SN 0332 - Listener Feedback #133](../sources/sn-0332.md)
+[375] [SN 0336 - Listener Feedback #135](../sources/sn-0336.md)
+[376] [SN 0338 - Listener Feedback #136](../sources/sn-0338.md)
+[377] [SN 0339 - "ScriptNo" for Chrome](../sources/sn-0339.md)
+[378] [SN 0340 - Listener Feedback #137](../sources/sn-0340.md)
+[379] [SN 0343 - HTTP & SPDY](../sources/sn-0343.md)
+[380] [SN 0344 - Listener Feedback #139](../sources/sn-0344.md)
+[381] [SN 0345 - Buffer Bloat](../sources/sn-0345.md)
+[382] [SN 0346 - Listener Feedback #140](../sources/sn-0346.md)
+[383] [SN 0348 - Listener Feedback #141](../sources/sn-0348.md)
+[384] [SN 0349 - Cloud Solutions](../sources/sn-0349.md)
+[385] [SN 0352 - Listener Feedback #143](../sources/sn-0352.md)
+[386] [SN 0354 - Listener Feedback #144](../sources/sn-0354.md)
+[387] [SN 0355 - Poking Holes in TCP](../sources/sn-0355.md)
+[388] [SN 0356 - Listener Feedback #145](../sources/sn-0356.md)
+[389] [SN 0358 - Listener Feedback #146](../sources/sn-0358.md)
+[390] [SN 0359 - Coddling Our Buffers](../sources/sn-0359.md)
+[391] [SN 0360 - Listener Feedback #147](../sources/sn-0360.md)
+[392] [SN 0362 - Listener Feedback #148](../sources/sn-0362.md)
+[393] [SN 0363 - Ali Baba's Cave ... and Zero-Knowledge Interactive Proofs](../sources/sn-0363.md)
+[394] [SN 0364 - Mat Honan's Weekend](../sources/sn-0364.md)
+[395] [SN 0365 - Listener Feedback #149](../sources/sn-0365.md)
+[396] [SN 0368 - Listener Feedback #150](../sources/sn-0368.md)
+[397] [SN 0370 - Mark Russinovich & Other News](../sources/sn-0370.md)
+[398] [SN 0371 - Listener Feedback #151](../sources/sn-0371.md)
+[399] [SN 0372 - NFC - Near Field Communications](../sources/sn-0372.md)
+[400] [SN 0373 - Listener Feedback #152](../sources/sn-0373.md)
+[401] [SN 0374 - ECC - Elliptic Curve Cryptography](../sources/sn-0374.md)
+[402] [SN 0376 - Fully Homomorphic Encryption (FHE)](../sources/sn-0376.md)
+[403] [SN 0377 - Listener Feedback #154](../sources/sn-0377.md)
+[404] [SN 0378 - Microsoft: Security, Privacy & DNT](../sources/sn-0378.md)
+[405] [SN 0381 - Listener Feedback #156](../sources/sn-0381.md)
+[406] [SN 0382 - QR Codes](../sources/sn-0382.md)
+[407] [SN 0384 - Once Upon a Time](../sources/sn-0384.md)
+[408] [SN 0385 - Listener Feedback #158](../sources/sn-0385.md)
+[409] [SN 0387 - Listener Feedback #159](../sources/sn-0387.md)
+[410] [SN 0388 - Memory Hard Problems](../sources/sn-0388.md)
+[411] [SN 0389 - Listener Feedback #160](../sources/sn-0389.md)

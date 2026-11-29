@@ -4,10 +4,10 @@ title: "TP-Link"
 description: "Router vendor; VPNFilter had a dedicated module for a TP-Link VPN router."
 entity_type: organization
 tags: [mirai, router, routers, security-now]
-timestamp: 2026-10-09T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0921.md, ../sources/sn-0922.md, ../sources/sn-0924.md, ../sources/sn-0854.md, ../sources/sn-0855.md, ../sources/sn-0665.md, ../sources/sn-0667.md]
+sources: [../sources/sn-0921.md, ../sources/sn-0922.md, ../sources/sn-0924.md, ../sources/sn-0854.md, ../sources/sn-0855.md, ../sources/sn-0665.md, ../sources/sn-0667.md, ../sources/sn-0335.md]
 ---
 
 # TP-Link
@@ -19,6 +19,8 @@ A Pwn2Own TP-Link flaw was patched in March 2023 yet Mirai operators reverse eng
 Listed among affected NetUSB products.
 
 The R600VPN was named, and a model-specific packet sniffing module showed targeted engineering.
+
+In January 2012 TP-Link routers were found to lack the WPS lockout the specification requires, making PIN brute-forcing fast.
 
 # Related
 
@@ -36,6 +38,7 @@ The R600VPN was named, and a model-specific packet sniffing module showed target
 * [SN 0855 - Inside the NetUSB Hack](../sources/sn-0855.md)
 * [SN 665 - VPNFilter](../sources/sn-0665.md)
 * [SN 667 - Zippity Do or Don't](../sources/sn-0667.md)
+* [SN 0335 - WiFi Protected (In)Security](../sources/sn-0335.md)
 
 # Citations
 
@@ -46,3 +49,4 @@ The R600VPN was named, and a model-specific packet sniffing module showed target
 [5] [SN 0855 - Inside the NetUSB Hack](../sources/sn-0855.md)
 [6] [SN 665 - VPNFilter](../sources/sn-0665.md)
 [7] [SN 667 - Zippity Do or Don't](../sources/sn-0667.md)
+[8] [SN 0335 - WiFi Protected (In)Security](../sources/sn-0335.md)

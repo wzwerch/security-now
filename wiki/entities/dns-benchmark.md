@@ -5,10 +5,10 @@ description: "GRC's DNS resolver speed tester, relaunched in 2025 as an inexpens
 aliases: ["DNS Benchmark Pro", "DNS Benchmark", "GRC DNS Nameserver Benchmark"]
 entity_type: software
 tags: [benchmark, dns, grc, security, tool]
-timestamp: 2026-11-22T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1010.md, ../sources/sn-1012.md, ../sources/sn-1033.md, ../sources/sn-1035.md, ../sources/sn-1045.md, ../sources/sn-1048.md, ../sources/sn-1057.md, ../sources/sn-1059.md, ../sources/sn-1000.md, ../sources/sn-1007.md, ../sources/sn-1013.md, ../sources/sn-1014.md, ../sources/sn-1025.md, ../sources/sn-1026.md, ../sources/sn-1027.md, ../sources/sn-1029.md, ../sources/sn-1031.md, ../sources/sn-1032.md, ../sources/sn-1038.md, ../sources/sn-1039.md, ../sources/sn-1040.md, ../sources/sn-1042.md, ../sources/sn-1049.md, ../sources/sn-1051.md, ../sources/sn-1052.md, ../sources/sn-1055.md, ../sources/sn-1056.md, ../sources/sn-1066.md, ../sources/sn-1067.md, ../sources/sn-1076.md, ../sources/sn-0944.md, ../sources/sn-0949.md, ../sources/sn-0955.md, ../sources/sn-0985.md, ../sources/sn-0999.md, ../sources/sn-0638.md, ../sources/sn-0639.md, ../sources/sn-0651.md, ../sources/sn-0657.md, ../sources/sn-0658.md, ../sources/sn-0588.md, ../sources/sn-0594.md, ../sources/sn-1099.md]
+sources: [../sources/sn-1010.md, ../sources/sn-1012.md, ../sources/sn-1033.md, ../sources/sn-1035.md, ../sources/sn-1045.md, ../sources/sn-1048.md, ../sources/sn-1057.md, ../sources/sn-1059.md, ../sources/sn-1000.md, ../sources/sn-1007.md, ../sources/sn-1013.md, ../sources/sn-1014.md, ../sources/sn-1025.md, ../sources/sn-1026.md, ../sources/sn-1027.md, ../sources/sn-1029.md, ../sources/sn-1031.md, ../sources/sn-1032.md, ../sources/sn-1038.md, ../sources/sn-1039.md, ../sources/sn-1040.md, ../sources/sn-1042.md, ../sources/sn-1049.md, ../sources/sn-1051.md, ../sources/sn-1052.md, ../sources/sn-1055.md, ../sources/sn-1056.md, ../sources/sn-1066.md, ../sources/sn-1067.md, ../sources/sn-1076.md, ../sources/sn-0944.md, ../sources/sn-0949.md, ../sources/sn-0955.md, ../sources/sn-0985.md, ../sources/sn-0999.md, ../sources/sn-0638.md, ../sources/sn-0639.md, ../sources/sn-0651.md, ../sources/sn-0657.md, ../sources/sn-0658.md, ../sources/sn-0588.md, ../sources/sn-0594.md, ../sources/sn-1099.md, ../sources/sn-0306.md, ../sources/sn-0346.md, ../sources/sn-0348.md]
 ---
 
 # GRC DNS Benchmark
@@ -40,6 +40,12 @@ Updated in April 2018 for the first time in a decade to include 1.1.1.1 and 9.9.
 Mentioned as a way to compare DNS providers such as OpenDNS. In SN 594 Steve explains that running it generates many parallel DNS queries, which led Cox to send some users false botnet warnings, and that fake copies of the tool appeared on malware sites.
 
 Red packet-loss bars across all resolvers revealed a friend's failing WiFi connection, a new diagnostic use (#1099).
+
+In episode 306 (June 2011) a listener argued that latency matters more than bandwidth, and Leo noted that switching from his ISP's DNS to OpenDNS made browsing feel about three times faster. Steve recommended GRC's DNS Benchmark to find the fastest resolvers for each location.
+
+In 2012 Steve recommended GRC's DNS Benchmark to a listener whom Netalyzr showed had slow, 340ms DNS lookups, noting it runs on Windows and under WINE on Linux and Mac.
+
+In 2012 Steve stressed that DNS servers are load-dependent, so the DNS Benchmark should be run in the morning, afternoon, evening and late at night before choosing a resolver; a listener found his DSL resolvers slowing sharply in the evening.
 
 # Related
 
@@ -99,6 +105,9 @@ Red packet-loss bars across all resolvers revealed a friend's failing WiFi conne
 * [SN 0588 - Listener Feedback #243](../sources/sn-0588.md)
 * [SN 0594 - A Look Into PHP Malware](../sources/sn-0594.md)
 * [SN 1099 - An Alien Mind](../sources/sn-1099.md)
+* [SN 0306 - Listener Feedback #120](../sources/sn-0306.md)
+* [SN 0346 - Listener Feedback #140](../sources/sn-0346.md)
+* [SN 0348 - Listener Feedback #141](../sources/sn-0348.md)
 
 # Citations
 
@@ -145,3 +154,6 @@ Red packet-loss bars across all resolvers revealed a friend's failing WiFi conne
 [41] [SN 0588 - Listener Feedback #243](../sources/sn-0588.md)
 [42] [SN 0594 - A Look Into PHP Malware](../sources/sn-0594.md)
 [43] [SN 1099 - An Alien Mind](../sources/sn-1099.md)
+[44] [SN 0306 - Listener Feedback #120](../sources/sn-0306.md)
+[45] [SN 0346 - Listener Feedback #140](../sources/sn-0346.md)
+[46] [SN 0348 - Listener Feedback #141](../sources/sn-0348.md)

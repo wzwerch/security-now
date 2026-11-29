@@ -5,10 +5,10 @@ description: "Russian antivirus company banned from US sales by the Commerce Dep
 aliases: ["Kaspersky Lab"]
 entity_type: organization
 tags: [antivirus, apt, geopolitics, ios, ransomware, research, russia, security-now]
-timestamp: 2026-11-15T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1012.md, ../sources/sn-0926.md, ../sources/sn-0929.md, ../sources/sn-0931.md, ../sources/sn-0933.md, ../sources/sn-0955.md, ../sources/sn-0956.md, ../sources/sn-0980.md, ../sources/sn-0985.md, ../sources/sn-0993.md, ../sources/sn-0995.md, ../sources/sn-0704.md, ../sources/sn-0706.md, ../sources/sn-0707.md, ../sources/sn-0710.md, ../sources/sn-0713.md, ../sources/sn-0728.md, ../sources/sn-0739.md, ../sources/sn-0775.md, ../sources/sn-0780.md, ../sources/sn-0781.md, ../sources/sn-0647.md, ../sources/sn-0650.md, ../sources/sn-0503.md, ../sources/sn-0521.md, ../sources/sn-0527.md, ../sources/sn-0400.md, ../sources/sn-0402.md]
+sources: [../sources/sn-1012.md, ../sources/sn-0926.md, ../sources/sn-0929.md, ../sources/sn-0931.md, ../sources/sn-0933.md, ../sources/sn-0955.md, ../sources/sn-0956.md, ../sources/sn-0980.md, ../sources/sn-0985.md, ../sources/sn-0993.md, ../sources/sn-0995.md, ../sources/sn-0704.md, ../sources/sn-0706.md, ../sources/sn-0707.md, ../sources/sn-0710.md, ../sources/sn-0713.md, ../sources/sn-0728.md, ../sources/sn-0739.md, ../sources/sn-0775.md, ../sources/sn-0780.md, ../sources/sn-0781.md, ../sources/sn-0647.md, ../sources/sn-0650.md, ../sources/sn-0503.md, ../sources/sn-0521.md, ../sources/sn-0527.md, ../sources/sn-0400.md, ../sources/sn-0402.md, ../sources/sn-0302.md, ../sources/sn-0309.md, ../sources/sn-0348.md, ../sources/sn-0355.md, ../sources/sn-0388.md]
 ---
 
 # Kaspersky
@@ -40,6 +40,16 @@ Kaspersky set up a no-ransom service after acquiring decryption keys for CoinVau
 Reuters ex-employees alleged false-positive seeding (denied); Tavis Ormandy later found easily exploitable bugs in its products.
 
 Its HTTPS-intercepting proxy breaks certificate validation, a Windows patch caused blue screens with its software, and its statistics put Java in half of exploit-based attacks.
+
+In May 2011 (episode 302) Kaspersky reverse-engineered a 64-bit Banker rootkit found in Brazil that targets online banking credentials. Steve walked through each stage of the infection.
+
+In July 2011 (episode 309) Kaspersky discovered the Cidox rootkit, which gains a pre-boot foothold by subverting the NTFS Initial Program Loader instead of the master boot record.
+
+In April 2012 Kaspersky Lab reverse engineered the Flashback botnet's domain generation algorithm, registered the domain krymbrjasnof.com before the bots would look for it, and counted about 670,000 infected Macs, passively fingerprinting 98.41 percent as OS X; it published a lookup site keyed by Mac UUID and a removal tool.
+
+In May 2012 Kaspersky discovered the Flame espionage malware while investigating disk-wiping attacks in the Middle East at the ITU's request, calling it the most sophisticated malware ever found, dwarfing Stuxnet and Duqu.
+
+In January 2013 (episode 388) Kaspersky Lab, investigating at a client's request, exposed the Red October espionage network and kept studying it by registering six of its expired command-and-control domains as sinkholes, which drew tens of thousands of connections from still-infected machines; Steve noted Kaspersky waits to publish until it has learned all it can, since disclosure kills the operation.
 
 # Related
 
@@ -87,6 +97,11 @@ Its HTTPS-intercepting proxy breaks certificate validation, a Windows patch caus
 * [SN 0527 - Listener Feedback #219](../sources/sn-0527.md)
 * [SN 0400 - VPN Solutions](../sources/sn-0400.md)
 * [SN 0402 - BitTorrent Sync](../sources/sn-0402.md)
+* [SN 0302 - Listener Feedback #118](../sources/sn-0302.md)
+* [SN 0309 - How the Internet Works, Part 1](../sources/sn-0309.md)
+* [SN 0348 - Listener Feedback #141](../sources/sn-0348.md)
+* [SN 0355 - Poking Holes in TCP](../sources/sn-0355.md)
+* [SN 0388 - Memory Hard Problems](../sources/sn-0388.md)
 
 # Citations
 
@@ -118,3 +133,8 @@ Its HTTPS-intercepting proxy breaks certificate validation, a Windows patch caus
 [26] [SN 0527 - Listener Feedback #219](../sources/sn-0527.md)
 [27] [SN 0400 - VPN Solutions](../sources/sn-0400.md)
 [28] [SN 0402 - BitTorrent Sync](../sources/sn-0402.md)
+[29] [SN 0302 - Listener Feedback #118](../sources/sn-0302.md)
+[30] [SN 0309 - How the Internet Works, Part 1](../sources/sn-0309.md)
+[31] [SN 0348 - Listener Feedback #141](../sources/sn-0348.md)
+[32] [SN 0355 - Poking Holes in TCP](../sources/sn-0355.md)
+[33] [SN 0388 - Memory Hard Problems](../sources/sn-0388.md)

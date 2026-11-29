@@ -4,10 +4,10 @@ title: "Tavis Ormandy"
 description: "Google Project Zero researcher who found Cloudbleed, LastPass flaws and the Microsoft malware engine bug."
 entity_type: person
 tags: [google, password-managers, project-zero, researcher, security, vulnerability-research]
-timestamp: 2026-10-09T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0822.md, ../sources/sn-0728.md, ../sources/sn-0732.md, ../sources/sn-0759.md, ../sources/sn-0601.md, ../sources/sn-0604.md, ../sources/sn-0605.md, ../sources/sn-0606.md, ../sources/sn-0607.md, ../sources/sn-0611.md, ../sources/sn-0616.md, ../sources/sn-0618.md, ../sources/sn-0641.md, ../sources/sn-0642.md, ../sources/sn-0648.md, ../sources/sn-0652.md, ../sources/sn-0678.md, ../sources/sn-0542.md, ../sources/sn-0546.md, ../sources/sn-0548.md, ../sources/sn-0596.md, ../sources/sn-0597.md]
+sources: [../sources/sn-0822.md, ../sources/sn-0728.md, ../sources/sn-0732.md, ../sources/sn-0759.md, ../sources/sn-0601.md, ../sources/sn-0604.md, ../sources/sn-0605.md, ../sources/sn-0606.md, ../sources/sn-0607.md, ../sources/sn-0611.md, ../sources/sn-0616.md, ../sources/sn-0618.md, ../sources/sn-0641.md, ../sources/sn-0642.md, ../sources/sn-0648.md, ../sources/sn-0652.md, ../sources/sn-0678.md, ../sources/sn-0542.md, ../sources/sn-0546.md, ../sources/sn-0548.md, ../sources/sn-0596.md, ../sources/sn-0597.md, ../sources/sn-0314.md]
 ---
 
 # Tavis Ormandy
@@ -33,6 +33,8 @@ Found the Ghostscript flaws and repeats an annual reminder to disable its coders
 In 2016 Ormandy reported serious flaws in Trend Micro's password manager component and in Comodo's Chromodo browser and GeekBuddy tools, publishing the exchanges after the 90-day deadline. Steve repeatedly cited him as an example of responsible disclosure meeting vendor indifference.
 
 Found the WebEx extension flaw (SN 596).
+
+In August 2011 (episode 314) Google's Tavis Ormandy said he had reported 400 Flash bugs that Adobe counted as about 80 CVEs. Adobe's Brad Arkin argued over how CVEs should be counted, and a SANS editor answered that Adobe should find the fundamental pattern behind so many bugs.
 
 # Related
 
@@ -79,6 +81,7 @@ Found the WebEx extension flaw (SN 596).
 * [SN 0548 - DDoS Attack Mitigation](../sources/sn-0548.md)
 * [SN 0596 - Password Complexity Calculations](../sources/sn-0596.md)
 * [SN 0597 - Traitors in Our Midst](../sources/sn-0597.md)
+* [SN 0314 - Listener Feedback #124](../sources/sn-0314.md)
 
 # Citations
 
@@ -104,3 +107,4 @@ Found the WebEx extension flaw (SN 596).
 [20] [SN 0548 - DDoS Attack Mitigation](../sources/sn-0548.md)
 [21] [SN 0596 - Password Complexity Calculations](../sources/sn-0596.md)
 [22] [SN 0597 - Traitors in Our Midst](../sources/sn-0597.md)
+[23] [SN 0314 - Listener Feedback #124](../sources/sn-0314.md)

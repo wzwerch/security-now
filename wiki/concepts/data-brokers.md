@@ -3,10 +3,10 @@ type: Concept
 title: "Data brokers and DROP"
 description: "Companies trading personal data; California's DROP lets residents request mass deletion."
 tags: [california, privacy]
-timestamp: 2026-11-22T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1060.md, ../sources/sn-1061.md, ../sources/sn-0913.md, ../sources/sn-0959.md, ../sources/sn-0966.md, ../sources/sn-0971.md, ../sources/sn-0988.md, ../sources/sn-0993.md, ../sources/sn-0995.md, ../sources/sn-0996.md, ../sources/sn-0404.md, ../sources/sn-1096.md]
+sources: [../sources/sn-1060.md, ../sources/sn-1061.md, ../sources/sn-0913.md, ../sources/sn-0959.md, ../sources/sn-0966.md, ../sources/sn-0971.md, ../sources/sn-0988.md, ../sources/sn-0993.md, ../sources/sn-0995.md, ../sources/sn-0996.md, ../sources/sn-0404.md, ../sources/sn-1096.md, ../sources/sn-0327.md]
 ---
 
 # Data brokers and DROP
@@ -24,6 +24,8 @@ NPD and MC2 Data exposures; PayPal's data sharing; Steve proposes bonding and in
 Acxiom, Datalogix, Epsilon and BlueKai in Facebook ads.
 
 DROP deletions became mandatory on 1 August 2026 for 662 registered brokers; Steve's request shows 393 still pending (#1096).
+
+At a November 2011 privacy conference Steve heard that the government is a major buyer of aggregated personal data it could not legally obtain without a warrant, and the story of a man repeatedly denied jobs because a decades-old conviction was his top search result, which Reputation.com helped address.
 
 # Related
 
@@ -48,6 +50,7 @@ DROP deletions became mandatory on 1 August 2026 for 662 registered brokers; Ste
 * [SN 0996 - BIMI (Up Scotty)](../sources/sn-0996.md)
 * [SN 0404 - EFF: How Facebook Monetizes](../sources/sn-0404.md)
 * [SN 1096 - Are We the Krell?](../sources/sn-1096.md)
+* [SN 0327 - Internet Privacy Update](../sources/sn-0327.md)
 
 # Citations
 
@@ -63,3 +66,4 @@ DROP deletions became mandatory on 1 August 2026 for 662 registered brokers; Ste
 [10] [SN 0996 - BIMI (Up Scotty)](../sources/sn-0996.md)
 [11] [SN 0404 - EFF: How Facebook Monetizes](../sources/sn-0404.md)
 [12] [SN 1096 - Are We the Krell?](../sources/sn-1096.md)
+[13] [SN 0327 - Internet Privacy Update](../sources/sn-0327.md)

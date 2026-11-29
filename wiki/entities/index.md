@@ -4,6 +4,7 @@ _Named things reused across domains: products, devices, services, software, peop
 
 # Software
 
+
 * [1Blocker](1blocker.md) - Power-user iOS content blocker.
 * [acme.sh](acme-sh.md) - Shell-based ACME client.
 * [Acunetix](acunetix.md) - Commercial web vulnerability scanner Steve rejected for withholding details.
@@ -13,6 +14,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [AES Crypt](aes-crypt.md) - Free cross-platform file encryption utility.
 * [AFNetworking](afnetworking.md) - Popular iOS networking library with certificate-validation problems in 2015.
 * [AirDroid](airdroid.md) - Android remote management app with weak crypto.
+* [Amazon Silk](amazon-silk.md) - Amazon's cloud-accelerated browser for the Kindle Fire, which proxies browsing through Amazon's servers.
 * [Android](android.md) - Google's mobile OS, the subject of many 2018 vulnerability reports.
 * [Android Mediaserver (Stagefright)](android-mediaserver.md) - Privileged Android media-processing service repeatedly patched for remote code execution flaws.
 * [Angler exploit kit](angler-exploit-kit.md) - Exploit kit used in malvertising and compromised-site campaigns.
@@ -25,6 +27,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Apple Assistive Access](apple-assistive-access.md) - iOS 17 accessibility mode that doubles as a locked-down kids' phone.
 * [Apple QuickTime for Windows](quicktime.md) - Apple media player whose Windows edition was discontinued in 2016 with unpatched heap flaws.
 * [AppLocker](applocker.md) - Windows application allow/deny policy feature.
+* [Arq](arq.md) - Haystack Software's Mac backup app that encrypts locally and stores to the user's own cloud account.
 * [ARTEX](artex.md) - Chinese open-source "Automated Reconnaissance & Threat Exposure Analyzer" agentic pentest tool.
 * [Ascon](ascon.md) - Lightweight authenticated encryption and hashing family selected by NIST.
 * [ASUS Live Update](asus-live-update.md) - ASUS update utility abused in the 2018 ShadowHammer supply-chain attack.
@@ -32,6 +35,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Authy](authy.md) - TOTP app.
 * [AutoIt](autoit.md) - Free Windows scripting language that compiles to standalone executables.
 * [Autosploit](autosploit.md) - Tool combining Shodan search with Metasploit modules.
+* [AxCrypt](axcrypt.md) - Free standalone AES-256 file encryption utility for Windows.
 * [BackSwap](backswap.md) - Banking trojan that injects script by simulating keystrokes.
 * [BazarLoader](bazarloader.md) - Signed in-memory loader used as the entry point in a Ryuk attack.
 * [BeamGun](beamgun.md) - Open source Windows tool blocking rogue USB keyboards and network adapters.
@@ -39,9 +43,11 @@ _Named things reused across domains: products, devices, services, software, peop
 * [BIND](bind.md) - The reference DNS server software.
 * [BitLocker](bitlocker.md) - Windows disk encryption, subject of key escrow and the YellowKey bypass.
 * [Bitmessage](bitmessage.md) - Peer-to-peer broadcast messaging system.
+* [BitTorrent](bittorrent.md) - Peer-to-peer file-sharing protocol in which participants' IP addresses are visible to each other.
 * [BitTorrent Sync](bittorrent-sync.md) - Peer-to-peer folder synchronization tool.
 * [Bitwarden](bitwarden.md) - Open-source cross-platform password manager recommended on the show, including for Passkeys.
 * [BlackBerry Messenger](blackberry-messenger.md) - BlackBerry's chat service, ported to iOS and Android in 2013.
+* [Blackhole exploit kit](blackhole-exploit-kit.md) - Commercial crimeware kit that attacks site visitors with known browser and plugin exploits.
 * [BlackPOS](blackpos.md) - Point-of-sale memory-scraping malware.
 * [Boa web server](boa-web-server.md) - Tiny web server last updated in 2005 yet embedded in IoT and ICS devices.
 * [BoringSSL](boringssl.md) - Google's fork of OpenSSL, announced June 2014.
@@ -53,7 +59,9 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Bullrun](bullrun.md) - NSA program for defeating encryption.
 * [Bumblebee loader](bumblebee-loader.md) - Malware loader delivered by phishing that paves the way for Cobalt Strike and ransomware.
 * [CAIDA Spoofer](caida-spoofer.md) - Client that tests whether a network allows forged source addresses.
+* [Carna botnet](carna-botnet.md) - Research botnet built on devices with default Telnet logins to produce the 2012 Internet Census.
 * [CCleaner](ccleaner.md) - Windows cleanup utility whose 5.33 installer was backdoored in 2017.
+* [Certificate Patrol](certificate-patrol.md) - Firefox add-on that caches site certificates and warns when they change.
 * [CertWatch](certwatch.md) - Freeware by Beau Blaser that alerts on additions or removals in Windows certificate stores.
 * [checkra1n](checkra1n.md) - iOS jailbreak built on the checkm8 boot ROM exploit.
 * [Chrome](chrome.md) - Google's browser, covered for admin de-elevation, Chrome 140 privacy changes and zero-days.
@@ -67,11 +75,15 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Claude Opus 5](claude-opus-5.md) - Anthropic model released on 24 July 2026.
 * [Claude Security](claude-security.md) - Anthropic's codebase vulnerability scanner for Claude Enterprise customers.
 * [CloudBerry Backup](cloudberry-backup.md) - Backup software with client-side encryption to many clouds.
+* [Cloudfogger](cloudfogger.md) - Free German client-side encryption tool for files stored in cloud sync folders.
 * [Cobalt Strike](cobalt-strike.md) - Commercial adversary-simulation framework widely abused by intruders.
 * [CoinVault](coinvault.md) - Ransomware family for which Kaspersky obtained decryption keys.
+* [Collusion](collusion.md) - Mozilla-related Firefox add-on that visualizes how third-party trackers connect the sites you visit.
 * [Conficker](conficker.md) - 2008 worm using domain generation, found preinstalled on police body cameras in 2015.
 * [Confide](confide.md) - Self-destructing messenger criticized for weak end-to-end design.
 * [Contact Form 7](contact-form-7.md) - WordPress form plugin with an upload sanitization flaw fixed in 5.3.2.
+* [Convergence](convergence.md) - Moxie Marlinspike's Firefox add-on implementing notary-based certificate validation as an alternative to certificate authorities.
+* [Crisis](crisis-malware.md) - 2012 Windows and Mac spyware able to infect VMware images at rest.
 * [CrossRAT](crossrat.md) - Java cross-platform remote access trojan used by Dark Caracal.
 * [Cryptocat](cryptocat.md) - Browser-based encrypted chat using OTR.
 * [CryptoDrop](cryptodrop.md) - Academic early-warning system that detects ransomware by file-change behaviour.
@@ -83,15 +95,19 @@ _Named things reused across domains: products, devices, services, software, peop
 * [curl](curl.md) - Command-line transfer tool whose bug bounty ended due to AI slop.
 * [Cyotek WebCopy](cyotek-webcopy.md) - Free tool that clones a website into a local browsable copy.
 * [Dashlane](dashlane.md) - Password manager named by Tavis Ormandy as the subject of an upcoming disclosure.
+* [DBAN (Darik's Boot And Nuke)](dban.md) - Free bootable hard drive wiping tool.
 * [DD-WRT](dd-wrt.md) - Open source router firmware.
 * [DearCry](dearcry.md) - Ransomware strain deployed through ProxyLogon web shells on Exchange servers.
 * [DNSChanger exploit kit](dnschanger-exploit-kit.md) - Malvertising kit attacking home routers via the browser.
+* [DNSChanger trojan](dns-changer-malware.md) - 2011-2012 malware that redirected victims' DNS to rogue servers, later replaced by FBI-ordered clean servers.
 * [Docker](docker.md) - Container platform whose exposed APIs, container escapes and Docker Desktop flaws recur on Security Now.
 * [DoppelPaymer](doppelpaymer.md) - Ransomware gang behind attacks on Compal, Delaware County, Banijay and Foxconn.
 * [Double Driver](double-driver.md) - Freeware that backs up and restores Windows drivers.
 * [DoublePulsar](doublepulsar.md) - NSA-linked RAM-resident backdoor implant delivered via EternalBlue.
 * [Drammer](drammer.md) - Research attack and tester app demonstrating Rowhammer root on Android/ARM.
 * [Drupal](drupal.md) - Content management system hit by an Archive_Tar related code execution flaw.
+* [Duplicati](duplicati.md) - Free open source backup client that encrypts locally before uploading to many cloud back ends.
+* [Duqu](duqu.md) - Stuxnet-related espionage malware discovered in 2011 that targeted industrial control firms.
 * [Easy WP SMTP](easy-wp-smtp.md) - WordPress mail plugin whose debug log exposed password-reset emails.
 * [eDellRoot](edellroot.md) - Self-signed, unrestricted root certificate with recoverable private key preinstalled on Dell PCs.
 * [Egregor](egregor.md) - Ransomware that prints its demands on network printers.
@@ -114,6 +130,9 @@ _Named things reused across domains: products, devices, services, software, peop
 * [FFmpeg](ffmpeg.md) - Media library with a 16-year-old H.264 out-of-bounds write found by Mythos.
 * [Fireball](fireball-adware.md) - Adware from Chinese marketer Rafotech on about 250 million browsers.
 * [Firefox](firefox.md) - Mozilla's browser; its Strict tracking protection did not block all cross-site cookies in GRC's tests.
+* [Firesheep](firesheep.md) - 2010 Firefox add-on that let anyone on open WiFi hijack others' unencrypted web sessions.
+* [Flame malware](flame-malware.md) - Large modular nation-state espionage malware discovered in the Middle East in 2012.
+* [Flashback trojan](flashback-trojan.md) - Mac botnet malware of 2011-2012 that infected over 600,000 Macs through an unpatched Java flaw.
 * [FLIPPYR.AM](flippyr-am.md) - Bootable ISO that tests PCs for Rowhammer susceptibility.
 * [FOXACID](foxacid.md) - NSA exploit-serving system.
 * [Foxit Reader](foxit-reader.md) - PDF reader.
@@ -124,6 +143,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [fwknop](fwknop.md) - Single-packet authorization tool from Cipherdyne.
 * [GameOver Zeus](gameover-zeus.md) - Banking botnet disrupted in 2014.
 * [GandCrab](gandcrab.md) - Prolific ransomware-as-a-service operation announced shut down in mid 2019.
+* [Gatekeeper](gatekeeper.md) - macOS feature introduced in Mountain Lion that restricts apps to the App Store or signed developers.
 * [Geneva](geneva.md) - University of Maryland genetic algorithm that discovers censorship-evasion packet strategies.
 * [Gentoo Linux](gentoo.md) - Source-based Linux distribution that debated banning AI-generated contributions.
 * [Ghidra](ghidra.md) - NSA's free software reverse-engineering framework.
@@ -136,7 +156,9 @@ _Named things reused across domains: products, devices, services, software, peop
 * [GNU Wget](wget.md) - Command-line download tool with a minor userinfo-parsing CVE misreported as CVSS 10.
 * [GnuPG](gnupg.md) - Open source OpenPGP implementation maintained by Werner Koch.
 * [GnuTLS](gnutls.md) - TLS library.
+* [Google Authenticator](google-authenticator.md) - Google's open-source mobile app that generates time-based one-time passwords for two-factor authentication.
 * [Google Gemini](google-gemini.md) - Google's family of large language models.
+* [Gozi](gozi-trojan.md) - Banking trojan family behind the 2012 Gozi Prinimalka campaign against US banks.
 * [GPT-2](gpt-2.md) - OpenAI language model announced in February 2019 and initially withheld.
 * [GPT-6 Astra](gpt-6-astra.md) - OpenAI model rated at the Critical cyber level of its Preparedness Framework.
 * [GPT-6 Cyber](gpt-6-cyber.md) - OpenAI's cyber-specialized model released in November 2026 and rated Critical.
@@ -157,6 +179,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [InSpectre](inspectre.md) - GRC freeware that reports and toggles Meltdown and Spectre mitigations on Windows.
 * [Intel Microcode Bootloader](intel-microcode-bootloader.md) - Open-source USB bootloader that loads current Intel microcode at power-up.
 * [Internet Explorer](internet-explorer.md) - Microsoft's legacy browser.
+* [iOS](ios.md) - Apple's mobile operating system for iPhone and iPad.
 * [IsBootSecure?](isbootsecure.md) - GRC freeware that reports Secure Boot and Platform Key status.
 * [Java](java.md) - Oracle Java runtime and browser plug-in.
 * [Jellyfish GPU malware](jellyfish-gpu-malware.md) - Proof-of-concept rootkit living on a graphics processor.
@@ -179,6 +202,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [LibreSSL](libressl.md) - OpenBSD fork of OpenSSL.
 * [Libsodium](libsodium.md) - Portable cross-platform fork of Daniel Bernstein's NaCl crypto library.
 * [libssh](libssh.md) - Open-source SSH library whose 0.6+ server code had an authentication bypass.
+* [libupnp](libupnp.md) - Portable UPnP SDK, originally from Intel, with remote code execution flaws found in 2013.
 * [Linux kernel](linux-kernel.md) - Monolithic open-source kernel, source of Dirty COW and the five-year bug-lifetime statistic.
 * [Linux Mint](linux-mint.md) - Linux distribution whose website served a backdoored ISO in February 2016.
 * [Linux.Wifatch](linux-wifatch.md) - Peer-to-peer vigilante worm that infected weakly protected routers and hardened them.
@@ -189,6 +213,8 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Locky](locky.md) - Ransomware spread through Office-macro spam that hit hospitals in 2016.
 * [Loginizer](loginizer.md) - WordPress login security plugin force-updated to fix a SQL injection flaw.
 * [LoJax](lojax.md) - First UEFI rootkit seen in the wild, from Fancy Bear.
+* [Mac Defender](mac-defender.md) - Fake antivirus scareware that hit Mac users in 2011 and tricked them into giving up admin passwords and card numbers.
+* [macOS](macos.md) - Apple's desktop operating system, formerly Mac OS X and OS X.
 * [Magento](magento.md) - E-commerce platform with a critical code-execution chain patched in February 2015.
 * [Magniber](magniber.md) - Ransomware delivered via JavaScript files with malformed signatures that bypass Mark-of-the-Web warnings.
 * [Mailsploit](mailsploit.md) - Email header Unicode spoofing technique by Sabri Haddouche.
@@ -210,14 +236,17 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Microsoft Office Connected Experiences](microsoft-office.md) - On-by-default Office cloud features that sent content to Microsoft services.
 * [Microsoft Security Essentials](microsoft-security-essentials.md) - Microsoft's free antivirus for Windows 7.
 * [Microsoft SharePoint](microsoft-sharepoint.md) - Microsoft on-premises collaboration server hit by the July 2025 zero-day and botched first patch.
+* [Microsoft XML Core Services](microsoft-xml-core-services.md) - Windows XML component whose 2012 zero-day was exploited through Internet Explorer.
 * [Mimikatz](mimikatz.md) - Open source tool for extracting Windows credentials from memory.
 * [miniLock](minilock.md) - Browser-based file encryption tool by Nadim Kobeissi using Curve25519.
+* [MiniUPnP](miniupnp.md) - Widely embedded UPnP implementation found in many vulnerable routers.
 * [Mirai](mirai.md) - IoT botnet malware family whose variants keep being delivered through new flaws.
 * [MobileIron](mobileiron.md) - Mobile device management platform with a 9.8-rated remote code execution flaw.
 * [MongoDB](mongodb.md) - Document database affected by the MongoBleed memory-leak vulnerability (CVE-2025-14847).
 * [MoonBounce](moonbounce.md) - UEFI bootkit that lives in motherboard SPI flash.
 * [MOVEit Transfer](moveit.md) - Progress Software's managed file transfer product.
 * [MyKings botnet](mykings-botnet.md) - Long-running botnet that earned millions through cryptocurrency clipboard hijacking.
+* [MySQL](mysql.md) - Widely used open source relational database server.
 * [Nebula Mesh](nebula-mesh.md) - Slack's fully open-source overlay network.
 * [Necurs](necurs.md) - Spam botnet responsible for about 60% of Q4 2017 spam.
 * [Never10](never10.md) - Steve Gibson's free utility that sets Microsoft's documented policy keys to block the Windows 10 upgrade.
@@ -229,6 +258,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [NTLM](ntlm.md) - Legacy Windows authentication protocol repeatedly abused for hash leaks.
 * [nuevoMailer](nuevomailer.md) - Open PHP bulk-email management package that Steve bought for GRC's mailings.
 * [O&O AppBuster](o-and-o-appbuster.md) - Free utility Steve found effective for removing Windows 10 preinstalled apps.
+* [Off The Grid](off-the-grid.md) - GRC's paper-based Latin-square system for deriving website passwords from domain names without a computer.
 * [Ollama](ollama.md) - Tool for running large language models locally, with an unauthenticated HTTP API.
 * [Olvid](olvid.md) - French open-source messenger with no phone number or directory.
 * [OpenBSD](openbsd.md) - Security-focused BSD with a 27-year-old TCP SACK bug found by Mythos.
@@ -245,6 +275,9 @@ _Named things reused across domains: products, devices, services, software, peop
 * [OSS Scanner](oss-scanner.md) - Anthropic's free, opt-in vulnerability scanner for critical open-source projects.
 * [ownCloud](owncloud.md) - Self-hosted file sharing hit by CVE-2023-49103.
 * [PAS web shell](pas-web-shell.md) - Freely available encrypted PHP web shell named in a US government report.
+* [pcAnywhere](pcanywhere.md) - Symantec's remote-control software whose source code was stolen around 2006 and disclosed in 2012.
+* [PDF.js](pdf-js.md) - Mozilla's JavaScript PDF renderer built into Firefox.
+* [Perspectives Project](perspectives-project.md) - Carnegie Mellon's network-notary system for verifying TLS server keys from multiple vantage points.
 * [Petya](petya-ransomware.md) - Ransomware that encrypts the NTFS master file table and boot sector.
 * [pfSense](pfsense.md) - Open source firewall and router platform, sold on the Netgate SG-1000 appliance.
 * [PHP](php.md) - Web scripting language Steve keeps isolated on a separate GRC network.
@@ -252,7 +285,9 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Pi-hole](pi-hole.md) - Self-hosted DNS server that blocks ad, tracker and malware domains for every device on a network.
 * [PiVPN](pivpn.md) - Script that turns a Raspberry Pi into an OpenVPN server.
 * [PKfail](pkfail.md) - UEFI vulnerability from a leaked test Platform Key.
+* [Plesk](plesk.md) - Second most popular web hosting control panel after cPanel.
 * [Plex Media Server](plex.md) - Media server software whose unpatched flaw was the entry point for the LastPass vault theft.
+* [Poison Ivy](poison-ivy.md) - Widely available remote-access trojan used in targeted attacks such as the 2011 Nitro campaign.
 * [PoisonTap](poisontap.md) - Raspberry Pi USB tool that hijacks traffic from locked machines.
 * [Polkit](polkit.md) - Linux authorisation framework whose pkexec tool carried the PwnKit flaw.
 * [Popcorn Time ransomware](popcorn-time-ransomware.md) - Ransomware offering free decryption for infecting two others.
@@ -269,15 +304,19 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Ransom32](ransom32.md) - JavaScript-based ransomware kit built on NW.js and sold as a service.
 * [React Server Components](react.md) - JavaScript framework feature hit by CVE-2025-55182 (React2Shell).
 * [Reaper (IoTroop) botnet](reaper-botnet.md) - IoT botnet exploiting nine known device flaws, discovered in October 2017.
+* [Reaver](reaver.md) - Open-source tool from Tactical Network Solutions that brute-forces WiFi Protected Setup PINs.
+* [Red October (malware)](red-october-malware.md) - Long-running cyber-espionage malware network against diplomatic targets, exposed by Kaspersky in 2013.
 * [Redis](redis.md) - In-memory data store hit by the CVSS 10.0 RediShell Lua use-after-free (CVE-2025-49844).
 * [Regin](regin.md) - State-grade modular espionage malware discovered in 2014.
 * [Remote Utilities](remote-utilities.md) - Commercial remote-control software Steve recommends for secure remote access.
 * [Resilio Sync](resilio-sync.md) - File synchronisation product whose protocol remains undocumented.
 * [Riffle](riffle.md) - MIT anonymity network design that shuffles equal traffic from all users to defeat traffic analysis.
 * [RoboForm](roboform.md) - Early password manager whose pre-2015 generator derived passwords from the system clock.
+* [Ruby on Rails](ruby-on-rails.md) - Web application framework for the Ruby language, hit by critical parameter-parsing flaws in 2013.
 * [Rustls](rustls.md) - TLS library written in Rust, benchmarked faster than OpenSSL by its author.
 * [Ryuk](ryuk.md) - Targeted ransomware used against US municipalities, school districts and courts in 2019.
 * [s2n](s2n.md) - Amazon's small open-source TLS library.
+* [Safari](safari.md) - Apple's WebKit-based web browser for macOS and iOS.
 * [SaltStack](saltstack.md) - Infrastructure management and remote execution framework with a master and minion architecture.
 * [Samba](samba.md) - Open source SMB implementation affected by Zerologon unless secure channel is enforced.
 * [SambaCry](sambacry.md) - Seven-year-old Samba flaw letting writable-share clients get code loaded as root.
@@ -287,6 +326,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Satori botnet](satori-botnet.md) - Mirai-derived IoT botnet that rapidly adopts published exploits.
 * [Schannel](schannel.md) - Windows TLS and SSL security package.
 * [ScreenOS](screenos.md) - Juniper firewall and VPN operating system found to contain two backdoors.
+* [ScriptNo](scriptno.md) - Chrome extension by Andrew Young that blocks scripts and other active content by default, similar to NoScript.
 * [Session](session-messenger.md) - Open-source messenger combining the Signal protocol with onion routing.
 * [SETI@home](seti-at-home.md) - Volunteer computing project analyzing radio telescope data, hibernated in March 2020.
 * [SHAREit](shareit.md) - Android file sharing app with a billion downloads and slow vulnerability response.
@@ -306,6 +346,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Stagefright](stagefright.md) - Android's native media library in which Zimperium found remote code execution bugs in 2015.
 * [StartEncrypt](startencrypt.md) - StartCom's automated certificate tool, found able to obtain certificates for domains the requester did not control.
 * [Steam client](steam-client.md) - Valve's game platform client.
+* [Stuxnet](stuxnet.md) - State-built worm that sabotaged Iran's uranium enrichment centrifuges, spreading via USB drives onto air-gapped systems.
 * [Sunburst](sunburst.md) - Backdoor inserted into signed SolarWinds Orion updates in 2020.
 * [Superfish](superfish.md) - Adware preinstalled on Lenovo laptops that installed a shared interception root certificate.
 * [Supernova](supernova.md) - Second, unsigned web shell backdoor found in SolarWinds Orion, probably from a different actor.
@@ -349,6 +390,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [VeraCrypt](veracrypt.md) - A fork of TrueCrypt that aims to stay compatible while improving it.
 * [VirtualBox](virtualbox.md) - Free virtualization software from Oracle that Steve adopted for SpinRite development.
 * [Vivaldi](vivaldi.md) - Chromium-based power-user browser from Opera's cofounder.
+* [VLC media player](vlc.md) - VideoLAN's free, cross-platform media player.
 * [VMware ESXi](vmware-esxi.md) - Hypervisor targeted by the ESXiArgs ransomware campaign in February 2023.
 * [VPNFilter](vpnfilter.md) - Modular router malware infecting 500,000+ devices, attributed to APT28.
 * [VxWorks](vxworks.md) - Closed-source real-time operating system embedded in billions of devices.
@@ -356,10 +398,12 @@ _Named things reused across domains: products, devices, services, software, peop
 * [WastedLocker](wastedlocker.md) - Targeted ransomware attributed to Evil Corp, used against Garmin.
 * [Webmin](webmin.md) - Web-based Unix administration tool.
 * [WeedHack](weedhack.md) - Malware-as-a-service sold via fake Minecraft mods.
+* [Weyland-Yutani Bot](weyland-yutani-bot.md) - 2011 do-it-yourself crimeware kit targeting Mac OS X with web injection and form grabbing.
 * [Wi-Peep](wi-peep.md) - Research attack that locates WiFi devices to about a meter using 802.11 time-of-flight.
 * [Wickr](wickr.md) - Self-destructing secure messaging app.
 * [Windows 10](windows-10.md) - Microsoft OS released in July 2015, aggressively promoted to Windows 7 and 8.1 users.
 * [Windows 11](microsoft-windows-11.md) - Microsoft's current desktop OS with debated hardware and account requirements.
+* [Windows 8](windows-8.md) - Microsoft's 2012 Windows release with the touch-oriented Metro interface.
 * [Windows Defender](windows-defender.md) - Microsoft's built-in antivirus, now able to run in a sandbox on Windows 10.
 * [Windows Firewall Control](windows-firewall-control.md) - Front end for Windows Firewall.
 * [Windows Print Spooler](microsoft-print-spooler.md) - Windows printing service at the centre of PrintNightmare.
@@ -385,22 +429,32 @@ _Named things reused across domains: products, devices, services, software, peop
 
 # Devices
 
+
 * [AirTag](airtag.md) - Apple's Bluetooth LE item tracker using the Find My crowd network.
 * [Amazon Echo](amazon-echo.md) - Voice assistant speaker.
+* [Amazon Kindle](amazon-kindle.md) - Amazon's e-reader and tablet line.
 * [ANTlabs InnGate router](inngate-router.md) - Hotel and conference router family exposing rsync without authentication.
 * [Apple Secure Enclave](apple-secure-enclave.md) - Apple's security coprocessor for Touch ID and keys.
 * [Cisco RV320/RV325](cisco-rv320.md) - Cisco small-business VPN routers with two flaws exploited within days of patching.
 * [CUJO](cujo-appliance.md) - Consumer security appliance that diverts home traffic by ARP spoofing.
+* [Curiosity rover](curiosity-rover.md) - NASA's nuclear-powered Mars Science Laboratory rover launched in 2011.
 * [Dasan GPON routers](dasan-gpon-router.md) - Fiber home routers with authentication bypass and command injection flaws.
 * [Dell ControlVault3](dell-controlvault.md) - Broadcom-based security chip in 100+ Dell laptops with five flaws found by Cisco Talos.
 * [Enigma machine](enigma-machine.md) - German rotor cipher machine used in World War II.
 * [Google Titan Security Key](titan-security-key.md) - Google's FIDO U2F USB and Bluetooth security keys announced July 2018.
 * [HackRF](hackrf.md) - Open source software-defined radio by Michael Ossmann.
 * [HP enterprise printers](hp-enterprise-printers.md) - 54 HP printer models with unsigned firmware bundles.
+* [HP-15C](hp-15c.md) - Hewlett-Packard's landscape RPN scientific calculator, reissued in 2011, a favorite of Steve Gibson.
 * [Intel NUC](intel-nuc.md) - Intel's small-form-factor PC that Steve uses and that received firmware fixes in June 2021.
+* [Kindle Fire](kindle-fire.md) - Amazon's $199 Android-based 7-inch tablet launched in November 2011 with the Silk browser.
 * [Netgate SG-1100](netgate-sg-1100.md) - Small pfSense appliance Steve recommended as a verifiable perimeter router.
+* [Nexus 7](nexus-7.md) - Google's 2012 seven-inch Android tablet.
+* [PDP-8 replica (SBC6120)](pdp-8-replica.md) - Single-board PDP-8 minicomputer replica with a front panel, built on the Harris 6120 chip, whose blinking lights appear behind Steve.
 * [PiDP-11](pidp-11.md) - Raspberry Pi based PDP-11/70 front-panel replica kit.
+* [Portable Dog Killer](portable-dog-killer.md) - Steve Gibson's whimsically named ultrasonic dog-training device, first built as a teenager.
+* [Raspberry Pi](raspberry-pi.md) - Low-cost ARM single-board computer.
 * [Safeplug](safeplug.md) - Tor appliance from Pogoplug.
+* [SmushBox](smushbox.md) - Network SMS gateway appliance for sending and receiving text messages from web services.
 * [Trane ComfortLink II](trane-comfortlink.md) - Internet-connected thermostat found by Cisco Talos with hardcoded credentials and installable malware flaws.
 * [Ubiquiti EdgeRouter X](ubiquiti-edgerouter-x.md) - Roughly $50 five-port Debian-based router favoured by Steve for network isolation.
 * [USB Killer](usb-killer.md) - Weaponised USB stick that discharges high voltage into a port.
@@ -412,9 +466,11 @@ _Named things reused across domains: products, devices, services, software, peop
 
 # Services
 
+
 * [0patch](0patch.md) - Micropatching service that quickly patches vulnerabilities in unsupported or unpatched software.
 * [1Password](1password.md) - Password manager whose older AgileKeychain format stored item titles and URLs unencrypted.
 * [Afraid.org (FreeDNS)](afraid-org.md) - Free DNS host with dynamic DNS recommended by listeners.
+* [Amazon Glacier](amazon-glacier.md) - Amazon Web Services low-cost archival storage with hours-long retrieval.
 * [Amazon Sidewalk](amazon-sidewalk.md) - Neighborhood low-bandwidth IoT network using 900 MHz LoRa and Bluetooth Low Energy.
 * [Amazon Web Services](aws.md) - Cloud platform; its October 2025 outage and cryptomining abuse were covered.
 * [ANOM](anom.md) - Encrypted messaging platform secretly run by the FBI and AFP to monitor criminals.
@@ -422,10 +478,13 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Arch User Repository](arch-linux-aur.md) - Community package repository of Arch Linux.
 * [Ashley Madison](ashley-madison.md) - Dating site breached in 2015 whose password storage was partly weak.
 * [Backblaze](backblaze.md) - Cloud backup provider.
+* [Bitcasa](bitcasa.md) - Cloud storage startup that offered unlimited encrypted storage through cross-user deduplication.
 * [Bitcoin](bitcoin.md) - Decentralised cryptocurrency.
 * [BrowseAloud](browsealoud.md) - Accessibility screen-reader script compromised to inject a Coinhive miner.
+* [BrowserID](browserid.md) - Mozilla's 2011 decentralized, email-based browser sign-in system using public-key cryptography.
 * [Bybit](bybit.md) - Cryptocurrency exchange robbed of about 1.5 billion USD in Ether in February 2025.
 * [Canary Tokens](canary-tokens.md) - Free service for generating tripwire links and documents.
+* [Carbonite](carbonite.md) - Consumer online backup service.
 * [Censys](censys.md) - Search engine backed by continuous Internet-wide scanning.
 * [ChatGPT](chatgpt.md) - OpenAI chatbot Steve used and studied during the AGI/LLM episodes.
 * [Chrome Web Store](chrome-web-store.md) - Google's browser extension marketplace, criticised for weak moderation.
@@ -442,9 +501,11 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Discord](discord.md) - Chat platform that suffered a support-vendor breach exposing age-verification ID images.
 * [DNS4EU](dns4eu.md) - Free EU-run DNS resolvers with optional filtering profiles.
 * [DNSthingy](dnsthingy.md) - DNS-based per-device network control service.
+* [DreamHost](dreamhost.md) - Web hosting provider that reset customer passwords after a 2012 database intrusion.
 * [DSL Reports](dsl-reports.md) - Broadband site with JavaScript speed test.
 * [eBay](ebay.md) - Marketplace found probing visitors' local ports through fraud-detection scripting.
 * [ElevenLabs](elevenlabs.md) - Text-to-speech and voice cloning service.
+* [Evernote](evernote.md) - Note-taking service that reset all user passwords after a 2013 breach.
 * [EvilProxy](evilproxy.md) - Phishing-as-a-service that reverse-proxies login pages to steal session cookies and bypass MFA.
 * [F-Droid](f-droid.md) - Open-source Android app repository threatened by Google's developer verification.
 * [Facebook Messenger](facebook-messenger.md) - Facebook chat service that added opt-in Signal-protocol Secret Conversations.
@@ -454,6 +515,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Firefox Send](firefox-send.md) - Mozilla's client-side-encrypted file transfer service.
 * [Flexcoin](flexcoin.md) - Bitcoin bank.
 * [Folding@home](folding-at-home.md) - Distributed computing project simulating protein dynamics, boosted by COVID-19 volunteers.
+* [Formspring](formspring.md) - Social Q&A site that lost about 420,000 salted password hashes in 2012.
 * [FortiBleed](fortibleed.md) - Name for the leaked database of verified FortiGate credentials.
 * [Freedom Hosting](freedom-hosting.md) - Tor hidden service hosting provider.
 * [FuzzBench](fuzzbench.md) - Google's free service for benchmarking fuzzers across real-world libraries.
@@ -461,9 +523,13 @@ _Named things reused across domains: products, devices, services, software, peop
 * [GitHub Actions](github-actions.md) - GitHub's CI/CD service, central to the Trivy compromise.
 * [Gogo](gogo.md) - In-flight Wi-Fi provider caught presenting a forged Google certificate.
 * [Google Contributor](google-contributor.md) - Google service that replaces ads with thank-you images in exchange for a monthly payment.
+* [Google Drive](google-drive.md) - Google's cloud file storage and sync service, launched in 2012.
 * [Google Firebase](firebase.md) - Google-owned mobile backend database service.
 * [Google Play Protect](google-play-protect.md) - Android's built-in app scanning service.
+* [Google Safe Browsing](google-safe-browsing.md) - Google's list of malicious websites used by browsers and search to warn users.
+* [Google Wallet](google-wallet.md) - Google's NFC mobile payment wallet, whose locally hashed four-digit PIN proved brute-forceable on rooted phones in 2012.
 * [Google+](google-plus.md) - Google's social network, shut down early after API bugs exposed profile data.
+* [GRC Fingerprints](grc-fingerprints.md) - GRC page listing sites' SSL certificate fingerprints so users can detect TLS interception.
 * [Great Cannon](great-cannon.md) - China's in-path traffic hijacking tool used in March 2015 to flood GitHub pages.
 * [Great Firewall of China](great-firewall.md) - China's national filtering system that injects TCP resets against banned content.
 * [GreyNoise](greynoise.md) - Threat-intel provider with a free IP Check (grc.sc/botcheck).
@@ -472,14 +538,18 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Have I Been Pwned](have-i-been-pwned.md) - Breach notification service run by Troy Hunt.
 * [hCaptcha](hcaptcha.md) - CAPTCHA service Cloudflare adopted in place of reCAPTCHA in 2020.
 * [Heml.is](heml-is.md) - Swedish secure messenger project.
+* [Hide My Ass](hide-my-ass.md) - Commercial VPN and web proxy service (HMA) that logged session IP addresses.
 * [Hotspot Shield](hotspot-shield.md) - Free VPN accused of logging and injecting ads.
 * [Hover](hover.md) - Domain registrar Steve chose after leaving Network Solutions.
 * [HowsMySSL](howsmyssl.md) - Site that grades a browser's TLS handshake.
 * [Hugging Face](hugging-face.md) - AI model hub with hundreds of malicious pickle-based models.
+* [HushMail](hushmail.md) - Canadian encrypted webmail service based on PGP.
+* [iCloud](icloud.md) - Apple's cloud storage and sync service for its devices.
 * [InstantCryptor](instantcryptor.md) - Browser-based file encryption service for Dropbox and Google Drive built by CloudRail.
 * [Intigriti](intigriti.md) - European bug bounty platform running the EU's 2022 open-source program.
 * [IPViking](ipviking.md) - Live attack-map service.
 * [iSpoof](ispoof.md) - Caller ID spoofing service seized by Europol, the FBI and UK police in November 2022.
+* [Jungle Disk](jungle-disk.md) - Cloud backup client that can encrypt data with a user-held key before upload.
 * [Keybase](keybase.md) - Encrypted messaging and file service whose team was acquired by Zoom in May 2020.
 * [Keyless SSL](keyless-ssl.md) - CloudFlare's TLS offload without private-key custody.
 * [Kickstarter](kickstarter.md) - Crowdfunding platform.
@@ -487,19 +557,26 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Lavabit](lavabit.md) - Email provider shut down in August 2013.
 * [LifeLock](lifelock.md) - Identity-theft monitoring service Leo uses.
 * [LinkedIn](linkedin.md) - Professional network accused in the 'BrowserGate' extension-scanning report.
+* [Litecoin](litecoin.md) - Cryptocurrency that uses the memory-hard scrypt function as its proof of work.
 * [LivingSocial](livingsocial.md) - Daily-deal site.
+* [Mailinator](mailinator.md) - Public disposable email service where anyone can read any inbox.
 * [Mango Markets](mango-markets.md) - Solana DeFi exchange drained of about $114 million via oracle price manipulation.
 * [Mastodon](mastodon.md) - Federated social network whose instances suffered DDoS attacks.
 * [MEGA](mega-cloud-storage.md) - Encrypted cloud storage whose Chrome extension was trojaned.
+* [Megaupload](megaupload.md) - File-locker service shut down by U.S. authorities in January 2012 for alleged mass copyright infringement.
 * [Microsoft Copilot](copilot.md) - Microsoft's AI assistant family including GitHub Copilot.
+* [Microsoft SkyDrive](skydrive.md) - Microsoft's cloud file storage service in 2012.
 * [Mt. Gox](mt-gox.md) - Bitcoin exchange that collapsed in 2014.
 * [Mullvad VPN](mullvad-vpn.md) - Swedish VPN using anonymous numbered accounts and WireGuard.
 * [Namecheap](namecheap.md) - Domain registrar and host.
+* [Netalyzr](netalyzr.md) - ICSI Berkeley's network diagnostic applet that measures bandwidth, buffering and connectivity problems.
 * [NextDNS](nextdns.md) - Filtering DNS-over-HTTPS resolver that was overwhelmed by Firefox 77's DoH rollout.
 * [No-IP](no-ip.md) - Dynamic DNS provider whose domains Microsoft seized in 2014.
 * [npm](npm.md) - JavaScript package registry repeatedly abused for account-takeover supply-chain attacks.
+* [OneID](oneid.md) - Steve Kirsch's 2011 smartphone-based single sign-on and identity service.
 * [OneLogin](onelogin.md) - Single sign-on provider breached in 2017 via stolen AWS keys.
 * [OpenDNS](opendns.md) - DNS filtering service.
+* [Outlook.com](outlook-com.md) - Microsoft's webmail service launched in 2012 as the successor to Hotmail.
 * [passkeys.directory](passkeys-directory.md) - Community list of sites supporting passkeys.
 * [Patreon](patreon.md) - Crowdfunding platform breached in 2015 via an exposed development server.
 * [PayPal](paypal.md) - Payment service.
@@ -508,12 +585,14 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Project Shield](project-shield.md) - Google service giving free DDoS protection to news and similar sites.
 * [ProtonMail](protonmail.md) - Swiss browser-based end-to-end encrypted email startup.
 * [proXPN](proxpn.md) - OpenVPN-based VPN provider and TWiT sponsor.
+* [PwnedList](pwnedlist.md) - Service aggregating publicly leaked credentials for breach notification.
 * [PyPI](pypi.md) - Official Python package registry.
 * [Quad9](quad9.md) - Swiss non-profit filtering DNS resolver sued by Sony Music Germany.
 * [Quora](quora.md) - Q&A site that disclosed a breach affecting about 100 million users in 2018.
 * [Safe{Wallet}](safe-wallet.md) - Multisig wallet provider whose compromise enabled the Bybit heist.
 * [Salesforce](salesforce.md) - Cloud CRM platform whose customers were repeatedly targeted by data-theft campaigns.
 * [Samsung SmartThings](smartthings.md) - Popular home-automation hub and app platform analysed for privilege and ZigBee weaknesses.
+* [ShieldsUP!](shieldsup.md) - GRC's free online port scanner that tests how exposed a connection is to the Internet.
 * [Shodan](shodan.md) - Search engine for internet-connected devices, used to find exposed SMB, DVRs and IoT.
 * [Sigstore](sigstore.md) - Linux Foundation project offering free code signing with short-lived certificates and transparency logs.
 * [Skype](skype.md) - VoIP and chat service.
@@ -521,10 +600,12 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Snowflake](snowflake.md) - Cloud data-warehouse company at the centre of the 2024 customer-data breaches.
 * [SpiderOak](spideroak.md) - Zero-knowledge cloud backup service.
 * [SSL Labs](ssl-labs.md) - Qualys service that grades TLS server configuration.
+* [SSL Observatory](ssl-observatory.md) - EFF project cataloguing TLS certificates observed on the Internet.
 * [Stack Overflow](stack-overflow.md) - Developer Q&A site with an annual survey.
 * [Strava](strava.md) - Fitness network whose heat map exposed military sites.
 * [StrongBox](strongbox.md) - Tor-based anonymous dead drop for The New Yorker.
 * [Sync.com](sync-com.md) - Zero-knowledge cloud storage Steve recommends.
+* [Tarsnap](tarsnap.md) - Colin Percival's encrypted Unix backup service built on Amazon S3.
 * [ThreatMetrix](threatmetrix.md) - LexisNexis fraud-detection service whose JavaScript probes visitors' localhost ports for remote access tools.
 * [Threema](threema.md) - Swiss paid secure messenger favoured by Steve for user-managed keys and no phone number.
 * [TikTok](tiktok.md) - Short-video app subject to government-device bans and implicated in the Hyundai/Kia theft trend.
@@ -542,12 +623,15 @@ _Named things reused across domains: products, devices, services, software, peop
 * [VirusTotal](virustotal.md) - Free multi-engine file and URL scanning service.
 * [VoIP.ms](voip-ms.md) - Voice-over-IP provider hit by a prolonged ransom DDoS in September 2021.
 * [VPN by Google One](google-one-vpn.md) - Google's VPN service for Google One subscribers using blind-signature authentication.
+* [VUDU](vudu.md) - Walmart-owned video service whose customer data was on hard drives stolen in a 2013 break-in.
 * [WhatsApp](whatsapp.md) - Messaging service that enabled Signal-protocol end-to-end encryption for about a billion users in April 2016.
 * [Wikipedia](wikipedia.md) - Encyclopedia that moved to HTTPS with HSTS in 2015.
+* [Wuala](wuala.md) - LaCie's encrypted peer-to-peer cloud storage service.
 * [Yahoo](yahoo.md) - Web portal and email provider criticised in 2016 for a half-billion-account breach and secret email scanning.
 * [Zoom](zoom.md) - Video conferencing platform whose pandemic-era growth exposed many security and privacy problems.
 
 # Products
+
 
 * [3D XPoint](3d-xpoint.md) - Intel and Micron non-volatile memory between DRAM and flash.
 * [Abbott pacemaker recall](abbott-pacemakers.md) - 465,000 pacemakers recalled for RF security flaws.
@@ -572,12 +656,14 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Microsoft Pluton](microsoft-pluton.md) - Microsoft-designed on-die TPM-equivalent security processor for future CPUs.
 * [MOVEit Transfer (Progress Software)](progress-moveit.md) - File-transfer product mass-exploited via SQL injection.
 * [Mythos](mythos.md) - Anthropic frontier model whose vulnerability-finding ability drove an industry readiness discussion.
+* [Nissan LEAF](nissan-leaf.md) - Nissan's electric car, whose CARWINGS telematics leaked location in RSS requests.
 * [Philips Hue](philips-hue.md) - Zigbee smart bulb and bridge system from Signify.
 * [Project Soli](project-soli.md) - Google 60 GHz radar gesture sensing project.
 * [Project Vault](project-vault.md) - Google hardware security module in microSD form.
 * [Pulse Secure](pulse-secure.md) - Enterprise VPN gateway attacked through an unpatched authentication bypass in 2019-2020.
 * [Revolv](revolv.md) - Smart-home hub shut down by Nest/Google despite a lifetime subscription.
 * [Ring](ring.md) - Doorbell camera maker whose device briefly exposed the home WiFi password during setup mode.
+* [RSA SecurID](rsa-securid.md) - RSA's one-time-code authentication tokens, in hardware and software forms.
 * [SpinRite](spinrite.md) - Steve Gibson's storage maintenance and recovery utility, version 6.1 in development during this period.
 * [Token2](token2.md) - Swiss maker of FIDO2 hardware keys that store many Passkeys.
 * [Touch ID](touch-id.md) - Apple iPhone 5s fingerprint sensor.
@@ -585,6 +671,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Windows 7](windows-7.md) - Windows release still patched in 2018, with a notable x64 Meltdown patch bug.
 
 # Organizations
+
 
 * [23andMe](23andme.md) - DNA testing firm breached via credential stuffing.
 * [AccessPress](accesspress.md) - WordPress theme and plugin vendor whose own website was breached to backdoor downloads.
@@ -601,6 +688,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Amazon](amazon.md) - Retail and cloud company behind Echo, Ring and Sidewalk.
 * [AMD](amd.md) - CPU maker; not vulnerable to Meltdown, and hit by the CTS Labs chipset flaw claims in 2018.
 * [American Megatrends](american-megatrends.md) - BIOS/UEFI firmware vendor whose sample Platform Key shipped on many devices.
+* [Anonymous](anonymous.md) - Loosely organized hacktivist collective behind many breaches and DDoS attacks.
 * [ANSSI](anssi.md) - French network security agency.
 * [Anthem](anthem.md) - US health insurer breached in early 2015 exposing about 80 million records.
 * [Anthropic](anthropic.md) - AI lab whose Claude models appear in safety tests, litigation and malware-assist stories.
@@ -608,6 +696,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [APNIC](apnic.md) - Asia-Pacific regional Internet registry.
 * [Apple](apple.md) - Consumer electronics and software company covered for iMessage PQ3, M-series silicon side channels and antitrust.
 * [Appthority](appthority.md) - Mobile security firm that coined the HospitalGown vulnerability name.
+* [APT1 (PLA Unit 61398)](apt1.md) - Chinese military hacking unit exposed by Mandiant in 2013.
 * [APT28](apt28.md) - Russian state-linked group reported using IoT devices as network footholds.
 * [APT29 (the Dukes)](apt29.md) - Russian state-linked threat group.
 * [APT3](apt3.md) - Chinese threat group tracked by FireEye that used a Flash zero-day in 2015.
@@ -624,6 +713,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Avaddon](avaddon.md) - Ransomware-as-a-service operation that shut down in June 2021 and released 2,934 decryption keys.
 * [Avast](avast.md) - Antivirus vendor whose JavaScript emulator contained a critical flaw found by Tavis Ormandy.
 * [Baidu](baidu.md) - Chinese search company whose analytics script was hijacked in transit.
+* [Barnes & Noble](barnes-and-noble.md) - US bookseller whose store PIN pads were compromised in 2012.
 * [Bastille Research](bastille-research.md) - Security firm whose KeySniffer work showed unencrypted wireless keyboards.
 * [Belkin](belkin.md) - Consumer networking vendor.
 * [Binance](binance.md) - Large cryptocurrency exchange.
@@ -639,6 +729,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Blue Coat Systems](blue-coat.md) - Maker of high-end TLS interception appliances, acquired by Symantec in 2016.
 * [Bluebox Security](bluebox-security.md) - Mobile security firm that found Android Fake ID.
 * [BlueKai](bluekai.md) - Cookie-based data broker.
+* [BlueToad](bluetoad.md) - Digital publishing app developer identified as the source of the 2012 iOS UDID leak.
 * [Broadcom](broadcom.md) - Chipmaker behind cable modem and WiFi silicon affected by Cable Haunt and Kr00k.
 * [Bugcrowd](bugcrowd.md) - Managed bug bounty platform.
 * [Butterfly Labs](butterfly-labs.md) - Bitcoin mining hardware maker.
@@ -649,6 +740,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Canva](canva.md) - Australian online graphic design company.
 * [Carbanak](carbanak.md) - Cybercrime group that stole hundreds of millions of dollars from about 100 banks.
 * [Carnegie Mellon University](carnegie-mellon-university.md) - University whose researchers allegedly ran an FBI-funded Tor deanonymization attack.
+* [Carrier IQ](carrier-iq.md) - Company whose handset diagnostics software, preinstalled for carriers, sparked a 2011 privacy controversy.
 * [CDK Global](cdk-global.md) - Dealer-management software provider hit by BlackSuit ransomware in June 2024.
 * [Cellcrypt](cellcrypt.md) - Vendor of Verizon's Voice Cypher encrypted calling app with lawful-access support.
 * [Cellebrite](cellebrite.md) - Israeli phone-forensics vendor whose tools unlock smartphones for law enforcement.
@@ -683,6 +775,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Core Infrastructure Initiative](core-infrastructure-initiative.md) - Linux Foundation fund for critical open-source projects.
 * [Council on Foreign Relations](council-on-foreign-relations.md) - US think tank whose task force reported the global open internet has failed.
 * [Coveware](coveware.md) - Ransomware negotiation and incident-response firm that publishes attack-vector statistics.
+* [Cox Communications](cox-communications.md) - US cable ISP that publishes its customer port-blocking policy.
 * [Cox Media Group](cox-media-group.md) - Media company that marketed 'Active Listening' ad targeting.
 * [Criteo](criteo.md) - Ad-tech firm that pushed publishers to adopt CNAME-cloaked tracking.
 * [Crossbar](crossbar.md) - Resistive RAM developer.
@@ -705,6 +798,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Dell](dell.md) - PC maker that shipped machines with the eDellRoot root certificate and its private key.
 * [DEVCORE](devcore.md) - Taiwanese security firm that reported the ProxyLogon chain to Microsoft on January 5, 2021.
 * [DigiCert](digicert.md) - Commercial certificate authority; subject of validation-period changes and an April 2026 breach.
+* [DigiNotar](diginotar.md) - Dutch certificate authority whose 2011 compromise led to its bankruptcy.
 * [Digital Network Technologies](digital-network-technologies.md) - NSA contractor.
 * [DJI](dji.md) - Drone maker fighting jailbreaks.
 * [DragonForce](dragonforce.md) - Ransomware-as-a-service group.
@@ -714,6 +808,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Dyn](dyn.md) - Managed DNS provider whose attack in October 2016 broke many large sites.
 * [Eclypsium](eclypsium.md) - Firmware security firm that exposed over 40 flawed signed drivers.
 * [ElcomSoft](elcomsoft.md) - Forensics firm that added GPU cracking of password-manager vaults.
+* [Elderwood group](elderwood-group.md) - Zero-day-rich espionage group behind the Aurora (Hydraq) attacks, documented by Symantec in 2012.
 * [Electronic Frontier Foundation](eff.md) - Digital rights group that won the podcast patent challenge and backs Let's Encrypt.
 * [Embedi](embedi.md) - Embedded-device security firm that found the Marvell WiFi chipset bugs.
 * [Emsisoft](emsisoft.md) - Security company that builds free ransomware decryptors and helps validate released keys.
@@ -761,6 +856,8 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Gibson Security](gibson-security.md) - Australian researchers unrelated to Steve Gibson.
 * [Gigabyte](gigabyte.md) - Motherboard maker whose firmware used WPBT to fetch code insecurely.
 * [GitHub Security Lab](github-security-lab.md) - GitHub's open-source security initiative.
+* [Global Payments](global-payments.md) - US payment card processor breached in 2012, exposing up to 1.5 million cards.
+* [GlobalSign](globalsign.md) - Belgian-Japanese certificate authority.
 * [GoDaddy](godaddy.md) - Registrar and hosting company with a multi-year undetected compromise.
 * [Google](google.md) - Vendor behind Chrome, Android and Threat Intelligence work; target of extortion and antitrust rulings.
 * [Google Project Zero](google-project-zero.md) - Google's vulnerability research team with a 90-day disclosure deadline.
@@ -782,18 +879,22 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Home Depot](home-depot.md) - US retailer whose 2014 payment-card breach affected about 56 million cards.
 * [Honda](honda.md) - Automaker whose keyless entry is vulnerable to Rolling-Pwn.
 * [HP](hp.md) - Printer maker whose firmware update bricked OfficeJet Pro printers.
+* [HTC](htc.md) - Taiwanese smartphone maker whose 2011 Android logging tools exposed user data to any app.
 * [Huawei](huawei.md) - Maker of HG532 routers attacked by Satori.
 * [Huntress](huntress.md) - Security vendor whose research covers ClickFix, CrashFix, Defender exploitation and adware domains.
 * [IBM](ibm.md) - Technology company that announced in June 2020 it would exit general-purpose facial recognition.
 * [ICANN](icann.md) - Domain-name governance body; launched the RDRS WHOIS request service.
 * [IdenTrust](identrust.md) - Certificate authority from which Steve bought a three-year code signing certificate.
 * [IDScan.net](idscan-net.md) - New Orleans ID-verification company used by Hertz, Target, FedEx and dispensaries.
+* [IEEE](ieee.md) - Institute of Electrical and Electronics Engineers.
 * [Imperva](imperva.md) - Security firm whose honeypots tracked UPnP port rewriting, Drupal miners and Redis attacks.
 * [Infineon](infineon.md) - Chipmaker whose RSA key generation library produced factorable keys (ROCA).
+* [InfoWorld](infoworld.md) - Computer trade publication where Steve Gibson wrote the weekly TechTalk column.
 * [Intel](intel.md) - Chip maker whose CSME ROM flaw, Thunderbolt design and CET shadow stack featured in the episodes.
 * [Intellexa](intellexa.md) - Vendor of the Predator spyware, reportedly paid 7 million euros by Greece.
 * [Interlock](interlock-ransomware.md) - Ransomware group that exploited Cisco CVE-2026-20131 as a zero-day.
 * [Internet Archive](internet-archive.md) - Non-profit digital library.
+* [Internet Systems Consortium](internet-systems-consortium.md) - Non-profit that publishes and maintains the BIND DNS server.
 * [Intoxalock](intoxalock.md) - Ignition-interlock breathalyzer provider hit by a cyberattack in March 2026.
 * [IOActive](ioactive.md) - Security consultancy.
 * [Ipidea](ipidea.md) - Chinese residential-proxy provider uncovered by Comcast.
@@ -811,6 +912,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [KCodes Technology](kcodes.md) - Taiwanese licensor of the NetUSB kernel module used in many consumer routers.
 * [KnowBe4](knowbe4.md) - Security-awareness company that unknowingly hired a North Korean operative.
 * [Komodia](komodia.md) - Vendor of an HTTPS-interception SDK embedded in Superfish and other products.
+* [KPN](kpn.md) - Dutch telecommunications company that also operated a certificate authority.
 * [Kryptowire](kryptowire.md) - Firm that audited pre-installed Android firmware.
 * [Kudelski Security](kudelski-security.md) - Research group that published the polynonce ECDSA attack.
 * [Lapsus$](lapsus.md) - Teenage-led extortion group behind the NVIDIA, Samsung, Okta and Microsoft breaches.
@@ -829,13 +931,14 @@ _Named things reused across domains: products, devices, services, software, peop
 * [LockBit](lockbit.md) - Ransomware gang disrupted by Operation Cronos in February 2024.
 * [Lockheed Martin](lockheed-martin.md) - Defense contractor whose staff worked on CIA iPhone attacks.
 * [LogMeIn](logmein.md) - Remote-access company that agreed to acquire LastPass in 2015.
+* [LulzSec](lulzsec.md) - Hacking group behind a string of high-profile website breaches in 2011.
+* [Macronix](macronix.md) - Taiwanese memory maker that demonstrated self-healing flash memory using on-chip heating.
 * [Malwarebytes](malwarebytes.md) - Security vendor whose telemetry is quoted on cryptojacking and which WinRAR used for a free-trial offer.
 * [Mandiant](mandiant.md) - Incident response and threat intelligence firm.
 * [MANRS](manrs.md) - Internet Society initiative promoting routing security practices among network operators.
 * [Marriott International](marriott.md) - Hotel chain facing a proposed UK GDPR fine over the Starwood breach.
 * [Marvell](marvell.md) - Chipmaker whose Avastar WiFi SoC had critical zero-click firmware bugs.
-* [McAfee](mcafee.md) - Security vendor.
-* [McAfee](intel-security.md) - Antivirus vendor.
+* [McAfee](mcafee.md) - Antivirus and security vendor, an Intel unit from 2011, briefly renamed Intel Security in 2014.
 * [MCS Holdings](mcs-holdings.md) - Egyptian intermediate CA that placed a CNNIC-issued signing certificate in a TLS proxy.
 * [MediaTek](mediatek.md) - Chip maker whose audio DSP firmware had flaws affecting about 37% of phones.
 * [Medibank](medibank.md) - Australian insurer hit by ransomware that leaked health data of 9.7 million people.
@@ -854,6 +957,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Mozilla / Firefox](mozilla.md) - Maker of Firefox; also runs privacy research such as the Privacy Not Included reviews.
 * [N-able](n-able.md) - Maker of the N-central remote monitoring and management platform for MSPs.
 * [Narus](narus.md) - Traffic analysis equipment vendor.
+* [NASA](nasa.md) - US space agency.
 * [National Public Data](national-public-data.md) - Background-check data broker breached in 2024.
 * [NaviStone](navistone.md) - Marketing firm capturing pre-submission form data.
 * [NCC Group](ncc-group.md) - Security consultancy that rebuilt NotPetya as a safe test worm.
@@ -882,11 +986,13 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Open Source Security Foundation](openssf.md) - Linux Foundation project for securing open source supply chains.
 * [Open Whisper Systems](open-whisper-systems.md) - Moxie Marlinspike's open-source secure messaging project.
 * [OpenAI](openai.md) - Maker of ChatGPT and o3, subject of a log preservation order and o3 vulnerability finds.
+* [Openwall](openwall.md) - Open source security project behind Openwall Linux, crypt_blowfish and John the Ripper.
 * [Oracle](oracle.md) - Enterprise software and cloud vendor.
 * [Orvibo](orvibo.md) - Chinese smart-home vendor whose unsecured database held over two billion log records.
 * [OSTIF](ostif.md) - Non-profit funding audits of open source security software.
 * [OVHcloud](ovhcloud.md) - French hosting provider with the largest share of ESXiArgs victims.
 * [OWASP](owasp.md) - Web application security community known for the Top 10.
+* [Owl Computing Technologies](owl-computing-technologies.md) - Maker of DualDiode one-way fiber links for protecting critical infrastructure networks.
 * [PagerDuty](pagerduty.md) - Alerting service that suffered a database replica breach in August 2015.
 * [Palo Alto Networks](palo-alto-networks.md) - Security vendor whose Unit 42 found Xbash and analyzed Struts.
 * [Paragon Solutions](paragon.md) - Israeli commercial spyware vendor behind the Graphite spyware.
@@ -916,6 +1022,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Red Balloon Security](red-balloon-security.md) - Embedded security firm that disclosed the Thrangrycat Cisco flaw.
 * [RED-LILI](red-lili.md) - Threat actor running an automated npm malware factory.
 * [REvil (Sodinokibi)](revil.md) - Ransomware-as-a-service group behind the Kaseya attack, hit by law-enforcement operations in 2021.
+* [RIAA](riaa.md) - Recording Industry Association of America, the US music industry trade group.
 * [Roskomnadzor](roskomnadzor.md) - Russian telecom and media regulator that runs the national blacklist.
 * [RSA Security](rsa-security.md) - Crypto vendor whose BSAFE toolkit reportedly defaulted to Dual_EC_DRBG.
 * [runZero](runzero.md) - Security firm of HD Moore and Tod Beardsley.
@@ -930,6 +1037,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Sea Turtle](sea-turtle.md) - State-sponsored DNS hijacking campaign reported by Cisco Talos.
 * [Seagate](seagate.md) - Disk maker whose wireless drives had hard-coded Telnet access.
 * [Sectigo](sectigo.md) - Certificate authority (formerly Comodo) most used for abused code-signing certificates.
+* [Security Explorations](security-explorations.md) - Security research firm of Adam Gowdiak, known for Java sandbox bypass research.
 * [Sennheiser](sennheiser.md) - Headset maker whose HeadSetup software installed a shared, exposed root certificate.
 * [SentinelOne](sentinelone.md) - Security vendor whose SentinelLabs researcher disclosed the NetUSB flaw.
 * [Shadow Brokers](shadow-brokers.md) - Group that leaked Equation Group/NSA hacking tools in 2016 and 2017.
@@ -947,6 +1055,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Sony](sony.md) - Maker of professional IP cameras with hidden accounts.
 * [Sony Music Entertainment Germany](sony-music-germany.md) - Plaintiff in the Quad9 DNS blocking case.
 * [Sophos](sophos.md) - Security vendor whose Naked Security site was quoted and which open sourced Sandboxie.
+* [South Carolina Department of Revenue](south-carolina-department-of-revenue.md) - State tax agency whose unencrypted taxpayer data was stolen in 2012.
 * [Sprocket Security](sprocket-security.md) - Penetration-testing firm whose public Log4j exploit guides for vCenter, UniFi and Horizon Steve criticised.
 * [SSL.com](ssl-com.md) - Small certificate authority chosen by Entrust as issuing partner.
 * [Stack Exchange](stack-exchange.md) - Q&A network that migrated fully to HTTPS in May 2017.
@@ -969,6 +1078,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Telekom Malaysia](telekom-malaysia.md) - Telecom whose BGP mistake diverted Level 3 traffic in June 2015.
 * [TeleMessage](telemessage.md) - Archiving vendor whose modified Signal clone was breached and found to forward plaintext chat logs.
 * [Tencent Blade Team](tencent-blade-team.md) - Researchers who discovered the Magellan SQLite remote code execution flaw.
+* [Tesco](tesco.md) - UK supermarket chain criticized in 2012 for recoverable password storage.
 * [Tesla](tesla.md) - Electric vehicle maker whose Nevada Gigafactory employee reported a 2020 bribery and malware plot.
 * [Texas Instruments](texas-instruments.md) - Maker of the Bluetooth Low Energy chips affected by BleedingBit.
 * [The Intercept](the-intercept.md) - News outlet publishing Snowden documents.
@@ -983,14 +1093,17 @@ _Named things reused across domains: products, devices, services, software, peop
 * [TransUnion](transunion.md) - One of the three US credit bureaus.
 * [Treck, Inc.](treck.md) - Small Ohio vendor of the embedded Treck TCP/IP stack behind the Ripple20 flaws.
 * [Trend Micro](trend-micro.md) - Antivirus vendor whose bundled password manager exposed remote command execution in early 2016.
+* [TRENDnet](trendnet.md) - Networking and webcam vendor whose 2012 cameras exposed live video without authentication.
 * [Trezor](trezor.md) - Maker of hardware cryptocurrency wallets.
 * [TrustCor](trustcor.md) - Panamanian certificate authority distrusted by browsers in 2022.
 * [Trustico](trustico.md) - UK certificate reseller that emailed customers' private keys to DigiCert.
+* [TurkTrust](turktrust.md) - Turkish certificate authority that mistakenly issued intermediate CA certificates, discovered in 2013.
 * [Uber](uber.md) - Ride-hailing company breached in 2022 through MFA fatigue; former CSO convicted over a 2016 breach cover-up.
 * [Ubiquiti](ubiquiti.md) - Networking vendor whose cloud infrastructure was breached around December 2020 and January 2021.
 * [Ubisoft](ubisoft.md) - Game publisher.
 * [UK National Cyber Security Centre](ncsc.md) - GCHQ's cyber arm; technical director Ian Levy left in 2022 and the NCSC began scanning UK address space.
 * [Unitronics](unitronics.md) - Israeli PLC maker whose default-password devices were hacked by Cyber Av3ngers.
+* [UPEK](upek.md) - Maker of laptop fingerprint readers whose software stored Windows passwords insecurely.
 * [Vectra Networks](vectra-networks.md) - Security firm that demonstrated the Windows Point-and-Print printer driver attack.
 * [VeriSign](verisign.md) - Former major certificate authority, acquired by Symantec, which also launched free public DNS in 2015.
 * [Verizon](verizon.md) - US telecom whose missing route filtering propagated a June 2019 BGP leak.
@@ -1002,6 +1115,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [VotingWorks](votingworks.md) - Nonprofit building open-source voting machines.
 * [VU Amsterdam](vu-amsterdam.md) - University group behind the Rowhammer research lineage including ECCploit.
 * [VulnCheck](vulncheck.md) - Vulnerability intelligence firm.
+* [VUPEN](vupen.md) - French security firm that sold vulnerability research and exploits to government customers.
 * [VUSec (Vrije Universiteit Amsterdam)](vusec.md) - Research group behind Flip Feng Shui, Drammer and the MMU cache attack on ASLR.
 * [W3C](w3c.md) - Standards body behind Verifiable Credentials used in age verification proposals.
 * [watchTowr Labs](watchtowr-labs.md) - Security research firm behind the S3 bucketsquatting study.
@@ -1020,6 +1134,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [XiongMai](xiongmai.md) - Chinese maker of cameras and DVRs implicated in the Mirai attack.
 * [Yandex](yandex.md) - Russian internet company hit by the record Meris DDoS attacks.
 * [Yubico](yubico.md) - Maker of YubiKeys.
+* [Zappos](zappos.md) - Online shoe and clothing retailer breached in January 2012.
 * [Zero Day Initiative](zdi.md) - Trend Micro's vulnerability purchasing and disclosure program.
 * [Zerodium](zerodium.md) - Exploit broker offering time-limited bounties and reselling to government clients.
 * [Zimperium](zimperium.md) - Mobile security firm whose researchers found the StageFright vulnerabilities and offered a detector app.
@@ -1027,7 +1142,10 @@ _Named things reused across domains: products, devices, services, software, peop
 
 # People
 
+
+* [Adam Gowdiak](adam-gowdiak.md) - Java security researcher who found many Java sandbox bypasses.
 * [Adam Langley](adam-langley.md) - Google/Chromium security engineer.
+* [Al Franken](al-franken.md) - U.S. senator from Minnesota active on technology privacy issues.
 * [Alan Turing](alan-turing.md) - British mathematician who designed the bombe codebreaking machines at Bletchley Park.
 * [Alex Birsan](alex-birsan.md) - Researcher who demonstrated dependency confusion against dozens of companies.
 * [Alex Stamos](alex-stamos.md) - Security executive turned Stanford researcher who consulted for Zoom in 2020.
@@ -1041,31 +1159,38 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Chaotic Eclipse (Nightmare-Eclipse)](chaotic-eclipse.md) - Disgruntled researcher who leaked Windows Defender and BitLocker exploits.
 * [Charlie Miller](charlie-miller.md) - Security researcher who, with Chris Valasek, remotely hacked a Jeep.
 * [Chris Roberts](chris-roberts.md) - Researcher who claimed to have affected aircraft systems via in-flight entertainment.
+* [Craig Gentry](craig-gentry.md) - Cryptographer who devised the first fully homomorphic encryption scheme in 2009.
 * [Craig Wright](craig-wright.md) - Australian who claimed in 2016 to be Bitcoin's creator Satoshi Nakamoto without providing proof.
 * [Dan Kaminsky](dan-kaminsky.md) - Researcher who found the 2008 DNS cache poisoning flaw and led a silent industry-wide fix.
 * [Daniel J. Bernstein](daniel-bernstein.md) - Cryptographer behind Curve25519 who sued the US government twice.
+* [Daniel Suarez](daniel-suarez.md) - Techno-thriller author whose novels Steve recommends.
 * [David Cameron](david-cameron.md) - UK prime minister who in January 2015 said communications the state cannot read should not be allowed.
 * [David Sanger](david-sanger.md) - New York Times national security correspondent and author.
 * [Edward Snowden](edward-snowden.md) - NSA contractor who leaked documents.
 * [Eloi Vanderbeken](eloi-vanderbeken.md) - Synacktiv researcher who found the router port 32764 backdoor.
+* [Eric Rescorla](eric-rescorla.md) - Security researcher and co-designer of DTLS, founder of RTFM, Inc.
 * [Gary Marcus](gary-marcus.md) - NYU professor emeritus and AI critic.
 * [Glenn Greenwald](glenn-greenwald.md) - Journalist reporting the Snowden documents.
 * [Grace Hopper](grace-hopper.md) - Computing pioneer shown demonstrating the nanosecond with a wire.
+* [Gregory Benford](gregory-benford.md) - Physicist and science-fiction author of the Galactic Center Saga.
 * [HD Moore](hd-moore.md) - Metasploit creator and runZero CEO.
 * [Ian Beer](ian-beer.md) - Google Project Zero researcher who built a zero-click iPhone Wi-Fi exploit.
 * [Ian Goldberg](ian-goldberg.md) - Cryptographer, OTR coauthor.
 * [Ian Levy](ian-levy.md) - Departing Technical Director of the UK NCSC whose farewell blog post framed episode 895.
+* [Isaac Asimov](isaac-asimov.md) - Science-fiction author and scientist known for the Three Laws of Robotics and the robot and Foundation novels.
 * [James Clapper](james-clapper.md) - US Director of National Intelligence who said IoT devices could be used for surveillance.
 * [Joe Siegrist](joe-siegrist.md) - Founder and CEO of LastPass.
 * [John McAfee](john-mcafee.md) - Antivirus pioneer who died in a Spanish jail in June 2021.
 * [Jonathan Mayer](jonathan-mayer.md) - Stanford computer scientist and lawyer who analysed the infeasibility of enforcing backdoors.
 * [Jonathan Zdziarski](jonathan-zdziarski.md) - iOS forensics researcher.
+* [Juliano Rizzo](juliano-rizzo.md) - Security researcher who co-developed the BEAST attack and the earlier ASP.NET padding-oracle exploit.
 * [Katie Moussouris](katie-moussouris.md) - Vulnerability disclosure pioneer whose firm Luta Security rebuilt Zoom's bug bounty program.
 * [Kees Cook](kees-cook.md) - Google engineer who measured Linux kernel bug lifetimes.
 * [Kevin Beaumont](kevin-beaumont.md) - Security researcher who analysed Windows Recall and the Snowflake breach.
 * [Kevin Mitnick](kevin-mitnick.md) - Hacker turned security consultant who died in July 2023.
 * [Kim Dotcom](kim-dotcom.md) - Mega founder who gave Lizard Squad service vouchers.
 * [Ladar Levison](ladar-levison.md) - Founder of Lavabit.
+* [Larry Niven](larry-niven.md) - Hard science-fiction author of Protector, Ringworld and, with Jerry Pournelle, The Mote in God's Eye.
 * [Lennert Wouters](lennert-wouters.md) - KU Leuven researcher who repeatedly broke Tesla key fobs.
 * [Linus Torvalds](linus-torvalds.md) - Creator of the Linux kernel.
 * [Loren Kohnfelder](loren-kohnfelder.md) - Security engineer whose 1978 MIT thesis described digital certificates and PKI.
@@ -1075,8 +1200,10 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Marcus Hutchins](marcus-hutchins.md) - Researcher who stopped WannaCry and pleaded guilty to two malware-related counts.
 * [Mark Klein](mark-klein.md) - Former AT&T technician.
 * [Mark Russinovich](mark-russinovich.md) - Sysinternals co-founder at Microsoft, author of SigCheck and TCPView.
+* [Mat Honan](mat-honan.md) - Wired technology writer whose accounts and devices were hijacked through social engineering in 2012.
 * [Matt Blaze](matt-blaze.md) - Computer scientist who broke the Clipper Chip and testified to Congress in 2015.
 * [Matthew Green](matthew-green.md) - Cryptographer who audited Libsodium and drafted the static Diffie-Hellman TLS 1.3 proposal.
+* [Michael McCollum](michael-mccollum.md) - Aerospace engineer and hard science-fiction author of the Antares and Gibraltar series.
 * [Minh Duong](minh-duong.md) - Student who ran the 2021 Illinois school-district Rickroll and disclosed it.
 * [Moxie Marlinspike](moxie-marlinspike.md) - Signal creator who wrote the knockknock port-knocking tool.
 * [Nadim Kobeissi](nadim-kobeissi.md) - Cryptography researcher behind miniLock and Cryptocat.
@@ -1084,6 +1211,10 @@ _Named things reused across domains: products, devices, services, software, peop
 * [Orange Tsai](orange-tsai.md) - Taiwanese security researcher unable to enter the US for conferences.
 * [Patrick Wardle](patrick-wardle.md) - macOS security researcher and founder of the Objective-See Foundation.
 * [Paul Graham](paul-graham.md) - Y Combinator co-founder and essayist.
+* [Paul Vixie](paul-vixie.md) - DNS pioneer, principal author of BIND 4.9 to 8.2 and founder of the Internet Systems Consortium.
+* [Peter F. Hamilton](peter-f-hamilton.md) - British space-opera author frequently recommended by Steve and Leo.
+* [Peter Gutmann](peter-gutmann.md) - New Zealand security researcher, author of the cryptlib library and a critique of Vista content protection.
+* [Peter Norton](peter-norton.md) - Creator of the Norton Utilities, who pioneered file undeletion and once offered to buy SpinRite.
 * [Raymond Hill](raymond-hill.md) - Author of uBlock Origin (handle gorhill).
 * [Richard Posner](richard-posner.md) - US appeals judge who said phones the government cannot search should be illegal.
 * [Robert Ballecer](robert-ballecer.md) - Guest co-host in SN 462 and 463.
@@ -1093,8 +1224,10 @@ _Named things reused across domains: products, devices, services, software, peop
 * [SandboxEscaper](sandboxescaper.md) - Pseudonymous researcher who publicly released several Windows zero-day privilege escalations in 2019.
 * [Satoshi Nakamoto](satoshi-nakamoto.md) - Pseudonymous Bitcoin inventor, subject of identity speculation in December 2015.
 * [Simon Willison](simon-willison.md) - Developer and writer who coined the term "prompt injection".
+* [Steve Jobs](steve-jobs.md) - Apple co-founder and CEO who died in October 2011.
 * [Tavis Ormandy](tavis-ormandy.md) - Google Project Zero researcher who found Cloudbleed, LastPass flaws and the Microsoft malware engine bug.
 * [Taylor Hornby](taylor-hornby.md) - Defuse Security cryptography consultant and friend of the show.
+* [Thai Duong](thai-duong.md) - Security researcher who co-developed the BEAST attack on SSL/TLS with Juliano Rizzo.
 * [Troy Hunt](troy-hunt.md) - Creator of Have I Been Pwned who verified the AT&T leak.
 * [Vint Cerf](vint-cerf.md) - TCP/IP co-creator retiring from Google.
 * [Volodya](volodya.md) - Pseudonymous seller of Windows zero-day exploits tracked by Kaspersky.
@@ -1102,20 +1235,27 @@ _Named things reused across domains: products, devices, services, software, peop
 
 # Creative works (books, films, series, games)
 
+
 * [Alien: Earth](alien-earth.md) - FX/Hulu series produced with Noah Hawley, premiered 12 August 2025.
 * [Altered Carbon](altered-carbon.md) - Netflix cyberpunk series and novel.
 * [Andor](andor.md) - Disney+ Star Wars series Steve recommended.
 * [Auralux](auralux.md) - Minimalist real-time strategy puzzle game recommended by Steve in November 2015.
+* [Berserker series](berserker-series.md) - Fred Saberhagen's stories of ancient machines programmed to destroy all life.
 * [Bobiverse](bobiverse.md) - Dennis Taylor's science fiction series recommended on the show.
 * [BYTE magazine](byte-magazine.md) - Pioneering computing magazine whose 1988 review helped establish SpinRite.
 * [Citizenfour](citizenfour.md) - Oscar-winning documentary about Edward Snowden.
 * [Colossus: The Forbin Project](colossus-the-forbin-project.md) - 1970 film about two computers developing their own language.
+* [Daemon (novel)](daemon-novel.md) - Daniel Suarez's techno-thriller about an autonomous program that remakes society, with its sequel Freedom.
 * [Fancy Bear Goes Phishing](fancy-bear-goes-phishing.md) - Book on five landmark malware cases.
 * [Forbidden Planet](forbidden-planet.md) - 1956 science fiction film about the extinct Krell.
 * [Foundation (Apple TV+)](foundation-apple-tv.md) - Apple TV+ adaptation of Asimov's Foundation novels.
 * [Frontiers Saga](frontiers-saga.md) - Military science fiction series by Ryk Brown that Steve recommended.
+* [Helfort's War](helforts-war.md) - Graham Sharp Paul's military science-fiction series about officer Michael Helfort.
+* [Homeland (TV series)](homeland-tv-series.md) - Showtime spy-thriller series that Steve and Leo praised on the podcast.
+* [Honor Harrington](honor-harrington.md) - David Weber's military space-opera book series set in the Honorverse, often recommended by Steve.
 * [Humans (TV series)](humans-tv-series.md) - British-American science fiction series about synthetic humans.
 * [I Am Mother](i-am-mother.md) - Netflix science fiction film Steve recommended.
+* [Journal of Physical Security](journal-of-physical-security.md) - Peer-reviewed physical security journal published by Argonne National Laboratory.
 * [Klocki](klocki.md) - Puzzle game by the author of Hook, recommended in July 2016.
 * [Lost in Space (Netflix)](lost-in-space.md) - Netflix reboot Steve looked forward to.
 * [Masters of Doom](masters-of-doom.md) - Book on John Carmack and John Romero of id Software.
@@ -1132,6 +1272,7 @@ _Named things reused across domains: products, devices, services, software, peop
 * [The Great Hack](the-great-hack.md) - Netflix documentary on Cambridge Analytica.
 * [The Imitation Game](the-imitation-game.md) - 2014 film about Alan Turing and the Enigma codebreakers.
 * [The Lazarus Project](the-lazarus-project.md) - British time-travel TV series recommended by Steve in January 2026.
+* [The Lost Fleet](the-lost-fleet.md) - Jack Campbell's military science-fiction series about Captain John Geary.
 * [The Mandalorian](the-mandalorian.md) - Star Wars series on Disney+ that Steve watched in late 2019.
 * [The Martian](the-martian.md) - Andy Weir novel about a stranded astronaut.
 * [The Night Manager](the-night-manager.md) - John le Carre miniseries with Hugh Laurie recommended in April 2016.
@@ -1140,7 +1281,11 @@ _Named things reused across domains: products, devices, services, software, peop
 * [The Sequence](the-sequence.md) - Puzzle game praised by Steve as visual programming.
 * [The Silver Ships](silver-ships.md) - Scott Jucha sci-fi series Steve recommended; 24 books plus related Pyrean books.
 * [The Tomorrow War](the-tomorrow-war.md) - 2021 Amazon Prime sci-fi action film Steve recommended.
+* [This Island Earth](this-island-earth.md) - Classic 1950s science-fiction film featuring the interocitor, a Steve Gibson favorite.
 * [Travelers](travelers-tv-series.md) - Netflix time-travel series.
 * [Westworld](westworld.md) - HBO series.
 * [Westworld (HBO series)](westworld-tv-series.md) - HBO science-fiction series praised by Steve in 2016.
 * [Where Wizards Stay Up Late](where-wizards-stay-up-late.md) - Katie Hafner's book on the origins of the Internet.
+* [xkcd](xkcd.md) - Randall Munroe's webcomic, whose "Password Strength" strip popularized passphrases.
+* [Zero Day (novel)](zero-day-novel.md) - Mark Russinovich's 2011 cyber-thriller, recommended by Steve on Security Now.
+

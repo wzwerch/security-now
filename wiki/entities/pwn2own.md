@@ -5,10 +5,10 @@ description: "Trend Zero Day Initiative hacking contest, with an AI category add
 aliases: ["Pwn2Own Berlin"]
 entity_type: organization
 tags: [competition, contest, security-now, vulnerability-research]
-timestamp: 2026-10-09T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1026.md, ../sources/sn-1027.md, ../sources/sn-1028.md, ../sources/sn-0967.md, ../sources/sn-0844.md, ../sources/sn-0854.md, ../sources/sn-0707.md, ../sources/sn-0708.md, ../sources/sn-0759.md, ../sources/sn-0654.md, ../sources/sn-0655.md]
+sources: [../sources/sn-1026.md, ../sources/sn-1027.md, ../sources/sn-1028.md, ../sources/sn-0967.md, ../sources/sn-0844.md, ../sources/sn-0854.md, ../sources/sn-0707.md, ../sources/sn-0708.md, ../sources/sn-0759.md, ../sources/sn-0654.md, ../sources/sn-0655.md, ../sources/sn-0344.md]
 ---
 
 # Pwn2Own
@@ -26,6 +26,8 @@ Pwn2Own Vancouver 2019 paid $545,000 for 19 bugs, including a Tesla Model 3 brow
 Contestants submitted exploits in advance and Team Fluoroacetate won again, with successes against Safari on macOS, Windows, Ubuntu, Adobe Reader and VirtualBox; only a VMware Workstation attempt failed.
 
 The 2018 contest in Vancouver had no Chinese teams; only about $267,000 of $2 million was awarded, Richard Zhu was Master of Pwn, and Safari, Edge, Firefox and VirtualBox fell.
+
+At the sixth Pwn2Own at CanSecWest in 2012, Chrome's sandbox was escaped within minutes using a vulnerability in Chrome's bundled Flash; Steve praised Google for fixing it within 24 hours. A Firefox 11 bug demonstrated there was already known and being fixed.
 
 # Related
 
@@ -52,6 +54,7 @@ The 2018 contest in Vancouver had no Chinese teams; only about $267,000 of $2 mi
 * [SN 0759 - TRRespass](../sources/sn-0759.md)
 * [SN 654 - AMD Chipset Disaster](../sources/sn-0654.md)
 * [SN 655 - Pwn2Own 2018](../sources/sn-0655.md)
+* [SN 0344 - Listener Feedback #139](../sources/sn-0344.md)
 
 # Citations
 
@@ -66,3 +69,4 @@ The 2018 contest in Vancouver had no Chinese teams; only about $267,000 of $2 mi
 [9] [SN 0759 - TRRespass](../sources/sn-0759.md)
 [10] [SN 654 - AMD Chipset Disaster](../sources/sn-0654.md)
 [11] [SN 655 - Pwn2Own 2018](../sources/sn-0655.md)
+[12] [SN 0344 - Listener Feedback #139](../sources/sn-0344.md)

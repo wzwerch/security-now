@@ -3,10 +3,10 @@ type: Concept
 title: "Windows XP end of support"
 description: "April 8, 2014 cutoff."
 tags: [security-now, windows]
-timestamp: 2026-11-15T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0417.md, ../sources/sn-0418.md, ../sources/sn-0419.md, ../sources/sn-0426.md, ../sources/sn-0438.md, ../sources/sn-0439.md, ../sources/sn-0440.md, ../sources/sn-0442.md, ../sources/sn-0445.md, ../sources/sn-0446.md, ../sources/sn-0447.md, ../sources/sn-0449.md, ../sources/sn-0450.md, ../sources/sn-0454.md]
+sources: [../sources/sn-0417.md, ../sources/sn-0418.md, ../sources/sn-0419.md, ../sources/sn-0426.md, ../sources/sn-0438.md, ../sources/sn-0439.md, ../sources/sn-0440.md, ../sources/sn-0442.md, ../sources/sn-0445.md, ../sources/sn-0446.md, ../sources/sn-0447.md, ../sources/sn-0449.md, ../sources/sn-0450.md, ../sources/sn-0454.md, ../sources/sn-0385.md, ../sources/sn-0399.md]
 ---
 
 # Windows XP end of support
@@ -18,6 +18,10 @@ Expected exploit hoarding and patch reverse-engineering.
 Steve plans to move to Windows 7; advice to isolate XP VMs from the network.
 
 Steve argues careful users can continue with limited accounts, no Flash/Java and a patched alternate browser.
+
+In January 2013 (episode 385) Steve's countdown showed 460 days of Windows XP SP3 updates remaining, after Microsoft had recently extended the date for everyone; he said he was liking Windows 7 more and more and expected to jump from XP to 7 in about a year.
+
+On April 8, 2013 (episode 399) Windows XP SP3 reached exactly one year before end of support on April 8, 2014; Steve planned to move to Windows 7, skipping Vista and Windows 8, but worried about running 16-bit tools such as his Brief editor on 64-bit Windows, while Leo noted 32-bit Windows 7 still runs them and Windows 7 Pro includes an XP virtual machine.
 
 # Related
 
@@ -39,6 +43,8 @@ Steve argues careful users can continue with limited accounts, no Flash/Java and
 * [SN 0449 - Listener Feedback #185](../sources/sn-0449.md)
 * [SN 0450 - How the Heartbleeds](../sources/sn-0450.md)
 * [SN 0454 - Certificate Revocation Part 2](../sources/sn-0454.md)
+* [SN 0385 - Listener Feedback #158](../sources/sn-0385.md)
+* [SN 0399 - Listener Feedback #165](../sources/sn-0399.md)
 
 # Citations
 
@@ -56,3 +62,5 @@ Steve argues careful users can continue with limited accounts, no Flash/Java and
 [12] [SN 0449 - Listener Feedback #185](../sources/sn-0449.md)
 [13] [SN 0450 - How the Heartbleeds](../sources/sn-0450.md)
 [14] [SN 0454 - Certificate Revocation Part 2](../sources/sn-0454.md)
+[15] [SN 0385 - Listener Feedback #158](../sources/sn-0385.md)
+[16] [SN 0399 - Listener Feedback #165](../sources/sn-0399.md)

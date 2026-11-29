@@ -4,10 +4,10 @@ title: "HTTP Strict Transport Security"
 description: "Header telling browsers a site is HTTPS-only for a stated period."
 aliases: ["HSTS"]
 tags: [https, tls]
-timestamp: 2026-11-15T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0532.md, ../sources/sn-0536.md, ../sources/sn-0573.md, ../sources/sn-0580.md, ../sources/sn-0581.md, ../sources/sn-0403.md, ../sources/sn-0407.md, ../sources/sn-0431.md, ../sources/sn-0439.md, ../sources/sn-0494.md, ../sources/sn-0496.md, ../sources/sn-0498.md]
+sources: [../sources/sn-0532.md, ../sources/sn-0536.md, ../sources/sn-0573.md, ../sources/sn-0580.md, ../sources/sn-0581.md, ../sources/sn-0403.md, ../sources/sn-0407.md, ../sources/sn-0431.md, ../sources/sn-0439.md, ../sources/sn-0494.md, ../sources/sn-0496.md, ../sources/sn-0498.md, ../sources/sn-0377.md, ../sources/sn-0379.md]
 ---
 
 # HTTP Strict Transport Security
@@ -23,6 +23,10 @@ GRC enabled it; SSL stripping explained.
 GRC preloaded in Chrome; SSL Labs now grades HSTS.
 
 Browsers only accept the header over valid HTTPS so attackers cannot inject it; GRC's include-subdomains setting broke CNAME-hosted blogs in March 2015; Internet Explorer was the last major browser to add it.
+
+Episode 377 (2012) explained that a site sends a Strict-Transport-Security response header with a max-age and optional subdomain coverage so the browser upgrades all links to HTTPS, preventing SSL stripping and cookie leakage on open WiFi; the weakness is that the very first header can be filtered unless the site is preloaded.
+
+In November 2012 Steve noted the IETF had just ratified HTTP Strict Transport Security, the same week Facebook made HTTPS its default.
 
 # Related
 
@@ -46,6 +50,8 @@ Browsers only accept the header over valid HTTPS so attackers cannot inject it; 
 * [SN 0494 - Listener Feedback #206](../sources/sn-0494.md)
 * [SN 0496 - Listener Feedback #207](../sources/sn-0496.md)
 * [SN 0498 - FREAK and RowHammer](../sources/sn-0498.md)
+* [SN 0377 - Listener Feedback #154](../sources/sn-0377.md)
+* [SN 0379 - Listener Feedback #155](../sources/sn-0379.md)
 
 # Citations
 
@@ -61,3 +67,5 @@ Browsers only accept the header over valid HTTPS so attackers cannot inject it; 
 [10] [SN 0494 - Listener Feedback #206](../sources/sn-0494.md)
 [11] [SN 0496 - Listener Feedback #207](../sources/sn-0496.md)
 [12] [SN 0498 - FREAK and RowHammer](../sources/sn-0498.md)
+[13] [SN 0377 - Listener Feedback #154](../sources/sn-0377.md)
+[14] [SN 0379 - Listener Feedback #155](../sources/sn-0379.md)

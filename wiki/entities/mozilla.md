@@ -5,10 +5,10 @@ description: "Maker of Firefox; also runs privacy research such as the Privacy N
 aliases: ["Firefox"]
 entity_type: organization
 tags: [browser, browsers, privacy, security-now]
-timestamp: 2026-11-15T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1012.md, ../sources/sn-1021.md, ../sources/sn-1022.md, ../sources/sn-1034.md, ../sources/sn-1051.md, ../sources/sn-1069.md, ../sources/sn-1077.md, ../sources/sn-1080.md, ../sources/sn-0900.md, ../sources/sn-0906.md, ../sources/sn-0910.md, ../sources/sn-0930.md, ../sources/sn-0939.md, ../sources/sn-0947.md, ../sources/sn-0950.md, ../sources/sn-0986.md, ../sources/sn-0989.md, ../sources/sn-0995.md, ../sources/sn-0996.md, ../sources/sn-0999.md, ../sources/sn-0703.md, ../sources/sn-0705.md, ../sources/sn-0707.md, ../sources/sn-0711.md, ../sources/sn-0713.md, ../sources/sn-0716.md, ../sources/sn-0718.md, ../sources/sn-0720.md, ../sources/sn-0722.md, ../sources/sn-0723.md, ../sources/sn-0724.md, ../sources/sn-0732.md, ../sources/sn-0734.md, ../sources/sn-0736.md, ../sources/sn-0737.md, ../sources/sn-0739.md, ../sources/sn-0740.md, ../sources/sn-0759.md, ../sources/sn-0765.md, ../sources/sn-0770.md, ../sources/sn-0621.md, ../sources/sn-0623.md, ../sources/sn-0645.md, ../sources/sn-0646.md, ../sources/sn-0656.md, ../sources/sn-0658.md, ../sources/sn-0665.md, ../sources/sn-0678.md, ../sources/sn-0679.md, ../sources/sn-0685.md, ../sources/sn-0500.md, ../sources/sn-0502.md, ../sources/sn-0506.md, ../sources/sn-0509.md, ../sources/sn-0511.md, ../sources/sn-0512.md, ../sources/sn-0513.md, ../sources/sn-0533.md, ../sources/sn-0536.md, ../sources/sn-0537.md, ../sources/sn-0449.md, ../sources/sn-0454.md, ../sources/sn-0456.md, ../sources/sn-0475.md, ../sources/sn-0480.md, ../sources/sn-0482.md]
+sources: [../sources/sn-1012.md, ../sources/sn-1021.md, ../sources/sn-1022.md, ../sources/sn-1034.md, ../sources/sn-1051.md, ../sources/sn-1069.md, ../sources/sn-1077.md, ../sources/sn-1080.md, ../sources/sn-0900.md, ../sources/sn-0906.md, ../sources/sn-0910.md, ../sources/sn-0930.md, ../sources/sn-0939.md, ../sources/sn-0947.md, ../sources/sn-0950.md, ../sources/sn-0986.md, ../sources/sn-0989.md, ../sources/sn-0995.md, ../sources/sn-0996.md, ../sources/sn-0999.md, ../sources/sn-0703.md, ../sources/sn-0705.md, ../sources/sn-0707.md, ../sources/sn-0711.md, ../sources/sn-0713.md, ../sources/sn-0716.md, ../sources/sn-0718.md, ../sources/sn-0720.md, ../sources/sn-0722.md, ../sources/sn-0723.md, ../sources/sn-0724.md, ../sources/sn-0732.md, ../sources/sn-0734.md, ../sources/sn-0736.md, ../sources/sn-0737.md, ../sources/sn-0739.md, ../sources/sn-0740.md, ../sources/sn-0759.md, ../sources/sn-0765.md, ../sources/sn-0770.md, ../sources/sn-0621.md, ../sources/sn-0623.md, ../sources/sn-0645.md, ../sources/sn-0646.md, ../sources/sn-0656.md, ../sources/sn-0658.md, ../sources/sn-0665.md, ../sources/sn-0678.md, ../sources/sn-0679.md, ../sources/sn-0685.md, ../sources/sn-0500.md, ../sources/sn-0502.md, ../sources/sn-0506.md, ../sources/sn-0509.md, ../sources/sn-0511.md, ../sources/sn-0512.md, ../sources/sn-0513.md, ../sources/sn-0533.md, ../sources/sn-0536.md, ../sources/sn-0537.md, ../sources/sn-0449.md, ../sources/sn-0454.md, ../sources/sn-0456.md, ../sources/sn-0475.md, ../sources/sn-0480.md, ../sources/sn-0482.md, ../sources/sn-0317.md]
 ---
 
 # Mozilla / Firefox
@@ -52,6 +52,8 @@ Sponsored new-tab tiles and libpkix work.
 Decided in 2014 to support DRM video through an Adobe plugin in a sandbox.
 
 Lost about 5 percent of downloads when mozilla.org switched to SHA-256 certificates, and co-founded Let's Encrypt.
+
+In September 2011 (episode 317) Mozilla permanently removed DigiNotar from its trusted root program. Its stated reasons were DigiNotar's failure to notify (including about certificates for addons.mozilla.org), the unknown scope since an intermediate had issued certificates without proper logging, and confirmed attacks in the wild. It also withdrew the exemption for Dutch government PKIoverheid certificates once the Dutch government rescinded its assessment.
 
 # Related
 
@@ -147,6 +149,7 @@ Lost about 5 percent of downloads when mozilla.org switched to SHA-256 certifica
 * [SN 0475 - Shocked by the Shell](../sources/sn-0475.md)
 * [SN 0480 - Listener Feedback #200](../sources/sn-0480.md)
 * [SN 0482 - Listener Feedback #201](../sources/sn-0482.md)
+* [SN 0317 - TCP Part 1 - Getting Connected](../sources/sn-0317.md)
 
 # Citations
 
@@ -216,3 +219,4 @@ Lost about 5 percent of downloads when mozilla.org switched to SHA-256 certifica
 [64] [SN 0475 - Shocked by the Shell](../sources/sn-0475.md)
 [65] [SN 0480 - Listener Feedback #200](../sources/sn-0480.md)
 [66] [SN 0482 - Listener Feedback #201](../sources/sn-0482.md)
+[67] [SN 0317 - TCP Part 1 - Getting Connected](../sources/sn-0317.md)

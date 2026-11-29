@@ -5,10 +5,10 @@ description: "Hardware token maker; its NEO had a PIN bypass and the company sho
 aliases: ["Yubico"]
 entity_type: device
 tags: [authentication, fido, hardware, security-now]
-timestamp: 2026-11-15T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0991.md, ../sources/sn-0875.md, ../sources/sn-0879.md, ../sources/sn-0719.md, ../sources/sn-0674.md, ../sources/sn-0675.md, ../sources/sn-0504.md, ../sources/sn-0505.md, ../sources/sn-0478.md, ../sources/sn-0479.md]
+sources: [../sources/sn-0991.md, ../sources/sn-0875.md, ../sources/sn-0879.md, ../sources/sn-0719.md, ../sources/sn-0674.md, ../sources/sn-0675.md, ../sources/sn-0504.md, ../sources/sn-0505.md, ../sources/sn-0478.md, ../sources/sn-0479.md, ../sources/sn-0307.md, ../sources/sn-0329.md, ../sources/sn-0342.md, ../sources/sn-0379.md, ../sources/sn-0388.md]
 ---
 
 # YubiKey
@@ -26,6 +26,16 @@ The show recounts how Steve met Yubico at an RSA conference and its role in Goog
 Yubico replaced YubiKey NEO devices affected by a logic error in OpenPGP PIN validation, and its CEO discussed SQRL and U2F with Steve.
 
 New 18-dollar FIDO U2F Security Key and Neo models; Steve explains that U2F keys store a master secret and let sites hold wrapped private keys.
+
+In episode 307 (June 2011) Steve said Yubico founder Stina's original goal was solving online identity, with the YubiKey as one multifactor piece of it. He argued that an NSTIC-grade token must itself open an encrypted channel to the other end rather than hand secrets to a possibly compromised PC.
+
+In December 2011 Yubico offered a holiday 10-pack of YubiKeys for $99, instead of $25 each, and Steve described the YubiKey model: buy the hardware once and get free authentication through Yubico's servers forever, supported by LastPass and others.
+
+In February 2012 Yubico released the YubiKey Nano, a tiny key designed to live permanently in a laptop's USB slot to authenticate the device, and YubiKey version 2.2 added HMAC challenge-response with a secret that never leaves the key, supported by the open source Password Safe.
+
+In November 2012 Yubico released the roughly 50-dollar YubiKey NEO, which Steve had learned of under NDA from founder Stina Ehrensvard: it adds NFC so phones can receive its one-time password as a URL (for example for LastPass Mobile), keeps two slots, and supports CCID smartcard functions via NXP SmartMX and Mifare Classic physical access control.
+
+In January 2013 (episode 388) Steve, partly bound by off-the-record talks with Yubico's Stina, discussed Google's IEEE paper 'Authentication at Scale' and its experiments with modified YubiKeys and Chrome changes for seamless, software-free login. Existing YubiKeys would not work, with upgrade deals promised, and Steve said such an open, multi-vendor token standard could catch on once Google opened it beyond the pilot, pressuring other browsers to follow.
 
 # Related
 
@@ -49,6 +59,11 @@ New 18-dollar FIDO U2F Security Key and Neo models; Steve explains that U2F keys
 * [SN 0505 - Listener Feedback #211](../sources/sn-0505.md)
 * [SN 0478 - Poodle Bites](../sources/sn-0478.md)
 * [SN 0479 - Listener Feedback #199](../sources/sn-0479.md)
+* [SN 0307 - The Future of Identity](../sources/sn-0307.md)
+* [SN 0329 - BrowserID](../sources/sn-0329.md)
+* [SN 0342 - Listener Feedback #138](../sources/sn-0342.md)
+* [SN 0379 - Listener Feedback #155](../sources/sn-0379.md)
+* [SN 0388 - Memory Hard Problems](../sources/sn-0388.md)
 
 # Citations
 
@@ -62,3 +77,8 @@ New 18-dollar FIDO U2F Security Key and Neo models; Steve explains that U2F keys
 [8] [SN 0505 - Listener Feedback #211](../sources/sn-0505.md)
 [9] [SN 0478 - Poodle Bites](../sources/sn-0478.md)
 [10] [SN 0479 - Listener Feedback #199](../sources/sn-0479.md)
+[11] [SN 0307 - The Future of Identity](../sources/sn-0307.md)
+[12] [SN 0329 - BrowserID](../sources/sn-0329.md)
+[13] [SN 0342 - Listener Feedback #138](../sources/sn-0342.md)
+[14] [SN 0379 - Listener Feedback #155](../sources/sn-0379.md)
+[15] [SN 0388 - Memory Hard Problems](../sources/sn-0388.md)

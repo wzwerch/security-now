@@ -5,10 +5,10 @@ description: "US standards body whose password guidance and post-quantum standar
 aliases: ["National Institute of Standards and Technology"]
 entity_type: organization
 tags: [passwords, security-now, standard, standards, testing]
-timestamp: 2026-11-22T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1048.md, ../sources/sn-0902.md, ../sources/sn-0910.md, ../sources/sn-0871.md, ../sources/sn-0879.md, ../sources/sn-0883.md, ../sources/sn-0712.md, ../sources/sn-0511.md, ../sources/sn-0539.md, ../sources/sn-0421.md, ../sources/sn-0422.md, ../sources/sn-0423.md, ../sources/sn-1099.md]
+sources: [../sources/sn-1048.md, ../sources/sn-0902.md, ../sources/sn-0910.md, ../sources/sn-0871.md, ../sources/sn-0879.md, ../sources/sn-0883.md, ../sources/sn-0712.md, ../sources/sn-0511.md, ../sources/sn-0539.md, ../sources/sn-0421.md, ../sources/sn-0422.md, ../sources/sn-0423.md, ../sources/sn-1099.md, ../sources/sn-0307.md, ../sources/sn-0372.md]
 ---
 
 # NIST
@@ -30,6 +30,10 @@ Steve described Dual_EC_DRBG as one of NIST's approved random generators whose c
 Standardized Dual_EC_DRBG in SP 800-90; Steve says unexplained constants must never be accepted again.
 
 NIST's CAISI rated GLM-5.3 the most cyber-capable open-weight model, about four months behind the US frontier (#1099).
+
+In April 2011 NIST finalized NSTIC, the National Strategy for Trusted Identities in Cyberspace, which Steve examined in episode 307 as the most important Internet-wide development for authentication and identity.
+
+In October 2012 NIST concluded its SHA-3 competition, begun after 2004 worries about SHA-2, by selecting Keccak rather than finalists such as Bruce Schneier's Skein.
 
 # Related
 
@@ -56,6 +60,8 @@ NIST's CAISI rated GLM-5.3 the most cyber-capable open-weight model, about four 
 * [SN 0422 - Listener Feedback #175](../sources/sn-0422.md)
 * [SN 0423 - Fingerprint Biometrics](../sources/sn-0423.md)
 * [SN 1099 - An Alien Mind](../sources/sn-1099.md)
+* [SN 0307 - The Future of Identity](../sources/sn-0307.md)
+* [SN 0372 - NFC - Near Field Communications](../sources/sn-0372.md)
 
 # Citations
 
@@ -72,3 +78,5 @@ NIST's CAISI rated GLM-5.3 the most cyber-capable open-weight model, about four 
 [11] [SN 0422 - Listener Feedback #175](../sources/sn-0422.md)
 [12] [SN 0423 - Fingerprint Biometrics](../sources/sn-0423.md)
 [13] [SN 1099 - An Alien Mind](../sources/sn-1099.md)
+[14] [SN 0307 - The Future of Identity](../sources/sn-0307.md)
+[15] [SN 0372 - NFC - Near Field Communications](../sources/sn-0372.md)

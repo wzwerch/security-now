@@ -3,10 +3,10 @@ type: Concept
 title: "Voicemail one-time-code bypass"
 description: "Capturing spoken verification codes from default-PIN voicemail."
 tags: [2fa]
-timestamp: 2026-10-09T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0684.md]
+sources: [../sources/sn-0684.md, ../sources/sn-0309.md]
 ---
 
 # Voicemail one-time-code bypass
@@ -14,6 +14,8 @@ sources: [../sources/sn-0684.md]
 # Summary
 
 WhatsApp's voice-call fallback lets attackers read the code from the victim's voicemail and then lock the owner out with two-step verification.
+
+Episode 309 (July 2011) explained that the News of the World phone hacking scandal relied on remote voicemail access protected by default PINs such as 0000, 1234 or the last digits of the number, which most people never changed. Steve advised disabling remote access or setting a random PIN, noting that four digits allow only 10,000 combinations.
 
 # Related
 
@@ -23,7 +25,9 @@ WhatsApp's voice-call fallback lets attackers read the code from the victim's vo
 # Mentioned in
 
 * [SN 684 - The Supply Chain](../sources/sn-0684.md)
+* [SN 0309 - How the Internet Works, Part 1](../sources/sn-0309.md)
 
 # Citations
 
 [1] [SN 684 - The Supply Chain](../sources/sn-0684.md)
+[2] [SN 0309 - How the Internet Works, Part 1](../sources/sn-0309.md)

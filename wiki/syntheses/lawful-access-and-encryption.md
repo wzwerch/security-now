@@ -3,10 +3,10 @@ type: Synthesis
 title: "Lawful access vs encryption"
 description: "Government pressure for access to encrypted communications."
 tags: [encryption, policy, security-now]
-timestamp: 2026-10-09T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0721.md, ../sources/sn-0722.md, ../sources/sn-0725.md, ../sources/sn-0726.md, ../sources/sn-1053.md, ../sources/sn-1062.md, ../sources/sn-1064.md, ../sources/sn-1079.md]
+sources: [../sources/sn-0721.md, ../sources/sn-0722.md, ../sources/sn-0725.md, ../sources/sn-0726.md, ../sources/sn-1053.md, ../sources/sn-1062.md, ../sources/sn-1064.md, ../sources/sn-1079.md, ../sources/sn-0397.md]
 ---
 
 # Lawful access vs encryption
@@ -17,6 +17,8 @@ Government pressure for access to encrypted communications.
 
 # Timeline
 
+
+* **#397 (2013-03-27)** — The FBI's general counsel calls real-time surveillance of Gmail, Dropbox and chat services a top priority for 2013. ([source](../sources/sn-0397.md))
 * **#721 (2019-07-02)** — Politico reported an NSC meeting on seeking legislation against uncrackable encryption. ([source](../sources/sn-0721.md))
 * **#722 (2019-07-09)** — GCHQ's ghost participant proposal and a coalition open letter opposing it; Steve argues the debate should be about policy, not impossibility. ([source](../sources/sn-0722.md))
 * **#725 (2019-07-30)** — Attorney General Barr called for lawful access to warrant-proof encryption. ([source](../sources/sn-0725.md))
@@ -43,3 +45,4 @@ Government pressure for access to encrypted communications.
 [6] [SN 1062 - VoidLink:  AI-Generated Malware](../sources/sn-1062.md)
 [7] [SN 1064 - Least Privilege](../sources/sn-1064.md)
 [8] [SN 1079 - Daybreak & Codename MDASH](../sources/sn-1079.md)
+[9] [SN 0397 - Listener Feedback #164](../sources/sn-0397.md)

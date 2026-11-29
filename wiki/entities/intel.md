@@ -4,10 +4,10 @@ title: "Intel"
 description: "Chip maker whose CSME ROM flaw, Thunderbolt design and CET shadow stack featured in the episodes."
 entity_type: organization
 tags: [cpu, spectre]
-timestamp: 2026-10-09T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0948.md, ../sources/sn-0877.md, ../sources/sn-0879.md, ../sources/sn-0880.md, ../sources/sn-0714.md, ../sources/sn-0715.md, ../sources/sn-0727.md, ../sources/sn-0739.md, ../sources/sn-0741.md, ../sources/sn-0757.md, ../sources/sn-0760.md, ../sources/sn-0766.md, ../sources/sn-0771.md, ../sources/sn-0773.md, ../sources/sn-0774.md, ../sources/sn-0783.md, ../sources/sn-0604.md, ../sources/sn-0608.md, ../sources/sn-0610.md, ../sources/sn-0618.md, ../sources/sn-0626.md, ../sources/sn-0644.md, ../sources/sn-0645.md, ../sources/sn-0646.md, ../sources/sn-0647.md, ../sources/sn-0648.md, ../sources/sn-0649.md, ../sources/sn-0650.md, ../sources/sn-0651.md, ../sources/sn-0652.md, ../sources/sn-0653.md, ../sources/sn-0655.md, ../sources/sn-0658.md, ../sources/sn-0662.md, ../sources/sn-0664.md, ../sources/sn-0668.md, ../sources/sn-0669.md, ../sources/sn-0672.md, ../sources/sn-0673.md, ../sources/sn-0674.md, ../sources/sn-0677.md, ../sources/sn-0684.md]
+sources: [../sources/sn-0948.md, ../sources/sn-0877.md, ../sources/sn-0879.md, ../sources/sn-0880.md, ../sources/sn-0714.md, ../sources/sn-0715.md, ../sources/sn-0727.md, ../sources/sn-0739.md, ../sources/sn-0741.md, ../sources/sn-0757.md, ../sources/sn-0760.md, ../sources/sn-0766.md, ../sources/sn-0771.md, ../sources/sn-0773.md, ../sources/sn-0774.md, ../sources/sn-0783.md, ../sources/sn-0604.md, ../sources/sn-0608.md, ../sources/sn-0610.md, ../sources/sn-0618.md, ../sources/sn-0626.md, ../sources/sn-0644.md, ../sources/sn-0645.md, ../sources/sn-0646.md, ../sources/sn-0647.md, ../sources/sn-0648.md, ../sources/sn-0649.md, ../sources/sn-0650.md, ../sources/sn-0651.md, ../sources/sn-0652.md, ../sources/sn-0653.md, ../sources/sn-0655.md, ../sources/sn-0658.md, ../sources/sn-0662.md, ../sources/sn-0664.md, ../sources/sn-0668.md, ../sources/sn-0669.md, ../sources/sn-0672.md, ../sources/sn-0673.md, ../sources/sn-0674.md, ../sources/sn-0677.md, ../sources/sn-0684.md, ../sources/sn-0391.md]
 ---
 
 # Intel
@@ -35,6 +35,8 @@ Intel issued Spectre variant 2 microcode that first caused unexpected reboots an
 Across episodes 658-670 Intel published microcode for Spectre variants, marked some old chips as never to be fixed, and faced a stream of new speculative-execution and side-channel findings (variant 4, Lazy FPU, TLBleed).
 
 Coverage includes Spectre 1.1/1.2, SpectreRSB, NetSpectre, Foreshadow/L1TF, the SGX enclave breakage and the 9th-generation Core processors that fix Meltdown and L1TF in hardware.
+
+In February 2013 (episode 391) a 'packet of death' was reported: one VoIP vendor's packets, with a byte lining up at offset 0x47f, hung Intel's ubiquitous 82574L gigabit Ethernet controller until a full power cycle, and an HTTP response could be crafted to do the same to clients. Intel said it was isolated to one motherboard maker that programmed an incorrect EEPROM image. Steve recalled going under NDA with Intel to program this chip directly for DDoS defense, and held Intel blameless for the demo-grade UPnP reference code.
 
 # Related
 
@@ -102,6 +104,7 @@ Coverage includes Spectre 1.1/1.2, SpectreRSB, NetSpectre, Foreshadow/L1TF, the 
 * [SN 674 - Attacking Bluetooth Pairing](../sources/sn-0674.md)
 * [SN 677 - The Foreshadow Flaw](../sources/sn-0677.md)
 * [SN 684 - The Supply Chain](../sources/sn-0684.md)
+* [SN 0391 - Listener Feedback #161](../sources/sn-0391.md)
 
 # Citations
 
@@ -147,3 +150,4 @@ Coverage includes Spectre 1.1/1.2, SpectreRSB, NetSpectre, Foreshadow/L1TF, the 
 [40] [SN 674 - Attacking Bluetooth Pairing](../sources/sn-0674.md)
 [41] [SN 677 - The Foreshadow Flaw](../sources/sn-0677.md)
 [42] [SN 684 - The Supply Chain](../sources/sn-0684.md)
+[43] [SN 0391 - Listener Feedback #161](../sources/sn-0391.md)

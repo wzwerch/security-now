@@ -5,10 +5,10 @@ description: "Cloud password manager that Steve Gibson long recommended for its 
 aliases: ["Last Pass"]
 entity_type: service
 tags: [breach, browser-extension, password-manager, passwords, security-now]
-timestamp: 2026-11-22T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0900.md, ../sources/sn-0901.md, ../sources/sn-0904.md, ../sources/sn-0905.md, ../sources/sn-0906.md, ../sources/sn-0907.md, ../sources/sn-0911.md, ../sources/sn-0912.md, ../sources/sn-0914.md, ../sources/sn-0939.md, ../sources/sn-0940.md, ../sources/sn-0941.md, ../sources/sn-0942.md, ../sources/sn-0946.md, ../sources/sn-0949.md, ../sources/sn-0956.md, ../sources/sn-0992.md, ../sources/sn-0994.md, ../sources/sn-0875.md, ../sources/sn-0876.md, ../sources/sn-0877.md, ../sources/sn-0886.md, ../sources/sn-0887.md, ../sources/sn-0889.md, ../sources/sn-0600.md, ../sources/sn-0602.md, ../sources/sn-0604.md, ../sources/sn-0605.md, ../sources/sn-0606.md, ../sources/sn-0607.md, ../sources/sn-0609.md, ../sources/sn-0613.md, ../sources/sn-0623.md, ../sources/sn-0624.md, ../sources/sn-0626.md, ../sources/sn-0512.md, ../sources/sn-0513.md, ../sources/sn-0514.md, ../sources/sn-0515.md, ../sources/sn-0525.md, ../sources/sn-0529.md, ../sources/sn-0531.md, ../sources/sn-0535.md, ../sources/sn-0541.md, ../sources/sn-0542.md, ../sources/sn-0543.md, ../sources/sn-0544.md, ../sources/sn-0551.md, ../sources/sn-0585.md, ../sources/sn-0596.md, ../sources/sn-0400.md, ../sources/sn-0406.md, ../sources/sn-0413.md, ../sources/sn-0415.md, ../sources/sn-0419.md, ../sources/sn-0421.md, ../sources/sn-0424.md, ../sources/sn-0429.md, ../sources/sn-0430.md, ../sources/sn-0441.md, ../sources/sn-0443.md, ../sources/sn-0450.md, ../sources/sn-0451.md, ../sources/sn-0461.md, ../sources/sn-0464.md, ../sources/sn-0467.md, ../sources/sn-0468.md, ../sources/sn-0473.md, ../sources/sn-1092.md]
+sources: [../sources/sn-0900.md, ../sources/sn-0901.md, ../sources/sn-0904.md, ../sources/sn-0905.md, ../sources/sn-0906.md, ../sources/sn-0907.md, ../sources/sn-0911.md, ../sources/sn-0912.md, ../sources/sn-0914.md, ../sources/sn-0939.md, ../sources/sn-0940.md, ../sources/sn-0941.md, ../sources/sn-0942.md, ../sources/sn-0946.md, ../sources/sn-0949.md, ../sources/sn-0956.md, ../sources/sn-0992.md, ../sources/sn-0994.md, ../sources/sn-0875.md, ../sources/sn-0876.md, ../sources/sn-0877.md, ../sources/sn-0886.md, ../sources/sn-0887.md, ../sources/sn-0889.md, ../sources/sn-0600.md, ../sources/sn-0602.md, ../sources/sn-0604.md, ../sources/sn-0605.md, ../sources/sn-0606.md, ../sources/sn-0607.md, ../sources/sn-0609.md, ../sources/sn-0613.md, ../sources/sn-0623.md, ../sources/sn-0624.md, ../sources/sn-0626.md, ../sources/sn-0512.md, ../sources/sn-0513.md, ../sources/sn-0514.md, ../sources/sn-0515.md, ../sources/sn-0525.md, ../sources/sn-0529.md, ../sources/sn-0531.md, ../sources/sn-0535.md, ../sources/sn-0541.md, ../sources/sn-0542.md, ../sources/sn-0543.md, ../sources/sn-0544.md, ../sources/sn-0551.md, ../sources/sn-0585.md, ../sources/sn-0596.md, ../sources/sn-0400.md, ../sources/sn-0406.md, ../sources/sn-0413.md, ../sources/sn-0415.md, ../sources/sn-0419.md, ../sources/sn-0421.md, ../sources/sn-0424.md, ../sources/sn-0429.md, ../sources/sn-0430.md, ../sources/sn-0441.md, ../sources/sn-0443.md, ../sources/sn-0450.md, ../sources/sn-0451.md, ../sources/sn-0461.md, ../sources/sn-0464.md, ../sources/sn-0467.md, ../sources/sn-0468.md, ../sources/sn-0473.md, ../sources/sn-1092.md, ../sources/sn-0301.md, ../sources/sn-0326.md, ../sources/sn-0329.md, ../sources/sn-0338.md, ../sources/sn-0340.md, ../sources/sn-0341.md, ../sources/sn-0342.md, ../sources/sn-0347.md, ../sources/sn-0354.md, ../sources/sn-0357.md, ../sources/sn-0358.md, ../sources/sn-0362.md, ../sources/sn-0363.md, ../sources/sn-0365.md, ../sources/sn-0366.md, ../sources/sn-0370.md, ../sources/sn-0377.md, ../sources/sn-0381.md, ../sources/sn-0383.md, ../sources/sn-0394.md, ../sources/sn-0395.md]
 ---
 
 # LastPass
@@ -54,6 +54,48 @@ Insecure-form warning feature, Berkeley study issues fixed in 2013, a 2014 datac
 Announced iOS 8 support with Touch ID and a Safari extension.
 
 Cited as a past example of failing to fully revoke credentials after a breach (#1092).
+
+In May 2011 (episode 301) Steve explained LastPass's precautionary reset. The company saw unexplained encrypted traffic and had all users change their master password. Its design lowercases the email address and hashes it with the password (SHA-256) into a local encryption key, then hashes again to authenticate, so LastPass cannot decrypt vaults. Only weak master passwords were at risk of offline brute force, YubiKey users were safe, and LastPass planned 100,000 hash iterations.
+
+In November 2011 LastPass 1.80.0 added multifactor authentication through Google Authenticator, complementing its existing USB-key option. Steve explained that because the codes are time-based and generated locally, logging in does not depend on Google being up, and he confirmed he runs his life on LastPass.
+
+In December 2011 Steve noted that LastPass, unlike BrowserID or OpenID, requires no support from websites, which makes it universal today, and that it remained his main login tool.
+
+In February 2012 Steve reaffirmed he still depends on LastPass, explaining that because the master password is hashed in the browser before transmission, LastPass never receives anything that would let it, or an SSL-intercepting proxy, decrypt the stored vault.
+
+In 2012 a listener asked how to give heirs access to a LastPass vault whose master password changes. Steve suggested a pre-generated, dated list of master passwords kept with an attorney, a hashed phrase plus year, or a year-keyed Off The Grid grid, while Leo noted LastPass's sharing feature.
+
+Following up in episode 341 (2012), a listener pointed out that LastPass one-time passwords, generated in advance and stored in a safe or with an attorney, solve posthumous access: they stay valid until used even if the master password is changed.
+
+After episode 340, many listeners wrote in during 2012 to recommend LastPass one-time passwords as the answer to leaving password access to loved ones.
+
+In ElcomSoft's 2012 review of iOS password managers, LastPass was among the strong ones: AES-256 with a key from an SHA-256 hash of username plus password, so recovery requires two SHA-256 hashes and an AES-256 decryption per guess. Steve said LastPass understands crypto, has made no mistakes, and is what he uses.
+
+In May 2012 LastPass released Wallet, a free iOS app built on its Secure Notes with templates for credit cards, passports, licenses and bank accounts, attachments such as photos and voice clips, and cloud sync; Joe Siegrist explained iOS came first because Apple does not allow free trials. A listener used the episode 301 transcript to reassure a doctor worried about the 2011 LastPass breach scare.
+
+In June 2012 LastPass set up pages at LastPass.com/linkedin, /eharmony and /lastfm that hash a password in the browser and check it against those leaked databases; Joe Siegrist reported several LastPass staff with unique LinkedIn passwords found theirs in the leak.
+
+In June 2012 a listener noticed LastPass had added a Password Iterations setting: new accounts defaulted to 500 rounds but existing accounts stayed at 1. Steve urged users to raise it to 500 or 1,000, noting LastPass already uses SHA-256, hashing happens on the client, and very high settings would slow login on weaker devices.
+
+In 2012 a listener worried that the shift to mobile apps would defeat LastPass and push users back to password reuse; Steve agreed that LastPass works well in browsers but not inside iPad apps, and pointed to the LastPass Tab browser for iPad, which can also spoof the user agent.
+
+In August 2012 LastPass added two optional login restrictions that Steve praised: restrict logins to selected countries, and disallow logins from the Tor network so geographic limits cannot be bypassed through US exit nodes.
+
+In 2012 Steve recommended LastPass's Secure Notes for storing random answers to security questions, and pointed to LastPass as a working example of Pre-Internet Encryption in JavaScript.
+
+In 2012 Steve and Leo said they had switched to LastPass-generated random passwords, accepting that they look like noise, and noted LastPass's security audit feature for finding duplicate passwords.
+
+In September 2012 LastPass launched Sentry, an opt-out service for premium and enterprise users that checks their LastPass account email daily against PwnedList's database of 24 million leaked credentials, with plans to check all stored usernames locally and closer to real time.
+
+A 2012 listener noted that LastPass autofilled his Twitter credentials during an OAuth login and would not do so on a lookalike domain; Steve agreed that LastPass not engaging is a useful warning sign of spoofing.
+
+In episode 381 (2012) a listener asked whether an employer's SSL interception could expose his LastPass vault. Steve said no: LastPass never relies on link-level encryption and encrypts the vault in the browser before upload, so neither the company nor LastPass can read it. He also noted that a bank's shuffled on-screen PIN keypad defeats LastPass.
+
+In episode 383 (2012) Steve corrected his earlier answer: the LastPass vault blob stays secure under corporate SSL interception, but each password is exposed when it is decrypted and sent to a site during login.
+
+In episode 394 (2013) Leo decided to move passport, license and other sensitive documents from Evernote into LastPass secure notes, which are always encrypted and protected by two-factor login; Steve said LastPass's documented, vetted design makes it impossible to store anything there unencrypted.
+
+In episode 395 (2013) Steve answered a listener worried about LastPass disappearing: the encrypted vault is cached on every device, and LastPass offers an export and standalone blob viewer, so only cross-device sync would be lost; Leo noted KeePass is open source but requires users to sync its file themselves, for example via Dropbox, and lacks some browser extensions, and that LastPass's premium fees give it a business model.
 
 # Related
 
@@ -155,6 +197,27 @@ Cited as a past example of failing to fully revoke credentials after a breach (#
 * [SN 0468 - Listener Feedback #194](../sources/sn-0468.md)
 * [SN 0473 - Google vs. SHA-1](../sources/sn-0473.md)
 * [SN 1092 - Restraint Abliteration](../sources/sn-1092.md)
+* [SN 0301 - Going Random, Part 2 of 2](../sources/sn-0301.md)
+* [SN 0326 - Listener Feedback #130](../sources/sn-0326.md)
+* [SN 0329 - BrowserID](../sources/sn-0329.md)
+* [SN 0338 - Listener Feedback #136](../sources/sn-0338.md)
+* [SN 0340 - Listener Feedback #137](../sources/sn-0340.md)
+* [SN 0341 - Can "Anonymous" Take Down the Internet?](../sources/sn-0341.md)
+* [SN 0342 - Listener Feedback #138](../sources/sn-0342.md)
+* [SN 0347 - iOS Password Mis-Managers](../sources/sn-0347.md)
+* [SN 0354 - Listener Feedback #144](../sources/sn-0354.md)
+* [SN 0357 - Flame On!](../sources/sn-0357.md)
+* [SN 0358 - Listener Feedback #146](../sources/sn-0358.md)
+* [SN 0362 - Listener Feedback #148](../sources/sn-0362.md)
+* [SN 0363 - Ali Baba's Cave ... and Zero-Knowledge Interactive Proofs](../sources/sn-0363.md)
+* [SN 0365 - Listener Feedback #149](../sources/sn-0365.md)
+* [SN 0366 - Password Cracking Update: The Death of "Clever"](../sources/sn-0366.md)
+* [SN 0370 - Mark Russinovich & Other News](../sources/sn-0370.md)
+* [SN 0377 - Listener Feedback #154](../sources/sn-0377.md)
+* [SN 0381 - Listener Feedback #156](../sources/sn-0381.md)
+* [SN 0383 - Listener Feedback #157](../sources/sn-0383.md)
+* [SN 0394 - Tor 2.0 with Hidden Services](../sources/sn-0394.md)
+* [SN 0395 - Listener Feedback #163](../sources/sn-0395.md)
 
 # Citations
 
@@ -227,3 +290,24 @@ Cited as a past example of failing to fully revoke credentials after a breach (#
 [67] [SN 0468 - Listener Feedback #194](../sources/sn-0468.md)
 [68] [SN 0473 - Google vs. SHA-1](../sources/sn-0473.md)
 [69] [SN 1092 - Restraint Abliteration](../sources/sn-1092.md)
+[70] [SN 0301 - Going Random, Part 2 of 2](../sources/sn-0301.md)
+[71] [SN 0326 - Listener Feedback #130](../sources/sn-0326.md)
+[72] [SN 0329 - BrowserID](../sources/sn-0329.md)
+[73] [SN 0338 - Listener Feedback #136](../sources/sn-0338.md)
+[74] [SN 0340 - Listener Feedback #137](../sources/sn-0340.md)
+[75] [SN 0341 - Can "Anonymous" Take Down the Internet?](../sources/sn-0341.md)
+[76] [SN 0342 - Listener Feedback #138](../sources/sn-0342.md)
+[77] [SN 0347 - iOS Password Mis-Managers](../sources/sn-0347.md)
+[78] [SN 0354 - Listener Feedback #144](../sources/sn-0354.md)
+[79] [SN 0357 - Flame On!](../sources/sn-0357.md)
+[80] [SN 0358 - Listener Feedback #146](../sources/sn-0358.md)
+[81] [SN 0362 - Listener Feedback #148](../sources/sn-0362.md)
+[82] [SN 0363 - Ali Baba's Cave ... and Zero-Knowledge Interactive Proofs](../sources/sn-0363.md)
+[83] [SN 0365 - Listener Feedback #149](../sources/sn-0365.md)
+[84] [SN 0366 - Password Cracking Update: The Death of "Clever"](../sources/sn-0366.md)
+[85] [SN 0370 - Mark Russinovich & Other News](../sources/sn-0370.md)
+[86] [SN 0377 - Listener Feedback #154](../sources/sn-0377.md)
+[87] [SN 0381 - Listener Feedback #156](../sources/sn-0381.md)
+[88] [SN 0383 - Listener Feedback #157](../sources/sn-0383.md)
+[89] [SN 0394 - Tor 2.0 with Hidden Services](../sources/sn-0394.md)
+[90] [SN 0395 - Listener Feedback #163](../sources/sn-0395.md)

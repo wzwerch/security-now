@@ -5,10 +5,10 @@ description: "Google's browser, covered for admin de-elevation, Chrome 140 priva
 aliases: ["Google Chrome", "Chromium"]
 entity_type: software
 tags: [browser, browsers, security-now, zero-day]
-timestamp: 2026-11-22T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1026.md, ../sources/sn-1037.md, ../sources/sn-1039.md, ../sources/sn-1044.md, ../sources/sn-1050.md, ../sources/sn-1051.md, ../sources/sn-1055.md, ../sources/sn-1065.md, ../sources/sn-1077.md, ../sources/sn-1081.md, ../sources/sn-0935.md, ../sources/sn-0936.md, ../sources/sn-0938.md, ../sources/sn-0942.md, ../sources/sn-0953.md, ../sources/sn-0957.md, ../sources/sn-0987.md, ../sources/sn-0990.md, ../sources/sn-0993.md, ../sources/sn-0995.md, ../sources/sn-0996.md, ../sources/sn-0800.md, ../sources/sn-0802.md, ../sources/sn-0803.md, ../sources/sn-0804.md, ../sources/sn-0805.md, ../sources/sn-0808.md, ../sources/sn-0809.md, ../sources/sn-0810.md, ../sources/sn-0828.md, ../sources/sn-0829.md, ../sources/sn-0830.md, ../sources/sn-0836.md, ../sources/sn-0837.md, ../sources/sn-0838.md, ../sources/sn-0839.md, ../sources/sn-0840.md, ../sources/sn-0841.md, ../sources/sn-0843.md, ../sources/sn-0850.md, ../sources/sn-0853.md, ../sources/sn-0854.md, ../sources/sn-0858.md, ../sources/sn-0864.md, ../sources/sn-0867.md, ../sources/sn-0878.md, ../sources/sn-0882.md, ../sources/sn-0700.md, ../sources/sn-0702.md, ../sources/sn-0705.md, ../sources/sn-0709.md, ../sources/sn-0710.md, ../sources/sn-0714.md, ../sources/sn-0724.md, ../sources/sn-0726.md, ../sources/sn-0727.md, ../sources/sn-0728.md, ../sources/sn-0732.md, ../sources/sn-0733.md, ../sources/sn-0738.md, ../sources/sn-0739.md, ../sources/sn-0759.md, ../sources/sn-0760.md, ../sources/sn-0761.md, ../sources/sn-0762.md, ../sources/sn-0763.md, ../sources/sn-0768.md, ../sources/sn-0769.md, ../sources/sn-0600.md, ../sources/sn-0601.md, ../sources/sn-0605.md, ../sources/sn-0609.md, ../sources/sn-0610.md, ../sources/sn-0651.md, ../sources/sn-0656.md, ../sources/sn-0657.md, ../sources/sn-0659.md, ../sources/sn-0664.md, ../sources/sn-0666.md, ../sources/sn-0668.md, ../sources/sn-0671.md, ../sources/sn-0672.md, ../sources/sn-0674.md, ../sources/sn-0677.md, ../sources/sn-0678.md, ../sources/sn-0680.md, ../sources/sn-0681.md, ../sources/sn-0682.md, ../sources/sn-0683.md, ../sources/sn-0684.md, ../sources/sn-0685.md, ../sources/sn-0500.md, ../sources/sn-0502.md, ../sources/sn-0504.md, ../sources/sn-0505.md, ../sources/sn-0509.md, ../sources/sn-0429.md, ../sources/sn-0434.md, ../sources/sn-0439.md, ../sources/sn-0449.md, ../sources/sn-0454.md, ../sources/sn-0455.md, ../sources/sn-0473.md, ../sources/sn-0475.md, ../sources/sn-0478.md, ../sources/sn-0481.md, ../sources/sn-1091.md]
+sources: [../sources/sn-1026.md, ../sources/sn-1037.md, ../sources/sn-1039.md, ../sources/sn-1044.md, ../sources/sn-1050.md, ../sources/sn-1051.md, ../sources/sn-1055.md, ../sources/sn-1065.md, ../sources/sn-1077.md, ../sources/sn-1081.md, ../sources/sn-0935.md, ../sources/sn-0936.md, ../sources/sn-0938.md, ../sources/sn-0942.md, ../sources/sn-0953.md, ../sources/sn-0957.md, ../sources/sn-0987.md, ../sources/sn-0990.md, ../sources/sn-0993.md, ../sources/sn-0995.md, ../sources/sn-0996.md, ../sources/sn-0800.md, ../sources/sn-0802.md, ../sources/sn-0803.md, ../sources/sn-0804.md, ../sources/sn-0805.md, ../sources/sn-0808.md, ../sources/sn-0809.md, ../sources/sn-0810.md, ../sources/sn-0828.md, ../sources/sn-0829.md, ../sources/sn-0830.md, ../sources/sn-0836.md, ../sources/sn-0837.md, ../sources/sn-0838.md, ../sources/sn-0839.md, ../sources/sn-0840.md, ../sources/sn-0841.md, ../sources/sn-0843.md, ../sources/sn-0850.md, ../sources/sn-0853.md, ../sources/sn-0854.md, ../sources/sn-0858.md, ../sources/sn-0864.md, ../sources/sn-0867.md, ../sources/sn-0878.md, ../sources/sn-0882.md, ../sources/sn-0700.md, ../sources/sn-0702.md, ../sources/sn-0705.md, ../sources/sn-0709.md, ../sources/sn-0710.md, ../sources/sn-0714.md, ../sources/sn-0724.md, ../sources/sn-0726.md, ../sources/sn-0727.md, ../sources/sn-0728.md, ../sources/sn-0732.md, ../sources/sn-0733.md, ../sources/sn-0738.md, ../sources/sn-0739.md, ../sources/sn-0759.md, ../sources/sn-0760.md, ../sources/sn-0761.md, ../sources/sn-0762.md, ../sources/sn-0763.md, ../sources/sn-0768.md, ../sources/sn-0769.md, ../sources/sn-0600.md, ../sources/sn-0601.md, ../sources/sn-0605.md, ../sources/sn-0609.md, ../sources/sn-0610.md, ../sources/sn-0651.md, ../sources/sn-0656.md, ../sources/sn-0657.md, ../sources/sn-0659.md, ../sources/sn-0664.md, ../sources/sn-0666.md, ../sources/sn-0668.md, ../sources/sn-0671.md, ../sources/sn-0672.md, ../sources/sn-0674.md, ../sources/sn-0677.md, ../sources/sn-0678.md, ../sources/sn-0680.md, ../sources/sn-0681.md, ../sources/sn-0682.md, ../sources/sn-0683.md, ../sources/sn-0684.md, ../sources/sn-0685.md, ../sources/sn-0500.md, ../sources/sn-0502.md, ../sources/sn-0504.md, ../sources/sn-0505.md, ../sources/sn-0509.md, ../sources/sn-0429.md, ../sources/sn-0434.md, ../sources/sn-0439.md, ../sources/sn-0449.md, ../sources/sn-0454.md, ../sources/sn-0455.md, ../sources/sn-0473.md, ../sources/sn-0475.md, ../sources/sn-0478.md, ../sources/sn-0481.md, ../sources/sn-1091.md, ../sources/sn-0303.md, ../sources/sn-0305.md, ../sources/sn-0309.md, ../sources/sn-0316.md, ../sources/sn-0320.md, ../sources/sn-0332.md, ../sources/sn-0338.md, ../sources/sn-0339.md, ../sources/sn-0341.md, ../sources/sn-0343.md, ../sources/sn-0344.md, ../sources/sn-0349.md, ../sources/sn-0353.md, ../sources/sn-0361.md, ../sources/sn-0377.md]
 ---
 
 # Chrome
@@ -60,6 +60,36 @@ Uses CRLSet, covering about 1 percent of revocations; pins Google certificates.
 Planned to warn about SHA-1 certificates from version 39, supports FIDO U2F and Certificate Transparency requirements for EV certificates.
 
 Chrome 149 and 150 fixed 1,072 security bugs with AI help, including a 13-year-old sandbox escape; Google moves to two-week releases and dynamic patching (#1091).
+
+In June 2011 (episode 303) Steve looked at Chrome's SSL False Start, quietly enabled since Chrome 9. It can be turned off only by a command-line switch, and Chrome ships a built-in list of the few sites that cannot handle it.
+
+Browser statistics cited in June 2011 (episode 305): IE 54.27 percent, Firefox 21.7, Chrome 12.5, Safari 7.25 and Opera 2. Chrome was the only browser showing consistent month-to-month gains, at the expense of all the others.
+
+In July 2011 (episode 309) Chrome stopped offering to load insecure content and began blocking HTTP-delivered scripts on HTTPS pages by default, which Steve welcomed because injected script undoes the page's security.
+
+In September 2011 (episode 316) Chromium's source showed it blacklisting DigiNotar's three root keys and growing its list of explicitly blacklisted certificate serial numbers from 10 to 257.
+
+In September 2011 a Chrome developer explained in "Why Not Convergence?" that Chrome would not adopt Moxie Marlinspike's notary system, because default settings would force Google to run the notaries and Chrome would effectively phone home for certificate checks; an extension API for certificate decisions was not ruled out.
+
+In December 2011 Chrome silently updated itself again, and Google paid $6,000 in total to the researchers who found the fixed flaws.
+
+In early 2012 Chrome's stable version reached 16.0.912.77 after Google fixed four more vulnerabilities, continuing the silent auto-update model Steve said other browsers were starting to copy.
+
+In February 2012 Google said Chrome would drop online certificate revocation checking and instead push revoked certificates through its automatic updates, as it did for DigiNotar; Steve agreed, since revocation checks slow every SSL connection, reveal users' IPs and destinations to CAs, and fail open anyway. Chrome also arrived for Android 4 (Ice Cream Sandwich), and the ScriptNo extension gave it NoScript-like script control.
+
+In February 2012 Google said it was working on a built-in password generator for Chrome that would also store and cloud-sync passwords much like LastPass; Steve welcomed it because built-in features reach far more users. The same month Chrome dropped its experimental side tabs, to Steve's dismay as a self-confessed tab addict.
+
+By March 2012 production Chrome already contained SPDY support, visible at chrome://net-internals/#spdy, while Google's servers were the only ones speaking it.
+
+Chrome's sandbox fell at Pwn2Own 2012 through its built-in Flash, and Google patched it within 24 hours, which Steve called the right model for software too complex to be flawless: watch carefully and fix quickly.
+
+In April 2012 Google abandoned its long-running Chrome experiment of bending the SSL handshake to save a round trip, because SSL accelerator appliances that could not be updated broke it and Chrome had needed a list of incompatible sites; the faster handshake survives only where servers advertise support through SPDY.
+
+Chrome 19 (May 2012) began syncing open tabs, with their back and forward history, across signed-in computers and Chrome for Android Beta through an Other Devices menu; Steve was tempted but held to Firefox for its tab handling, while praising Chrome's per-page processes that return memory when tabs close.
+
+Chrome 20.0.1132.57 (July 2012) fixed three critical bugs, including two use-after-free errors, earning researcher miaubiz 8,000 dollars; Steve noted top Chromium Hall of Fame researchers had earned 60,000 dollars each, but complained that Chrome took about 333 MB of RAM at launch.
+
+Chrome 23 (November 2012) added a buried, off-by-default Do Not Track option whose help page admitted most services including Google's ignore it, GPU-accelerated video for about 25 percent better battery life, and per-site permissions for JavaScript, plugins, pop-ups, camera, microphone, mouse lock and more. Steve said this nearly makes Chrome a power user's browser, though he stays on Firefox for side tabs.
 
 # Related
 
@@ -209,6 +239,21 @@ Chrome 149 and 150 fixed 1,072 security bugs with AI help, including a 13-year-o
 * [SN 0478 - Poodle Bites](../sources/sn-0478.md)
 * [SN 0481 - Certificate Transparency](../sources/sn-0481.md)
 * [SN 1091 - The Post-Black Hat State of AI](../sources/sn-1091.md)
+* [SN 0303 - Password Haystacks](../sources/sn-0303.md)
+* [SN 0305 - Ghostery](../sources/sn-0305.md)
+* [SN 0309 - How the Internet Works, Part 1](../sources/sn-0309.md)
+* [SN 0316 - Listener Feedback #125](../sources/sn-0316.md)
+* [SN 0320 - Listener Feedback #127](../sources/sn-0320.md)
+* [SN 0332 - Listener Feedback #133](../sources/sn-0332.md)
+* [SN 0338 - Listener Feedback #136](../sources/sn-0338.md)
+* [SN 0339 - "ScriptNo" for Chrome](../sources/sn-0339.md)
+* [SN 0341 - Can "Anonymous" Take Down the Internet?](../sources/sn-0341.md)
+* [SN 0343 - HTTP & SPDY](../sources/sn-0343.md)
+* [SN 0344 - Listener Feedback #139](../sources/sn-0344.md)
+* [SN 0349 - Cloud Solutions](../sources/sn-0349.md)
+* [SN 0353 - DMARC - eMail Security](../sources/sn-0353.md)
+* [SN 0361 - Paul Vixie & DNS Changer](../sources/sn-0361.md)
+* [SN 0377 - Listener Feedback #154](../sources/sn-0377.md)
 
 # Citations
 
@@ -319,3 +364,18 @@ Chrome 149 and 150 fixed 1,072 security bugs with AI help, including a 13-year-o
 [105] [SN 0478 - Poodle Bites](../sources/sn-0478.md)
 [106] [SN 0481 - Certificate Transparency](../sources/sn-0481.md)
 [107] [SN 1091 - The Post-Black Hat State of AI](../sources/sn-1091.md)
+[108] [SN 0303 - Password Haystacks](../sources/sn-0303.md)
+[109] [SN 0305 - Ghostery](../sources/sn-0305.md)
+[110] [SN 0309 - How the Internet Works, Part 1](../sources/sn-0309.md)
+[111] [SN 0316 - Listener Feedback #125](../sources/sn-0316.md)
+[112] [SN 0320 - Listener Feedback #127](../sources/sn-0320.md)
+[113] [SN 0332 - Listener Feedback #133](../sources/sn-0332.md)
+[114] [SN 0338 - Listener Feedback #136](../sources/sn-0338.md)
+[115] [SN 0339 - "ScriptNo" for Chrome](../sources/sn-0339.md)
+[116] [SN 0341 - Can "Anonymous" Take Down the Internet?](../sources/sn-0341.md)
+[117] [SN 0343 - HTTP & SPDY](../sources/sn-0343.md)
+[118] [SN 0344 - Listener Feedback #139](../sources/sn-0344.md)
+[119] [SN 0349 - Cloud Solutions](../sources/sn-0349.md)
+[120] [SN 0353 - DMARC - eMail Security](../sources/sn-0353.md)
+[121] [SN 0361 - Paul Vixie & DNS Changer](../sources/sn-0361.md)
+[122] [SN 0377 - Listener Feedback #154](../sources/sn-0377.md)

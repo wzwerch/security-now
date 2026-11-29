@@ -5,10 +5,10 @@ description: "Password manager whose older AgileKeychain format stored item titl
 aliases: ["AgileBits"]
 entity_type: service
 tags: [password-manager]
-timestamp: 2026-11-22T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0904.md, ../sources/sn-0906.md, ../sources/sn-0910.md, ../sources/sn-0614.md, ../sources/sn-0616.md, ../sources/sn-0624.md, ../sources/sn-0625.md, ../sources/sn-0529.md, ../sources/sn-0530.md, ../sources/sn-0531.md, ../sources/sn-0401.md, ../sources/sn-0406.md, ../sources/sn-1088.md, ../sources/sn-1094.md]
+sources: [../sources/sn-0904.md, ../sources/sn-0906.md, ../sources/sn-0910.md, ../sources/sn-0614.md, ../sources/sn-0616.md, ../sources/sn-0624.md, ../sources/sn-0625.md, ../sources/sn-0529.md, ../sources/sn-0530.md, ../sources/sn-0531.md, ../sources/sn-0401.md, ../sources/sn-0406.md, ../sources/sn-1088.md, ../sources/sn-1094.md, ../sources/sn-0347.md, ../sources/sn-0348.md]
 ---
 
 # 1Password
@@ -26,6 +26,10 @@ A GPU-cracking researcher found a design flaw reducing brute-force cost by only 
 1Password for Claude lets Claude log in via biometric-approved credential injection without seeing secrets; Agentic Mode locks the extension when an agent drives the browser (#1088).
 
 Its new research team Off-by-1 Labs published FLAWED, showing only 26% of frontier-model vulnerability patches were fully correct (#1094).
+
+In 2012 Steve judged 1Password Pro for iOS ($14.99) as strong as any of the good password managers despite ElcomSoft's harsh wording: it used salted MD5 hashes and AES-128 with strong validation, and AgileBits was in the process of adding key strengthening.
+
+On April 9, 2012 AgileBits released 1Password 3.6.5 for iOS, adding 10,000 PBKDF2 iterations to protect the encryption key and storing Dropbox authentication tokens in the system keychain, the strengthening Steve had said was coming.
 
 # Related
 
@@ -51,6 +55,8 @@ Its new research team Off-by-1 Labs published FLAWED, showing only 26% of fronti
 * [SN 0406 - Chatting Off the Record With OTR](../sources/sn-0406.md)
 * [SN 1088 - A Nefarious Novel Use for AI](../sources/sn-1088.md)
 * [SN 1094 - AI Patching Shortcomings](../sources/sn-1094.md)
+* [SN 0347 - iOS Password Mis-Managers](../sources/sn-0347.md)
+* [SN 0348 - Listener Feedback #141](../sources/sn-0348.md)
 
 # Citations
 
@@ -68,3 +74,5 @@ Its new research team Off-by-1 Labs published FLAWED, showing only 26% of fronti
 [12] [SN 0406 - Chatting Off the Record With OTR](../sources/sn-0406.md)
 [13] [SN 1088 - A Nefarious Novel Use for AI](../sources/sn-1088.md)
 [14] [SN 1094 - AI Patching Shortcomings](../sources/sn-1094.md)
+[15] [SN 0347 - iOS Password Mis-Managers](../sources/sn-0347.md)
+[16] [SN 0348 - Listener Feedback #141](../sources/sn-0348.md)

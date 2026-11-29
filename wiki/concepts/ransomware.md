@@ -4,10 +4,10 @@ title: "Ransomware"
 description: "Malware encrypting files for ransom; weak implementations can be decrypted."
 aliases: ["ransomware-as-a-service"]
 tags: [attack, malware, ransomware, security-now]
-timestamp: 2026-11-15T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1007.md, ../sources/sn-1013.md, ../sources/sn-1014.md, ../sources/sn-1019.md, ../sources/sn-0983.md, ../sources/sn-0842.md, ../sources/sn-0844.md, ../sources/sn-0850.md, ../sources/sn-0852.md, ../sources/sn-0855.md, ../sources/sn-0688.md, ../sources/sn-0692.md, ../sources/sn-0694.md, ../sources/sn-0696.md, ../sources/sn-0697.md, ../sources/sn-0533.md, ../sources/sn-0536.md, ../sources/sn-0537.md, ../sources/sn-0541.md, ../sources/sn-0427.md, ../sources/sn-0428.md, ../sources/sn-0429.md, ../sources/sn-0431.md, ../sources/sn-0432.md, ../sources/sn-0437.md, ../sources/sn-0439.md]
+sources: [../sources/sn-1007.md, ../sources/sn-1013.md, ../sources/sn-1014.md, ../sources/sn-1019.md, ../sources/sn-0983.md, ../sources/sn-0842.md, ../sources/sn-0844.md, ../sources/sn-0850.md, ../sources/sn-0852.md, ../sources/sn-0855.md, ../sources/sn-0688.md, ../sources/sn-0692.md, ../sources/sn-0694.md, ../sources/sn-0696.md, ../sources/sn-0697.md, ../sources/sn-0533.md, ../sources/sn-0536.md, ../sources/sn-0537.md, ../sources/sn-0541.md, ../sources/sn-0427.md, ../sources/sn-0428.md, ../sources/sn-0429.md, ../sources/sn-0431.md, ../sources/sn-0432.md, ../sources/sn-0437.md, ../sources/sn-0439.md, ../sources/sn-0380.md, ../sources/sn-0387.md, ../sources/sn-0392.md]
 ---
 
 # Ransomware
@@ -27,6 +27,12 @@ In late 2015 it shifted to servers (Linux.Encoder), had buggy variants that coul
 CryptoLocker's flawless crypto and 72-hour countdown.
 
 CryptoLocker as the template: strong crypto, bitcoin payment, domain generation, imitators.
+
+Episode 380 (2012) described ransomware as one of the newer malware phenomena: GoDaddy DNS hijacks delivered Reveton ransomware through the Cool Exploit Kit, and a Symantec study estimated ransomware was netting its authors up to about 33,000 dollars a day.
+
+In episode 387 (2013) Steve called ransomware diabolically clever because it extracts value instead of just destroying files, while Leo described the 'FBI anti-piracy' MoneyPak scam demanding 400 dollars in prepaid vouchers. Steve said it is delivered like any malware, often encrypted or polymorphic so antivirus struggles, and backups plus wiping are the remedy.
+
+In episode 392 (2013) Brian Krebs explained that after card processors cut off fake-antivirus scams, criminals shifted to ransomware 'fines' paid with MoneyPak or Ukash vouchers; a researcher who seized a victim-tracking server saw about 2,700 French victims in one day, 3.7 percent paying 100 euros, nearly 8,000 euros a day. Krebs predicted a resurgence of file-encrypting ransomware that would also encrypt network drives and synced backups.
 
 # Related
 
@@ -70,6 +76,9 @@ CryptoLocker as the template: strong crypto, bitcoin payment, domain generation,
 * [SN 0432 - Coin, CryptoLocker, Patent Trolls & More](../sources/sn-0432.md)
 * [SN 0437 - New Year's News Catch-Up](../sources/sn-0437.md)
 * [SN 0439 - Listener Feedback #181](../sources/sn-0439.md)
+* [SN 0380 - DTLS - Datagram Transport Layer Security](../sources/sn-0380.md)
+* [SN 0387 - Listener Feedback #159](../sources/sn-0387.md)
+* [SN 0392 - The Internet Underworld](../sources/sn-0392.md)
 
 # Citations
 
@@ -99,3 +108,6 @@ CryptoLocker as the template: strong crypto, bitcoin payment, domain generation,
 [24] [SN 0432 - Coin, CryptoLocker, Patent Trolls & More](../sources/sn-0432.md)
 [25] [SN 0437 - New Year's News Catch-Up](../sources/sn-0437.md)
 [26] [SN 0439 - Listener Feedback #181](../sources/sn-0439.md)
+[27] [SN 0380 - DTLS - Datagram Transport Layer Security](../sources/sn-0380.md)
+[28] [SN 0387 - Listener Feedback #159](../sources/sn-0387.md)
+[29] [SN 0392 - The Internet Underworld](../sources/sn-0392.md)

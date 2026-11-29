@@ -3,10 +3,10 @@ type: Concept
 title: "Lawful access"
 description: "Government demands for ways to read encrypted communications."
 tags: [encryption, policy, security-now]
-timestamp: 2026-10-09T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1053.md, ../sources/sn-1062.md, ../sources/sn-1064.md, ../sources/sn-1079.md, ../sources/sn-0871.md, ../sources/sn-0877.md, ../sources/sn-0879.md, ../sources/sn-0603.md, ../sources/sn-0605.md, ../sources/sn-0606.md, ../sources/sn-0611.md, ../sources/sn-0693.md, ../sources/sn-0694.md, ../sources/sn-0503.md, ../sources/sn-0506.md, ../sources/sn-0507.md, ../sources/sn-0509.md, ../sources/sn-0510.md, ../sources/sn-0529.md, ../sources/sn-0534.md, ../sources/sn-0535.md, ../sources/sn-0537.md, ../sources/sn-0538.md, ../sources/sn-0539.md]
+sources: [../sources/sn-1053.md, ../sources/sn-1062.md, ../sources/sn-1064.md, ../sources/sn-1079.md, ../sources/sn-0871.md, ../sources/sn-0877.md, ../sources/sn-0879.md, ../sources/sn-0603.md, ../sources/sn-0605.md, ../sources/sn-0606.md, ../sources/sn-0611.md, ../sources/sn-0693.md, ../sources/sn-0694.md, ../sources/sn-0503.md, ../sources/sn-0506.md, ../sources/sn-0507.md, ../sources/sn-0509.md, ../sources/sn-0510.md, ../sources/sn-0529.md, ../sources/sn-0534.md, ../sources/sn-0535.md, ../sources/sn-0537.md, ../sources/sn-0538.md, ../sources/sn-0539.md, ../sources/sn-0397.md]
 ---
 
 # Lawful access
@@ -24,6 +24,8 @@ Australia's 2018 bill and Signal's response, plus Steve's per-device escrow idea
 Debate over a front door versus a backdoor with industry and experts opposing mandates.
 
 The 2015 episodes track Obama administration positions, Comey's remarks, a Manhattan DA proposal and Steve's per-device escrow idea, with repeated points that encryption is math and backdoors leak.
+
+In March 2013 (episode 397) Steve quoted Slate: new FBI general counsel Andrew Weissmann told the American Bar Association that gaining real-time wiretap powers over Gmail, Google Voice, Dropbox and even game chat was a 'top priority', since the 1994 CALEA law only compels ISPs and phone companies, the FBI's 'going dark' problem. Steve said this is the backdrop for choosing client-side, TNO encryption for cloud data; Leo added plans to give spy agencies access to financial databases.
 
 # Related
 
@@ -61,6 +63,7 @@ The 2015 episodes track Obama administration positions, Comey's remarks, a Manha
 * [SN 0537 - A Mega News Week](../sources/sn-0537.md)
 * [SN 0538 - Listener Feedback #225](../sources/sn-0538.md)
 * [SN 0539 - Listener Feedback #226](../sources/sn-0539.md)
+* [SN 0397 - Listener Feedback #164](../sources/sn-0397.md)
 
 # Citations
 
@@ -88,3 +91,4 @@ The 2015 episodes track Obama administration positions, Comey's remarks, a Manha
 [22] [SN 0537 - A Mega News Week](../sources/sn-0537.md)
 [23] [SN 0538 - Listener Feedback #225](../sources/sn-0538.md)
 [24] [SN 0539 - Listener Feedback #226](../sources/sn-0539.md)
+[25] [SN 0397 - Listener Feedback #164](../sources/sn-0397.md)

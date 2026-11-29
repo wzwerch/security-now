@@ -4,10 +4,10 @@ title: "OpenSSL"
 description: "TLS toolkit with a certificate-parsing infinite loop fixed in 1.1.1n and 3.0.2."
 entity_type: software
 tags: [library, security, tls]
-timestamp: 2026-11-22T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1063.md, ../sources/sn-1075.md, ../sources/sn-0936.md, ../sources/sn-0937.md, ../sources/sn-0812.md, ../sources/sn-0863.md, ../sources/sn-0865.md, ../sources/sn-0879.md, ../sources/sn-0882.md, ../sources/sn-0550.md, ../sources/sn-0552.md, ../sources/sn-0449.md, ../sources/sn-0450.md, ../sources/sn-0451.md, ../sources/sn-0452.md, ../sources/sn-0453.md, ../sources/sn-0470.md, ../sources/sn-0477.md, ../sources/sn-0478.md, ../sources/sn-1088.md, ../sources/sn-1100.md]
+sources: [../sources/sn-1063.md, ../sources/sn-1075.md, ../sources/sn-0936.md, ../sources/sn-0937.md, ../sources/sn-0812.md, ../sources/sn-0863.md, ../sources/sn-0865.md, ../sources/sn-0879.md, ../sources/sn-0882.md, ../sources/sn-0550.md, ../sources/sn-0552.md, ../sources/sn-0449.md, ../sources/sn-0450.md, ../sources/sn-0451.md, ../sources/sn-0452.md, ../sources/sn-0453.md, ../sources/sn-0470.md, ../sources/sn-0477.md, ../sources/sn-0478.md, ../sources/sn-1088.md, ../sources/sn-1100.md, ../sources/sn-0374.md, ../sources/sn-0380.md, ../sources/sn-0390.md]
 ---
 
 # OpenSSL
@@ -33,6 +33,12 @@ First to add TLS Fallback SCSV after POODLE and subject of Heartbleed attacks.
 HollowByte: 11 bytes make unpatched OpenSSL pre-allocate buffers and fragment the heap; silently fixed in June 2026 (#1088).
 
 OpenSSL Corporation says Anthropic's raw AI reports are as good as or better than human reports (#1100).
+
+Episode 374 (2012) noted that OpenSSL includes ECC cipher suites, so when both client and server enable them TLS negotiation automatically picks a strong ECC handshake with much shorter keys.
+
+Episode 380 described OpenSSL as just short of a quarter million lines of code and the open reference for doing TLS correctly; the DTLS designers built on it, adding only about 7,000 lines, and DTLS is now part of OpenSSL.
+
+In February 2013 (episode 390) OpenSSL, along with GnuTLS, CyaSSL and NSS, shipped updates making TLS error handling constant-time against the Lucky Thirteen timing attack.
 
 # Related
 
@@ -70,6 +76,9 @@ OpenSSL Corporation says Anthropic's raw AI reports are as good as or better tha
 * [SN 0478 - Poodle Bites](../sources/sn-0478.md)
 * [SN 1088 - A Nefarious Novel Use for AI](../sources/sn-1088.md)
 * [SN 1100 - Booby Trapping LLMs](../sources/sn-1100.md)
+* [SN 0374 - ECC - Elliptic Curve Cryptography](../sources/sn-0374.md)
+* [SN 0380 - DTLS - Datagram Transport Layer Security](../sources/sn-0380.md)
+* [SN 0390 - "Mega" Security Update](../sources/sn-0390.md)
 
 # Citations
 
@@ -94,3 +103,6 @@ OpenSSL Corporation says Anthropic's raw AI reports are as good as or better tha
 [19] [SN 0478 - Poodle Bites](../sources/sn-0478.md)
 [20] [SN 1088 - A Nefarious Novel Use for AI](../sources/sn-1088.md)
 [21] [SN 1100 - Booby Trapping LLMs](../sources/sn-1100.md)
+[22] [SN 0374 - ECC - Elliptic Curve Cryptography](../sources/sn-0374.md)
+[23] [SN 0380 - DTLS - Datagram Transport Layer Security](../sources/sn-0380.md)
+[24] [SN 0390 - "Mega" Security Update](../sources/sn-0390.md)

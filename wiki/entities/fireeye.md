@@ -5,10 +5,10 @@ description: "Security firm that disclosed its own breach in December 2020 and t
 aliases: ["Mandiant"]
 entity_type: organization
 tags: [incident-response, mobile, research, security-now, security-vendor]
-timestamp: 2026-11-15T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0797.md, ../sources/sn-0799.md, ../sources/sn-0669.md, ../sources/sn-0505.md, ../sources/sn-0514.md, ../sources/sn-0516.md, ../sources/sn-0521.md, ../sources/sn-0526.md, ../sources/sn-0444.md, ../sources/sn-0451.md, ../sources/sn-0453.md, ../sources/sn-0468.md]
+sources: [../sources/sn-0797.md, ../sources/sn-0799.md, ../sources/sn-0669.md, ../sources/sn-0505.md, ../sources/sn-0514.md, ../sources/sn-0516.md, ../sources/sn-0521.md, ../sources/sn-0526.md, ../sources/sn-0444.md, ../sources/sn-0451.md, ../sources/sn-0453.md, ../sources/sn-0468.md, ../sources/sn-0391.md]
 ---
 
 # FireEye
@@ -26,6 +26,8 @@ Found the APT3 Flash zero-day, a Hacking Team Flash zero-day, SYNful Knock, Andr
 Demonstrated iOS background keystroke monitoring, found the IE VML zero-day, and showed Android launcher-icon hijacking.
 
 With Fox-IT recovered CryptoLocker keys and launched decryptcryptolocker.com.
+
+In episode 391 (2013) Steve reported that FireEye's Malware Intelligence Lab discovered an Adobe Reader zero-day being exploited in targeted attacks.
 
 # Related
 
@@ -54,6 +56,7 @@ With Fox-IT recovered CryptoLocker keys and launched decryptcryptolocker.com.
 * [SN 0451 - TrueCrypt & Heartbleed Part 2](../sources/sn-0451.md)
 * [SN 0453 - Certificate Revocation Part 1](../sources/sn-0453.md)
 * [SN 0468 - Listener Feedback #194](../sources/sn-0468.md)
+* [SN 0391 - Listener Feedback #161](../sources/sn-0391.md)
 
 # Citations
 
@@ -69,3 +72,4 @@ With Fox-IT recovered CryptoLocker keys and launched decryptcryptolocker.com.
 [10] [SN 0451 - TrueCrypt & Heartbleed Part 2](../sources/sn-0451.md)
 [11] [SN 0453 - Certificate Revocation Part 1](../sources/sn-0453.md)
 [12] [SN 0468 - Listener Feedback #194](../sources/sn-0468.md)
+[13] [SN 0391 - Listener Feedback #161](../sources/sn-0391.md)

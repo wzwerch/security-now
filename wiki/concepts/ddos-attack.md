@@ -4,10 +4,10 @@ title: "DDoS attack"
 description: "Flooding a target with traffic from many sources."
 aliases: ["DDoS", "distributed denial of service"]
 tags: [ddos, network]
-timestamp: 2026-10-09T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1010.md, ../sources/sn-0911.md, ../sources/sn-0913.md, ../sources/sn-0921.md, ../sources/sn-0926.md, ../sources/sn-0927.md, ../sources/sn-0944.md, ../sources/sn-0952.md, ../sources/sn-0957.md, ../sources/sn-0990.md, ../sources/sn-0995.md, ../sources/sn-0876.md, ../sources/sn-0700.md, ../sources/sn-0710.md, ../sources/sn-0653.md, ../sources/sn-0654.md]
+sources: [../sources/sn-1010.md, ../sources/sn-0911.md, ../sources/sn-0913.md, ../sources/sn-0921.md, ../sources/sn-0926.md, ../sources/sn-0927.md, ../sources/sn-0944.md, ../sources/sn-0952.md, ../sources/sn-0957.md, ../sources/sn-0990.md, ../sources/sn-0995.md, ../sources/sn-0876.md, ../sources/sn-0700.md, ../sources/sn-0710.md, ../sources/sn-0653.md, ../sources/sn-0654.md, ../sources/sn-0341.md]
 ---
 
 # DDoS attack
@@ -29,6 +29,8 @@ A 26M requests per second HTTPS flood in June 2022 came from hijacked cloud serv
 Ubiquiti reflection and ping-attribute abuse are examples.
 
 Record 1.35 and 1.7 Tbps attacks used memcached.
+
+Discussing Anonymous's claimed 2012 plan, Steve explained that flooding a single site such as Visa takes it down immediately, while a DDoS against the DNS root would have to hold hundreds of servers down until caches drained; the proposed reflection attack with spoofed root addresses could be stopped by refusing queries from the 13 root IPs.
 
 # Related
 
@@ -60,6 +62,7 @@ Record 1.35 and 1.7 Tbps attacks used memcached.
 * [SN 0710 - Dragonblood](../sources/sn-0710.md)
 * [SN 653 - "MemCrashed" DDoS Attacks](../sources/sn-0653.md)
 * [SN 654 - AMD Chipset Disaster](../sources/sn-0654.md)
+* [SN 0341 - Can "Anonymous" Take Down the Internet?](../sources/sn-0341.md)
 
 # Citations
 
@@ -79,3 +82,4 @@ Record 1.35 and 1.7 Tbps attacks used memcached.
 [14] [SN 0710 - Dragonblood](../sources/sn-0710.md)
 [15] [SN 653 - "MemCrashed" DDoS Attacks](../sources/sn-0653.md)
 [16] [SN 654 - AMD Chipset Disaster](../sources/sn-0654.md)
+[17] [SN 0341 - Can "Anonymous" Take Down the Internet?](../sources/sn-0341.md)

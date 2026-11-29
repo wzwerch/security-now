@@ -3,10 +3,10 @@ type: Concept
 title: "Bug bounty"
 description: "Paying researchers to report vulnerabilities."
 tags: [bounty, bug-bounty, disclosure, security-now, vulnerability-disclosure]
-timestamp: 2026-10-09T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1063.md, ../sources/sn-1077.md, ../sources/sn-1081.md, ../sources/sn-0916.md, ../sources/sn-0917.md, ../sources/sn-0920.md, ../sources/sn-0925.md, ../sources/sn-0926.md, ../sources/sn-0852.md, ../sources/sn-0854.md, ../sources/sn-0855.md, ../sources/sn-0856.md, ../sources/sn-0878.md, ../sources/sn-0880.md, ../sources/sn-0883.md, ../sources/sn-0704.md, ../sources/sn-0713.md, ../sources/sn-0655.md, ../sources/sn-0656.md, ../sources/sn-0657.md]
+sources: [../sources/sn-1063.md, ../sources/sn-1077.md, ../sources/sn-1081.md, ../sources/sn-0916.md, ../sources/sn-0917.md, ../sources/sn-0920.md, ../sources/sn-0925.md, ../sources/sn-0926.md, ../sources/sn-0852.md, ../sources/sn-0854.md, ../sources/sn-0855.md, ../sources/sn-0856.md, ../sources/sn-0878.md, ../sources/sn-0880.md, ../sources/sn-0883.md, ../sources/sn-0704.md, ../sources/sn-0713.md, ../sources/sn-0655.md, ../sources/sn-0656.md, ../sources/sn-0657.md, ../sources/sn-0331.md]
 ---
 
 # Bug bounty
@@ -24,6 +24,8 @@ HackerOne's insider case, a $50,000 Microsoft award for the SIKE break and Apple
 HackerOne payout milestones and bounty flow by country were discussed.
 
 Intel, Microsoft, Netflix, Dropbox and the DoD all expanded programs in early 2018; Steve sees a career path for researchers.
+
+In December 2011 Facebook joined the companies paying researchers for bugs, sending first-time white-hat reporters a custom Visa debit card labeled "White Hat Bug Bounty Program" that it reloads for later finds, and listing researchers at facebook.com/whitehat; Steve saluted it.
 
 # Related
 
@@ -56,6 +58,7 @@ Intel, Microsoft, Netflix, Dropbox and the DoD all expanded programs in early 20
 * [SN 655 - Pwn2Own 2018](../sources/sn-0655.md)
 * [SN 656 - TLS v1.3](../sources/sn-0656.md)
 * [SN 657 - ProtonMail](../sources/sn-0657.md)
+* [SN 0331 - Mega Security News Update](../sources/sn-0331.md)
 
 # Citations
 
@@ -79,3 +82,4 @@ Intel, Microsoft, Netflix, Dropbox and the DoD all expanded programs in early 20
 [18] [SN 655 - Pwn2Own 2018](../sources/sn-0655.md)
 [19] [SN 656 - TLS v1.3](../sources/sn-0656.md)
 [20] [SN 657 - ProtonMail](../sources/sn-0657.md)
+[21] [SN 0331 - Mega Security News Update](../sources/sn-0331.md)

@@ -5,10 +5,10 @@ description: "Anonymity network targeted by research attacks and proposed bans."
 aliases: ["Tor"]
 entity_type: organization
 tags: [anonymity]
-timestamp: 2026-11-15T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0926.md, ../sources/sn-0994.md, ../sources/sn-0996.md, ../sources/sn-0778.md, ../sources/sn-0783.md, ../sources/sn-0514.md, ../sources/sn-0518.md, ../sources/sn-0532.md, ../sources/sn-0534.md, ../sources/sn-0537.md, ../sources/sn-0404.md, ../sources/sn-0409.md, ../sources/sn-0410.md, ../sources/sn-0416.md, ../sources/sn-0419.md, ../sources/sn-0420.md, ../sources/sn-0426.md, ../sources/sn-0429.md, ../sources/sn-0432.md, ../sources/sn-0441.md, ../sources/sn-0450.md]
+sources: [../sources/sn-0926.md, ../sources/sn-0994.md, ../sources/sn-0996.md, ../sources/sn-0778.md, ../sources/sn-0783.md, ../sources/sn-0514.md, ../sources/sn-0518.md, ../sources/sn-0532.md, ../sources/sn-0534.md, ../sources/sn-0537.md, ../sources/sn-0404.md, ../sources/sn-0409.md, ../sources/sn-0410.md, ../sources/sn-0416.md, ../sources/sn-0419.md, ../sources/sn-0420.md, ../sources/sn-0426.md, ../sources/sn-0429.md, ../sources/sn-0432.md, ../sources/sn-0441.md, ../sources/sn-0450.md, ../sources/sn-0300.md, ../sources/sn-0312.md, ../sources/sn-0340.md, ../sources/sn-0381.md, ../sources/sn-0394.md]
 ---
 
 # Tor Project
@@ -34,6 +34,16 @@ Tor Browser's Firefox 17 ESR was exploited via Freedom Hosting; Tor use surged a
 Used by CryptoLocker's decryption service and the Chewbacca POS botnet; Safeplug appliance.
 
 Assessed Heartbleed impact on relays and hidden services.
+
+In May 2011 (episode 300) Steve reported that the Tor Project planned to fork Firefox and integrate Tor into it, so users would no longer need a separate client, add-on and configuration. He welcomed the simplicity but reminded listeners that exit nodes attract surveillance.
+
+In episode 312 (August 2011) Steve noted that Tor protects traffic but cannot hide that someone is using it, because a censor can block the IP addresses of known Tor nodes. That limitation is what the Telex research set out to overcome.
+
+Asked in 2012 how anonymous Tor and the Ipredator VPN really are, Steve said they trade one risk for another: they hide the user, but emit traffic unencrypted at a few high-value exit points that agencies could watch, and Leo added that such services may respond to government subpoenas, as HushMail did.
+
+In December 2012 (episode 381) Australian William Weber was arrested and his seven Tor exit nodes seized after child-abuse images were traced to them; he was raising money for a defense that would set a precedent for exit node operators. Steve noted that Tor was designed by the US Naval Research Lab, called its anonymity world-class, and said exit nodes are exposed to this kind of misunderstanding and abuse.
+
+In episode 394 (2013) Steve noted Tor had turned 10, is no longer officially an acronym for The Onion Router, is still connected to the Naval Research Lab after originating with ARPA/DARPA, is fully open source, and has EFF and Free Software Foundation support; he concluded that the effort Tor needs shows how non-anonymous the normal Internet is.
 
 # Related
 
@@ -70,6 +80,11 @@ Assessed Heartbleed impact on relays and hidden services.
 * [SN 0432 - Coin, CryptoLocker, Patent Trolls & More](../sources/sn-0432.md)
 * [SN 0441 - Password Policies](../sources/sn-0441.md)
 * [SN 0450 - How the Heartbleeds](../sources/sn-0450.md)
+* [SN 0300 - Listener Feedback #117](../sources/sn-0300.md)
+* [SN 0312 - Listener Feedback #123](../sources/sn-0312.md)
+* [SN 0340 - Listener Feedback #137](../sources/sn-0340.md)
+* [SN 0381 - Listener Feedback #156](../sources/sn-0381.md)
+* [SN 0394 - Tor 2.0 with Hidden Services](../sources/sn-0394.md)
 
 # Citations
 
@@ -94,3 +109,8 @@ Assessed Heartbleed impact on relays and hidden services.
 [19] [SN 0432 - Coin, CryptoLocker, Patent Trolls & More](../sources/sn-0432.md)
 [20] [SN 0441 - Password Policies](../sources/sn-0441.md)
 [21] [SN 0450 - How the Heartbleeds](../sources/sn-0450.md)
+[22] [SN 0300 - Listener Feedback #117](../sources/sn-0300.md)
+[23] [SN 0312 - Listener Feedback #123](../sources/sn-0312.md)
+[24] [SN 0340 - Listener Feedback #137](../sources/sn-0340.md)
+[25] [SN 0381 - Listener Feedback #156](../sources/sn-0381.md)
+[26] [SN 0394 - Tor 2.0 with Hidden Services](../sources/sn-0394.md)

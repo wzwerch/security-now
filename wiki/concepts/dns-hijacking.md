@@ -4,10 +4,10 @@ title: "DNS and domain hijacking"
 description: "Altering DNS records via compromised accounts to redirect traffic and obtain certificates."
 aliases: ["Sitting Ducks"]
 tags: [dns]
-timestamp: 2026-10-09T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0987.md, ../sources/sn-0994.md, ../sources/sn-0878.md, ../sources/sn-0703.md, ../sources/sn-0711.md, ../sources/sn-0699.md]
+sources: [../sources/sn-0987.md, ../sources/sn-0994.md, ../sources/sn-0878.md, ../sources/sn-0703.md, ../sources/sn-0711.md, ../sources/sn-0699.md, ../sources/sn-0354.md]
 ---
 
 # DNS and domain hijacking
@@ -21,6 +21,8 @@ A capability of the ZuoRAT router implant; with a certificate it can defeat TLS 
 Sea Turtle compromised registrars to redirect victims; ICANN urged DNSSEC.
 
 SN 699 covered the Iran-linked campaign and CISA's emergency directive requiring audits, MFA and certificate transparency monitoring; automated Let's Encrypt issuance makes DNS the weak link.
+
+Episode 354 (2012) explained that DNSChanger hijacked DNS at the machine or router level, which is worse than poisoning one server, since every lookup on the network could be answered by attackers; half a million machines were still pointed at the seized servers months later.
 
 # Related
 
@@ -40,6 +42,7 @@ SN 699 covered the Iran-linked campaign and CISA's emergency directive requiring
 * [SN 0703 - Out in the Wild](../sources/sn-0703.md)
 * [SN 0711 - DNSpionage](../sources/sn-0711.md)
 * [SN 699 - Browser Extension Security](../sources/sn-0699.md)
+* [SN 0354 - Listener Feedback #144](../sources/sn-0354.md)
 
 # Citations
 
@@ -49,3 +52,4 @@ SN 699 covered the Iran-linked campaign and CISA's emergency directive requiring
 [4] [SN 0703 - Out in the Wild](../sources/sn-0703.md)
 [5] [SN 0711 - DNSpionage](../sources/sn-0711.md)
 [6] [SN 699 - Browser Extension Security](../sources/sn-0699.md)
+[7] [SN 0354 - Listener Feedback #144](../sources/sn-0354.md)

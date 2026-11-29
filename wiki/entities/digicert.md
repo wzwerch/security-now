@@ -4,10 +4,10 @@ title: "DigiCert"
 description: "Commercial certificate authority; subject of validation-period changes and an April 2026 breach."
 entity_type: organization
 tags: [ca, certificate-authority, certificates, code-signing, pki, security, security-now, tls]
-timestamp: 2026-11-15T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1045.md, ../sources/sn-1057.md, ../sources/sn-1059.md, ../sources/sn-1056.md, ../sources/sn-1065.md, ../sources/sn-1066.md, ../sources/sn-1067.md, ../sources/sn-1077.md, ../sources/sn-1078.md, ../sources/sn-0951.md, ../sources/sn-0953.md, ../sources/sn-0978.md, ../sources/sn-0982.md, ../sources/sn-0986.md, ../sources/sn-0987.md, ../sources/sn-0996.md, ../sources/sn-0998.md, ../sources/sn-0706.md, ../sources/sn-0711.md, ../sources/sn-0750.md, ../sources/sn-0755.md, ../sources/sn-0605.md, ../sources/sn-0607.md, ../sources/sn-0613.md, ../sources/sn-0614.md, ../sources/sn-0616.md, ../sources/sn-0623.md, ../sources/sn-0628.md, ../sources/sn-0640.md, ../sources/sn-0653.md, ../sources/sn-0655.md, ../sources/sn-0658.md, ../sources/sn-0666.md, ../sources/sn-0674.md, ../sources/sn-0678.md, ../sources/sn-0501.md, ../sources/sn-0505.md, ../sources/sn-0507.md, ../sources/sn-0509.md, ../sources/sn-0548.md, ../sources/sn-0550.md, ../sources/sn-0553.md, ../sources/sn-0554.md, ../sources/sn-0442.md, ../sources/sn-0453.md, ../sources/sn-0470.md, ../sources/sn-0473.md, ../sources/sn-0481.md]
+sources: [../sources/sn-1045.md, ../sources/sn-1057.md, ../sources/sn-1059.md, ../sources/sn-1056.md, ../sources/sn-1065.md, ../sources/sn-1066.md, ../sources/sn-1067.md, ../sources/sn-1077.md, ../sources/sn-1078.md, ../sources/sn-0951.md, ../sources/sn-0953.md, ../sources/sn-0978.md, ../sources/sn-0982.md, ../sources/sn-0986.md, ../sources/sn-0987.md, ../sources/sn-0996.md, ../sources/sn-0998.md, ../sources/sn-0706.md, ../sources/sn-0711.md, ../sources/sn-0750.md, ../sources/sn-0755.md, ../sources/sn-0605.md, ../sources/sn-0607.md, ../sources/sn-0613.md, ../sources/sn-0614.md, ../sources/sn-0616.md, ../sources/sn-0623.md, ../sources/sn-0628.md, ../sources/sn-0640.md, ../sources/sn-0653.md, ../sources/sn-0655.md, ../sources/sn-0658.md, ../sources/sn-0666.md, ../sources/sn-0674.md, ../sources/sn-0678.md, ../sources/sn-0501.md, ../sources/sn-0505.md, ../sources/sn-0507.md, ../sources/sn-0509.md, ../sources/sn-0548.md, ../sources/sn-0550.md, ../sources/sn-0553.md, ../sources/sn-0554.md, ../sources/sn-0442.md, ../sources/sn-0453.md, ../sources/sn-0470.md, ../sources/sn-0473.md, ../sources/sn-0481.md, ../sources/sn-0300.md, ../sources/sn-0308.md, ../sources/sn-0331.md, ../sources/sn-0359.md, ../sources/sn-0383.md, ../sources/sn-0391.md]
 ---
 
 # DigiCert
@@ -47,6 +47,18 @@ Issued GRC a SHA-256 Authenticode certificate within hours; the new certificate 
 Steve's certificate provider; renewal of GRC's EV certificate took ten minutes; also offers a revocation/stapling checker.
 
 Offered TWiT a free EV certificate, argued against Google's SHA-1 timeline, hosted the security summit where Steve presented SQRL and runs a Certificate Transparency log.
+
+In May 2011 (episode 300) Steve said he planned to drop VeriSign for DigiCert. DigiCert signed Facebook's certificate and charged about 300 dollars for an EV certificate, compared with VeriSign's thousands of dollars per renewal.
+
+In July 2011 (episode 308) GitHub moved from a GoDaddy certificate to a DigiCert High Assurance EV certificate. Steve, noting Facebook also used DigiCert, said he would move GRC to DigiCert as well.
+
+In December 2011 Steve moved GRC's certificates from VeriSign to DigiCert and finally got Extended Validation: one EV certificate covered grc.com, www and two more subdomains, could be installed on multiple servers with separate keys issued instantly through a web panel, and cost around $500 instead of VeriSign's $1,500 per name.
+
+In June 2012 Steve praised DigiCert for letting him add media.grc.com to an empty slot of his four-name multi-domain EV certificate in about five minutes, as he moved GRC toward always-on HTTPS, after earlier switching from VeriSign, which would have charged about $1,300 per certificate.
+
+In episode 383 (2012) Steve said he found DigiCert through Certificate Patrol, seeing that Facebook used it, and was very happy to have left an increasingly difficult VeriSign to make DigiCert GRC's certificate provider.
+
+In episode 391 (2013) a listener said switching from Comodo to DigiCert saved him 837 dollars with painless EV validation, and Steve reported reissuing two EV and one standard certificate for IIS 7 in about 10 minutes, including an after-hours reply from staff; DigiCert lets one certificate be used on any number of servers, and its EV certificates include the root and www names plus two more subdomains.
 
 # Related
 
@@ -117,6 +129,12 @@ Offered TWiT a free EV certificate, argued against Google's SHA-1 timeline, host
 * [SN 0470 - Listener Feedback #195](../sources/sn-0470.md)
 * [SN 0473 - Google vs. SHA-1](../sources/sn-0473.md)
 * [SN 0481 - Certificate Transparency](../sources/sn-0481.md)
+* [SN 0300 - Listener Feedback #117](../sources/sn-0300.md)
+* [SN 0308 - Listener Feedback #121](../sources/sn-0308.md)
+* [SN 0331 - Mega Security News Update](../sources/sn-0331.md)
+* [SN 0359 - Coddling Our Buffers](../sources/sn-0359.md)
+* [SN 0383 - Listener Feedback #157](../sources/sn-0383.md)
+* [SN 0391 - Listener Feedback #161](../sources/sn-0391.md)
 
 # Citations
 
@@ -168,3 +186,9 @@ Offered TWiT a free EV certificate, argued against Google's SHA-1 timeline, host
 [46] [SN 0470 - Listener Feedback #195](../sources/sn-0470.md)
 [47] [SN 0473 - Google vs. SHA-1](../sources/sn-0473.md)
 [48] [SN 0481 - Certificate Transparency](../sources/sn-0481.md)
+[49] [SN 0300 - Listener Feedback #117](../sources/sn-0300.md)
+[50] [SN 0308 - Listener Feedback #121](../sources/sn-0308.md)
+[51] [SN 0331 - Mega Security News Update](../sources/sn-0331.md)
+[52] [SN 0359 - Coddling Our Buffers](../sources/sn-0359.md)
+[53] [SN 0383 - Listener Feedback #157](../sources/sn-0383.md)
+[54] [SN 0391 - Listener Feedback #161](../sources/sn-0391.md)

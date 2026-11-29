@@ -5,10 +5,10 @@ description: "Networking vendor; disclosed the CVSS 10 flaw CVE-2024-20419 in Sm
 aliases: ["Cisco Talos"]
 entity_type: organization
 tags: [backdoor, network, networking, research, secure-boot, security-now, vendor, vulnerabilities, vulnerability, zero-day]
-timestamp: 2026-11-22T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1045.md, ../sources/sn-1061.md, ../sources/sn-1070.md, ../sources/sn-1002.md, ../sources/sn-1014.md, ../sources/sn-1031.md, ../sources/sn-1032.md, ../sources/sn-1038.md, ../sources/sn-1050.md, ../sources/sn-1054.md, ../sources/sn-1055.md, ../sources/sn-1067.md, ../sources/sn-1080.md, ../sources/sn-0945.md, ../sources/sn-0947.md, ../sources/sn-0952.md, ../sources/sn-0979.md, ../sources/sn-0984.md, ../sources/sn-0844.md, ../sources/sn-0849.md, ../sources/sn-0711.md, ../sources/sn-0715.md, ../sources/sn-0757.md, ../sources/sn-0758.md, ../sources/sn-0770.md, ../sources/sn-0772.md, ../sources/sn-0773.md, ../sources/sn-0776.md, ../sources/sn-0777.md, ../sources/sn-0665.md, ../sources/sn-0667.md, ../sources/sn-0669.md, ../sources/sn-0673.md, ../sources/sn-0683.md, ../sources/sn-0684.md, ../sources/sn-0587.md, ../sources/sn-0596.md, ../sources/sn-0597.md, ../sources/sn-0437.md, ../sources/sn-0438.md, ../sources/sn-0469.md, ../sources/sn-1097.md, ../sources/sn-1103.md]
+sources: [../sources/sn-1045.md, ../sources/sn-1061.md, ../sources/sn-1070.md, ../sources/sn-1002.md, ../sources/sn-1014.md, ../sources/sn-1031.md, ../sources/sn-1032.md, ../sources/sn-1038.md, ../sources/sn-1050.md, ../sources/sn-1054.md, ../sources/sn-1055.md, ../sources/sn-1067.md, ../sources/sn-1080.md, ../sources/sn-0945.md, ../sources/sn-0947.md, ../sources/sn-0952.md, ../sources/sn-0979.md, ../sources/sn-0984.md, ../sources/sn-0844.md, ../sources/sn-0849.md, ../sources/sn-0711.md, ../sources/sn-0715.md, ../sources/sn-0757.md, ../sources/sn-0758.md, ../sources/sn-0770.md, ../sources/sn-0772.md, ../sources/sn-0773.md, ../sources/sn-0776.md, ../sources/sn-0777.md, ../sources/sn-0665.md, ../sources/sn-0667.md, ../sources/sn-0669.md, ../sources/sn-0673.md, ../sources/sn-0683.md, ../sources/sn-0684.md, ../sources/sn-0587.md, ../sources/sn-0596.md, ../sources/sn-0597.md, ../sources/sn-0437.md, ../sources/sn-0438.md, ../sources/sn-0469.md, ../sources/sn-1097.md, ../sources/sn-1103.md, ../sources/sn-0335.md, ../sources/sn-0360.md, ../sources/sn-0396.md]
 ---
 
 # Cisco
@@ -50,6 +50,12 @@ SN 469: older Catalyst 6500 and 7600 routers default to 512K IPv4 route slots an
 Shipped 77 CVEs, many rated 9.8 to 10.0, including an actively exploited ISE authentication bypass (CVE-2026-76460) (#1097).
 
 President Jeetu Patel gave a 27-year-old unlimited AI tokens to rewrite 98% of Cisco's code within 24 months; Steve says insecure defaults are the bigger problem (#1103).
+
+In January 2012 Steve reported that disabling WPS in Cisco/Linksys router interfaces did nothing, so every tested Linksys router remained vulnerable to the WPS PIN attack, and he expected Cisco to scramble to fix it.
+
+Episode 360 (July 2012) covered Cisco's Connect Cloud fiasco: Linksys EA-series routers phoned home and were auto-updated without notice so that owners had to create a cloud account to manage their own router, under terms permitting tracking of browsing history. Leo vowed never to use Cisco/Linksys routers again.
+
+In March 2013 (episode 396) researchers found Cisco IOS's new 'Type 4' password hashing, documented as PBKDF2 with SHA-256, an 80-bit salt and 1,000 iterations, actually performed a single unsalted SHA-256, far weaker against GPU cracking than the old salted 1,000-iteration MD5 'Type 5'. Cisco called it an 'implementation issue'; Steve said it couldn't be a bug and he could not explain it, worrying that upgraded backbone routers would inherit it.
 
 # Related
 
@@ -118,6 +124,9 @@ President Jeetu Patel gave a 27-year-old unlimited AI tokens to rewrite 98% of C
 * [SN 0469 - Big Routing Tables](../sources/sn-0469.md)
 * [SN 1097 - Meta Patch Tuesday Fallout](../sources/sn-1097.md)
 * [SN 1103 - Exposing Bad Consumer Crypto](../sources/sn-1103.md)
+* [SN 0335 - WiFi Protected (In)Security](../sources/sn-0335.md)
+* [SN 0360 - Listener Feedback #147](../sources/sn-0360.md)
+* [SN 0396 - The Telnet-pocalypse](../sources/sn-0396.md)
 
 # Citations
 
@@ -164,3 +173,6 @@ President Jeetu Patel gave a 27-year-old unlimited AI tokens to rewrite 98% of C
 [41] [SN 0469 - Big Routing Tables](../sources/sn-0469.md)
 [42] [SN 1097 - Meta Patch Tuesday Fallout](../sources/sn-1097.md)
 [43] [SN 1103 - Exposing Bad Consumer Crypto](../sources/sn-1103.md)
+[44] [SN 0335 - WiFi Protected (In)Security](../sources/sn-0335.md)
+[45] [SN 0360 - Listener Feedback #147](../sources/sn-0360.md)
+[46] [SN 0396 - The Telnet-pocalypse](../sources/sn-0396.md)

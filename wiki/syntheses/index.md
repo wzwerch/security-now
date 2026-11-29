@@ -4,6 +4,7 @@ _Comparisons, analyses and answers filed back from queries, and timeline pages t
 
 # Storylines
 
+
 * [.zip and .mov domain risks](dot-zip-tld-risks.md) - Phishing risk from Google's new TLDs.
 * [1Password metadata design](1password-metadata-design.md) - Unencrypted vault metadata and the company's response.
 * [Abusive browser notification prompts](browser-notification-abuse.md) - Sites coercing notification permission and browser countermeasures.
@@ -592,3 +593,29 @@ _Comparisons, analyses and answers filed back from queries, and timeline pages t
 * [ZombieLoad and microarchitectural data sampling](microarchitectural-data-sampling-disclosure.md) - May 2019 disclosure of Intel CPU data sampling attacks and mitigations.
 * [Zoom security in 2020](zoom-security-2020.md) - Zoom's encryption plans and bugs.
 * [Zoom's security overhaul and E2EE plans](zoom-security-overhaul.md) - How Zoom reacted to the 2020 security and privacy scrutiny.
+* [Bitcoin's early days (2011)](bitcoin-early-days-2011.md) - Bitcoin's 2011 price surge, mining side effects, political attention and first crash.
+* [Certificate authority crisis (2011)](certificate-authority-crisis-2011.md) - The 2011 run of CA failures and proposed fixes, from Comodo and DigiNotar to Convergence and BEAST.
+* [DNS Changer takedown (2011-2012)](dns-changer-takedown.md) - The November 2011 FBI seizure of the DNS Changer gang's servers and the court-ordered replacement DNS servers ISC ran until July 2012.
+* [Do Not Track default fight (2012)](do-not-track-default-2012.md) - Microsoft's decision to enable Do Not Track by default in IE10 and the advertising industry's response.
+* [Dropbox security incidents (2012)](dropbox-security-2012.md) - The 2012 Dropbox spam incident traced to a reused employee password and Dropbox's resulting security changes.
+* [Facebook app access-token leak (2011)](facebook-app-token-leak-2011.md) - Facebook app tokens leaked via the Referer header and the move to OAuth 2.0.
+* [Flame malware (2012)](flame-malware-2012.md) - Discovery and analysis of the Flame espionage malware and its fallout in 2012.
+* [Flashback Mac botnet (2012)](flashback-mac-botnet-2012.md) - The 2012 Flashback/Flashfake outbreak on Macs via an unpatched Java flaw and its cleanup.
+* [GRC password research 2011](grc-password-research-2011.md) - Steve's 2011 password work, from the Passcode Designer to Password Haystacks and Off The Grid.
+* [How the Internet Works series (2011)](how-the-internet-works-series-2011.md) - Steve Gibson's 2011 Security Now series explaining IP, ICMP, UDP, TCP and routing from first principles.
+* [IE zero-day of September 2012](ie-zero-day-september-2012.md) - The in-the-wild Internet Explorer 6-9 zero-day of September 2012 and Microsoft's out-of-cycle patch.
+* [Java zero-days of 2012](java-zero-days-2012.md) - The 2012 Java 7 sandbox-escape zero-days, Oracle's slow patching and the push to remove Java from browsers.
+* [John McAfee fugitive saga (2012)](john-mcafee-fugitive-2012.md) - John McAfee's flight from Belize police after his neighbor's death in 2012.
+* [LastPass security incident (2011)](lastpass-security-incident-2011.md) - LastPass's May 2011 precautionary master-password reset and its move to key stretching.
+* [LulzSec attacks (2011)](lulzsec-2011.md) - LulzSec's 2011 run of breaches against companies and government sites.
+* [Mac Defender and the rise of Mac malware (2011)](mac-defender-scareware-2011.md) - Mac Defender scareware, Apple's response and the first Mac crimeware kits in 2011.
+* [Off The Grid development (2011)](off-the-grid-development-2011.md) - Timeline of Steve Gibson's design and release of the Off The Grid paper password system.
+* [Password breaches of 2012](password-breaches-2012.md) - The 2012 wave of leaked password databases (LinkedIn, Formspring, Yahoo Voices and others) and what they taught about hashing.
+* [Quiet Canine dog-trainer project](quiet-canine-dog-trainer-project.md) - Steve Gibson's revival of his Portable Dog Killer as an open, low-cost ultrasonic dog-barking deterrent, followed across episodes.
+* [RSA SecurID breach (2011)](rsa-securid-breach-2011.md) - The 2011 theft of RSA SecurID secrets and the follow-on attacks on defense contractors.
+* [Security Now science-fiction recommendations](security-now-sci-fi-recommendations.md) - Running list of the books, films and series Steve Gibson and Leo Laporte recommend on the show.
+* [Sony breaches (2011)](sony-breaches-2011.md) - The series of attacks on Sony's PlayStation Network and other Sony sites in 2011.
+* [SOPA and PIPA (2011-2012)](sopa-and-pipa-2011-2012.md) - Timeline of the U.S. Stop Online Piracy Act and PROTECT IP Act fight and related site-blocking efforts.
+* [VUPEN Chrome sandbox claim (2011)](vupen-chrome-sandbox-claim-2011.md) - VUPEN's undisclosed 2011 Chrome exploit and the dispute over whether it was really a Flash bug.
+* [WPS PIN brute-force flaw (2011-2012)](wps-pin-brute-force-2011-2012.md) - Timeline of the WiFi Protected Setup PIN weakness, the Reaver tool and vendor responses.
+

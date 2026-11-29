@@ -5,10 +5,10 @@ description: "Windows release still patched in 2018, with a notable x64 Meltdown
 aliases: ["Win7"]
 entity_type: product
 tags: [end-of-life, windows]
-timestamp: 2026-10-09T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0702.md, ../sources/sn-0706.md, ../sources/sn-0707.md, ../sources/sn-0711.md, ../sources/sn-0743.md, ../sources/sn-0744.md, ../sources/sn-0745.md, ../sources/sn-0746.md, ../sources/sn-0749.md, ../sources/sn-0750.md, ../sources/sn-0751.md, ../sources/sn-0752.md, ../sources/sn-0753.md, ../sources/sn-0646.md, ../sources/sn-0657.md]
+sources: [../sources/sn-0702.md, ../sources/sn-0706.md, ../sources/sn-0707.md, ../sources/sn-0711.md, ../sources/sn-0743.md, ../sources/sn-0744.md, ../sources/sn-0745.md, ../sources/sn-0746.md, ../sources/sn-0749.md, ../sources/sn-0750.md, ../sources/sn-0751.md, ../sources/sn-0752.md, ../sources/sn-0753.md, ../sources/sn-0646.md, ../sources/sn-0657.md, ../sources/sn-0396.md]
 ---
 
 # Windows 7
@@ -20,6 +20,8 @@ The episodes follow Windows 7's SHA-2 update requirement, paid Extended Security
 Windows 7 was still on roughly one in four desktops when Microsoft ended regular updates on January 14, 2020. The show followed the final updates, broken last patches, paid Extended Security Updates, the BypassESU hack, continuing Security Essentials signatures and third-party 0patch micropatches.
 
 Microsoft's January 2018 Meltdown patch for 64-bit Windows 7 mistakenly made kernel memory accessible to user programs until KB4100480 in late March. Steve also urges Microsoft to backport efficient mitigations to Windows 7.
+
+In March 2013 (episode 396) Windows 7 SP1 moved to automatic installation, and Microsoft released an optional rollup of all post-SP1 security patches, which Steve welcomed for new Windows 7 and Server 2008 R2 setups because it avoids installing some 64 patches individually, each archiving rollback data. He said he was very impressed with Windows 7.
 
 # Related
 
@@ -45,6 +47,7 @@ Microsoft's January 2018 Meltdown patch for 64-bit Windows 7 mistakenly made ker
 * [SN 0753 - Promiscuous Cookies](../sources/sn-0753.md)
 * [SN 646 - The InSpectre](../sources/sn-0646.md)
 * [SN 657 - ProtonMail](../sources/sn-0657.md)
+* [SN 0396 - The Telnet-pocalypse](../sources/sn-0396.md)
 
 # Citations
 
@@ -63,3 +66,4 @@ Microsoft's January 2018 Meltdown patch for 64-bit Windows 7 mistakenly made ker
 [13] [SN 0753 - Promiscuous Cookies](../sources/sn-0753.md)
 [14] [SN 646 - The InSpectre](../sources/sn-0646.md)
 [15] [SN 657 - ProtonMail](../sources/sn-0657.md)
+[16] [SN 0396 - The Telnet-pocalypse](../sources/sn-0396.md)

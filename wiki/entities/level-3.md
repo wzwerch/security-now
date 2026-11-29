@@ -5,10 +5,10 @@ description: "Tier 1 network provider hosting GRC that null-routed addresses dur
 aliases: ["Level 3 Communications"]
 entity_type: organization
 tags: [bgp, isp, security-now]
-timestamp: 2026-11-22T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0512.md, ../sources/sn-0547.md, ../sources/sn-0548.md, ../sources/sn-0459.md, ../sources/sn-0465.md, ../sources/sn-0466.md, ../sources/sn-1089.md]
+sources: [../sources/sn-0512.md, ../sources/sn-0547.md, ../sources/sn-0548.md, ../sources/sn-0459.md, ../sources/sn-0465.md, ../sources/sn-0466.md, ../sources/sn-1089.md, ../sources/sn-0348.md]
 ---
 
 # Level 3
@@ -22,6 +22,8 @@ Shut GRC's connection when a 13 Gb/s flood threatened neighbours, null-routed ad
 Steve hosts GRC there; Level 3 and Verizon argued in blog posts over congested interconnect ports and balanced peering.
 
 Retired GRC's long-used slave nameservers without GRC noticing; DNS lead Margie Campbell restored service (#1089).
+
+In 2012 Steve noted that the resolvers 4.2.2.1 through 4.2.2.6, once Verio's and now Level 3's, had long been the favorites of Internet insiders; a listener found them among the most reliable in Netalyzr tests.
 
 # Related
 
@@ -41,6 +43,7 @@ Retired GRC's long-used slave nameservers without GRC noticing; DNS lead Margie 
 * [SN 0465 - iOS Surveillance?](../sources/sn-0465.md)
 * [SN 0466 - Listener Feedback #193](../sources/sn-0466.md)
 * [SN 1089 - Models Go Rogue and ExploitGym](../sources/sn-1089.md)
+* [SN 0348 - Listener Feedback #141](../sources/sn-0348.md)
 
 # Citations
 
@@ -51,3 +54,4 @@ Retired GRC's long-used slave nameservers without GRC noticing; DNS lead Margie 
 [5] [SN 0465 - iOS Surveillance?](../sources/sn-0465.md)
 [6] [SN 0466 - Listener Feedback #193](../sources/sn-0466.md)
 [7] [SN 1089 - Models Go Rogue and ExploitGym](../sources/sn-1089.md)
+[8] [SN 0348 - Listener Feedback #141](../sources/sn-0348.md)

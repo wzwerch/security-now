@@ -5,10 +5,10 @@ description: "Search engine for internet-connected devices, used to find exposed
 aliases: ["Shodan.io"]
 entity_type: service
 tags: [scanning]
-timestamp: 2026-10-09T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0528.md, ../sources/sn-0536.md, ../sources/sn-0537.md, ../sources/sn-0538.md, ../sources/sn-0545.md, ../sources/sn-0554.md, ../sources/sn-0555.md]
+sources: [../sources/sn-0528.md, ../sources/sn-0536.md, ../sources/sn-0537.md, ../sources/sn-0538.md, ../sources/sn-0545.md, ../sources/sn-0554.md, ../sources/sn-0555.md, ../sources/sn-0339.md]
 ---
 
 # Shodan
@@ -18,6 +18,8 @@ sources: [../sources/sn-0528.md, ../sources/sn-0536.md, ../sources/sn-0537.md, .
 Steve used Shodan repeatedly as the explanation for how exposed debuggers, webcams, cable modems, databases and vendor services are found by researchers and attackers alike. It identified a public Werkzeug debugger at Patreon, hundreds of thousands of Arris modems and exposed MongoDB servers.
 
 Cited as how attackers locate vulnerable devices at scale after a flaw is found.
+
+In February 2012 Steve introduced Shodan (shodanhq.com), a search engine named after the AI in System Shock that indexes the banners, version strings and authentication realms servers return on connection; searching "netcam" listed nearly 10,000 vulnerable TRENDnet webcams, about 2,734 in the U.S., 1,309 in Germany, 961 in France, 717 in Hong Kong and 620 in Mexico, and a search for GRC's header found his six servers. Listener traffic slowed the site during the show.
 
 # Related
 
@@ -36,6 +38,7 @@ Cited as how attackers locate vulnerable devices at scale after a flaw is found.
 * [SN 0545 - Three Dumb Routers](../sources/sn-0545.md)
 * [SN 0554 - Listener Feedback #231](../sources/sn-0554.md)
 * [SN 0555 - WhatsApp](../sources/sn-0555.md)
+* [SN 0339 - "ScriptNo" for Chrome](../sources/sn-0339.md)
 
 # Citations
 
@@ -46,3 +49,4 @@ Cited as how attackers locate vulnerable devices at scale after a flaw is found.
 [5] [SN 0545 - Three Dumb Routers](../sources/sn-0545.md)
 [6] [SN 0554 - Listener Feedback #231](../sources/sn-0554.md)
 [7] [SN 0555 - WhatsApp](../sources/sn-0555.md)
+[8] [SN 0339 - "ScriptNo" for Chrome](../sources/sn-0339.md)

@@ -4,10 +4,10 @@ title: "Verizon"
 description: "US telecom whose missing route filtering propagated a June 2019 BGP leak."
 entity_type: organization
 tags: [bgp, telecom]
-timestamp: 2026-11-15T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0720.md, ../sources/sn-0459.md, ../sources/sn-0464.md, ../sources/sn-0465.md, ../sources/sn-0466.md, ../sources/sn-0468.md, ../sources/sn-0469.md, ../sources/sn-0479.md, ../sources/sn-0480.md, ../sources/sn-0482.md]
+sources: [../sources/sn-0720.md, ../sources/sn-0459.md, ../sources/sn-0464.md, ../sources/sn-0465.md, ../sources/sn-0466.md, ../sources/sn-0468.md, ../sources/sn-0469.md, ../sources/sn-0479.md, ../sources/sn-0480.md, ../sources/sn-0482.md, ../sources/sn-0373.md, ../sources/sn-0379.md, ../sources/sn-0388.md]
 ---
 
 # Verizon
@@ -19,6 +19,12 @@ Verizon accepted and passed on about 20,000 bogus prefixes leaked via a customer
 Netflix peering dispute with Level 3 and a Verizon routing leak that overflowed older routers' tables in August 2014.
 
 Injects a persistent UIDH tracking header into unencrypted traffic and sells it to advertisers as Precision ID.
+
+In October 2012 listeners discovered Verizon Wireless defaulted customers to sharing Customer Proprietary Network Information such as location and usage with affiliates including Vodafone; both Steve's numbers were opted in. The opt-out is at vzw.com/myprivacy, while AT&T required a form per number.
+
+In November 2012 a listener found that My Verizon will not let a newly added email address be used for password resets until it has been on file for 30 days, which Steve praised as a real step that would have blunted a Mat Honan-style attack.
+
+In episode 388 (2013) Steve read Verizon RISK Team's blog case study 'Proactive Log Review Might Be a Good Idea', in which a client's VPN logs revealed a daily connection from Shenyang that turned out to be an employee's outsourced job.
 
 # Related
 
@@ -44,6 +50,9 @@ Injects a persistent UIDH tracking header into unencrypted traffic and sells it 
 * [SN 0479 - Listener Feedback #199](../sources/sn-0479.md)
 * [SN 0480 - Listener Feedback #200](../sources/sn-0480.md)
 * [SN 0482 - Listener Feedback #201](../sources/sn-0482.md)
+* [SN 0373 - Listener Feedback #152](../sources/sn-0373.md)
+* [SN 0379 - Listener Feedback #155](../sources/sn-0379.md)
+* [SN 0388 - Memory Hard Problems](../sources/sn-0388.md)
 
 # Citations
 
@@ -57,3 +66,6 @@ Injects a persistent UIDH tracking header into unencrypted traffic and sells it 
 [8] [SN 0479 - Listener Feedback #199](../sources/sn-0479.md)
 [9] [SN 0480 - Listener Feedback #200](../sources/sn-0480.md)
 [10] [SN 0482 - Listener Feedback #201](../sources/sn-0482.md)
+[11] [SN 0373 - Listener Feedback #152](../sources/sn-0373.md)
+[12] [SN 0379 - Listener Feedback #155](../sources/sn-0379.md)
+[13] [SN 0388 - Memory Hard Problems](../sources/sn-0388.md)

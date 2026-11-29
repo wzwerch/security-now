@@ -4,10 +4,10 @@ title: "Net Neutrality"
 description: "Rules forbidding ISPs from blocking, throttling or prioritizing traffic."
 aliases: ["Title II"]
 tags: [fcc, policy, security]
-timestamp: 2026-11-15T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0610.md, ../sources/sn-0611.md, ../sources/sn-0612.md, ../sources/sn-0614.md, ../sources/sn-0620.md, ../sources/sn-0621.md, ../sources/sn-0627.md, ../sources/sn-0635.md, ../sources/sn-0638.md, ../sources/sn-0639.md, ../sources/sn-0647.md, ../sources/sn-0649.md, ../sources/sn-0651.md, ../sources/sn-0658.md, ../sources/sn-0457.md, ../sources/sn-0459.md, ../sources/sn-0465.md]
+sources: [../sources/sn-0610.md, ../sources/sn-0611.md, ../sources/sn-0612.md, ../sources/sn-0614.md, ../sources/sn-0620.md, ../sources/sn-0621.md, ../sources/sn-0627.md, ../sources/sn-0635.md, ../sources/sn-0638.md, ../sources/sn-0639.md, ../sources/sn-0647.md, ../sources/sn-0649.md, ../sources/sn-0651.md, ../sources/sn-0658.md, ../sources/sn-0457.md, ../sources/sn-0459.md, ../sources/sn-0465.md, ../sources/sn-0327.md]
 ---
 
 # Net Neutrality
@@ -25,6 +25,8 @@ State procurement orders and a 22-state lawsuit pushed back on the FCC repeal; a
 Washington and Oregon passed state laws in 2018, Oregon via public purchasing requirements.
 
 Brett Glass and Leo argued two-sided markets and Title II; later episodes tie it to peering congestion.
+
+In November 2011 the U.S. Senate voted 52 to 46 against legislation that would have overturned the FCC's net neutrality rule, while carrier lawsuits remained pending; SANS editors said the rule surrendered the wireless side to AT&T and Verizon.
 
 # Related
 
@@ -52,6 +54,7 @@ Brett Glass and Leo argued two-sided markets and Title II; later episodes tie it
 * [SN 0457 - Listener Feedback #188](../sources/sn-0457.md)
 * [SN 0459 - Listener Feedback #189](../sources/sn-0459.md)
 * [SN 0465 - iOS Surveillance?](../sources/sn-0465.md)
+* [SN 0327 - Internet Privacy Update](../sources/sn-0327.md)
 
 # Citations
 
@@ -72,3 +75,4 @@ Brett Glass and Leo argued two-sided markets and Title II; later episodes tie it
 [15] [SN 0457 - Listener Feedback #188](../sources/sn-0457.md)
 [16] [SN 0459 - Listener Feedback #189](../sources/sn-0459.md)
 [17] [SN 0465 - iOS Surveillance?](../sources/sn-0465.md)
+[18] [SN 0327 - Internet Privacy Update](../sources/sn-0327.md)

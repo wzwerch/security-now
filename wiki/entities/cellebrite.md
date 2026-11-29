@@ -5,10 +5,10 @@ description: "Israeli phone-forensics vendor whose tools unlock smartphones for 
 aliases: ["UFED"]
 entity_type: organization
 tags: [forensics, law-enforcement]
-timestamp: 2026-10-09T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0984.md, ../sources/sn-0736.md, ../sources/sn-0753.md, ../sources/sn-0610.md, ../sources/sn-0613.md, ../sources/sn-0652.md, ../sources/sn-0553.md, ../sources/sn-0554.md, ../sources/sn-0595.md, ../sources/sn-0598.md]
+sources: [../sources/sn-0984.md, ../sources/sn-0736.md, ../sources/sn-0753.md, ../sources/sn-0610.md, ../sources/sn-0613.md, ../sources/sn-0652.md, ../sources/sn-0553.md, ../sources/sn-0554.md, ../sources/sn-0595.md, ../sources/sn-0598.md, ../sources/sn-0302.md, ../sources/sn-0303.md]
 ---
 
 # Cellebrite
@@ -28,6 +28,10 @@ Forbes reported that Cellebrite's mail-in service could break iPhones from the 5
 Invoices showed large payments to the firm, though the FBI would not name the vendor; the FBI director said the tool works on a narrow set of older phones.
 
 SN 595 reports a 900 GB leak of customer and product data; SN 598 notes leaked tools appeared to be repackaged jailbreak code.
+
+In 2011 (episode 302) the ACLU of Michigan sought records on State Police use of Cellebrite UFED devices to extract phone data from motorists at traffic stops, and the police demanded 544,680 dollars for the records. Cellebrite advertised extraction from 95 percent of phones, including deleted texts, and pre-release cooperation with major carriers.
+
+In episode 303 (June 2011) a wireless retail employee confirmed that stores used Cellebrite machines to copy customer data from old phones to new ones, as Leo had guessed.
 
 # Related
 
@@ -49,6 +53,8 @@ SN 595 reports a 900 GB leak of customer and product data; SN 598 notes leaked t
 * [SN 0554 - Listener Feedback #231](../sources/sn-0554.md)
 * [SN 0595 - What's Up With WhatsApp?](../sources/sn-0595.md)
 * [SN 0598 - Two-Armed Bandits](../sources/sn-0598.md)
+* [SN 0302 - Listener Feedback #118](../sources/sn-0302.md)
+* [SN 0303 - Password Haystacks](../sources/sn-0303.md)
 
 # Citations
 
@@ -62,3 +68,5 @@ SN 595 reports a 900 GB leak of customer and product data; SN 598 notes leaked t
 [8] [SN 0554 - Listener Feedback #231](../sources/sn-0554.md)
 [9] [SN 0595 - What's Up With WhatsApp?](../sources/sn-0595.md)
 [10] [SN 0598 - Two-Armed Bandits](../sources/sn-0598.md)
+[11] [SN 0302 - Listener Feedback #118](../sources/sn-0302.md)
+[12] [SN 0303 - Password Haystacks](../sources/sn-0303.md)

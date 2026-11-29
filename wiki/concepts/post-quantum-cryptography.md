@@ -4,10 +4,10 @@ title: "Post-quantum cryptography"
 description: "Algorithms intended to resist quantum computers, deployed in hybrid form."
 aliases: ["PQC", "quantum threat", "Kyber", "ML-KEM"]
 tags: [crypto, cryptography, quantum, security]
-timestamp: 2026-11-22T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1033.md, ../sources/sn-1034.md, ../sources/sn-1046.md, ../sources/sn-1061.md, ../sources/sn-1072.md, ../sources/sn-1086.md, ../sources/sn-1009.md, ../sources/sn-1018.md, ../sources/sn-0936.md, ../sources/sn-0941.md, ../sources/sn-0948.md, ../sources/sn-0952.md, ../sources/sn-0953.md, ../sources/sn-0957.md, ../sources/sn-0960.md, ../sources/sn-0964.md, ../sources/sn-0967.md, ../sources/sn-0997.md, ../sources/sn-0999.md, ../sources/sn-0870.md, ../sources/sn-0871.md, ../sources/sn-0872.md, ../sources/sn-0879.md, ../sources/sn-0883.md, ../sources/sn-1091.md]
+sources: [../sources/sn-1033.md, ../sources/sn-1034.md, ../sources/sn-1046.md, ../sources/sn-1061.md, ../sources/sn-1072.md, ../sources/sn-1086.md, ../sources/sn-1009.md, ../sources/sn-1018.md, ../sources/sn-0936.md, ../sources/sn-0941.md, ../sources/sn-0948.md, ../sources/sn-0952.md, ../sources/sn-0953.md, ../sources/sn-0957.md, ../sources/sn-0960.md, ../sources/sn-0964.md, ../sources/sn-0967.md, ../sources/sn-0997.md, ../sources/sn-0999.md, ../sources/sn-0870.md, ../sources/sn-0871.md, ../sources/sn-0872.md, ../sources/sn-0879.md, ../sources/sn-0883.md, ../sources/sn-1091.md, ../sources/sn-0304.md]
 ---
 
 # Post-quantum cryptography
@@ -35,6 +35,8 @@ NSM-10 orders federal preparation; Steve calls it premature compared with basic 
 Covers NIST's 2022 selection of Kyber, Dilithium, Falcon and SPHINCS+, the SIKE break, store-now-decrypt-later risk and the point that elliptic-curve crypto is not quantum-safe.
 
 AI cryptanalysis (Mythos) weakened the candidate signature scheme HAWK (#1091).
+
+In June 2011 (episode 304) Steve was dismissive of the near-term quantum threat. A sufficiently complex quantum computer would factor keys or try every key at once, ending crypto as we know it, but he compared its likelihood to teleportation defeating bank vaults and said there would be plenty of warning.
 
 # Related
 
@@ -76,6 +78,7 @@ AI cryptanalysis (Mythos) weakened the candidate signature scheme HAWK (#1091).
 * [SN 0879 - The Rolling Pwn](../sources/sn-0879.md)
 * [SN 0883 - The Maker's Schedule](../sources/sn-0883.md)
 * [SN 1091 - The Post-Black Hat State of AI](../sources/sn-1091.md)
+* [SN 0304 - Listener Feedback #119](../sources/sn-0304.md)
 
 # Citations
 
@@ -104,3 +107,4 @@ AI cryptanalysis (Mythos) weakened the candidate signature scheme HAWK (#1091).
 [23] [SN 0879 - The Rolling Pwn](../sources/sn-0879.md)
 [24] [SN 0883 - The Maker's Schedule](../sources/sn-0883.md)
 [25] [SN 1091 - The Post-Black Hat State of AI](../sources/sn-1091.md)
+[26] [SN 0304 - Listener Feedback #119](../sources/sn-0304.md)

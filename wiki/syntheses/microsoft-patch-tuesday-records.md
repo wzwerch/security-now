@@ -3,10 +3,10 @@ type: Synthesis
 title: "Microsoft Patch Tuesday records"
 description: "Tracking monthly record patch counts."
 tags: [microsoft, patching, security-now]
-timestamp: 2026-11-22T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0771.md, ../sources/sn-0776.md, ../sources/sn-0780.md, ../sources/sn-0784.md, ../sources/sn-0871.md, ../sources/sn-0872.md, ../sources/sn-0880.md, ../sources/sn-0881.md, ../sources/sn-0884.md, ../sources/sn-0919.md, ../sources/sn-0928.md, ../sources/sn-1074.md, ../sources/sn-1083.md, ../sources/sn-1087.md, ../sources/sn-1088.md, ../sources/sn-1095.md, ../sources/sn-1096.md, ../sources/sn-1097.md, ../sources/sn-1101.md, ../sources/sn-1104.md]
+sources: [../sources/sn-0771.md, ../sources/sn-0776.md, ../sources/sn-0780.md, ../sources/sn-0784.md, ../sources/sn-0871.md, ../sources/sn-0872.md, ../sources/sn-0880.md, ../sources/sn-0881.md, ../sources/sn-0884.md, ../sources/sn-0919.md, ../sources/sn-0928.md, ../sources/sn-1074.md, ../sources/sn-1083.md, ../sources/sn-1087.md, ../sources/sn-1088.md, ../sources/sn-1095.md, ../sources/sn-1096.md, ../sources/sn-1097.md, ../sources/sn-1101.md, ../sources/sn-1104.md, ../sources/sn-0391.md, ../sources/sn-0395.md]
 ---
 
 # Microsoft Patch Tuesday records
@@ -17,6 +17,9 @@ Tracking monthly record patch counts.
 
 # Timeline
 
+
+* **#391 (2013-02-13)** — February 2013's Patch Tuesday fixes 57 vulnerabilities, second only to a 64-flaw month. ([source](../sources/sn-0391.md))
+* **#395 (2013-03-13)** — March 2013's patches include MS13-027, a USB descriptor flaw giving kernel control to anyone who plugs in a device. ([source](../sources/sn-0395.md))
 * **#771 (2020-06-16)** — 129 CVEs in June 2020, a new record. ([source](../sources/sn-0771.md))
 * **#776 (2020-07-21)** — 123 fixes in July 2020. ([source](../sources/sn-0776.md))
 * **#780 (2020-08-18)** — 120 fixes in August 2020, the third largest. ([source](../sources/sn-0780.md))
@@ -67,3 +70,5 @@ Tracking monthly record patch counts.
 [18] [SN 1097 - Meta Patch Tuesday Fallout](../sources/sn-1097.md)
 [19] [SN 1101 - ECDSA'S CURVES ORIGIN](../sources/sn-1101.md)
 [20] [SN 1104 - The Hole in OpenSSH](../sources/sn-1104.md)
+[21] [SN 0391 - Listener Feedback #161](../sources/sn-0391.md)
+[22] [SN 0395 - Listener Feedback #163](../sources/sn-0395.md)

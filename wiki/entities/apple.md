@@ -5,10 +5,10 @@ description: "Consumer electronics and software company covered for iMessage PQ3
 aliases: ["Apple Inc."]
 entity_type: organization
 tags: [apple, big-tech, encryption, hardware-security, ios, iphone, macos, platform, privacy, security, security-now, vendor]
-timestamp: 2026-11-22T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1036.md, ../sources/sn-1045.md, ../sources/sn-1046.md, ../sources/sn-1047.md, ../sources/sn-1028.md, ../sources/sn-1030.md, ../sources/sn-1031.md, ../sources/sn-1040.md, ../sources/sn-1041.md, ../sources/sn-1043.md, ../sources/sn-0901.md, ../sources/sn-0902.md, ../sources/sn-0907.md, ../sources/sn-0908.md, ../sources/sn-0911.md, ../sources/sn-0916.md, ../sources/sn-0918.md, ../sources/sn-0920.md, ../sources/sn-0922.md, ../sources/sn-0923.md, ../sources/sn-0924.md, ../sources/sn-0926.md, ../sources/sn-0927.md, ../sources/sn-0929.md, ../sources/sn-0932.md, ../sources/sn-0938.md, ../sources/sn-0941.md, ../sources/sn-0949.md, ../sources/sn-0950.md, ../sources/sn-0952.md, ../sources/sn-0955.md, ../sources/sn-0956.md, ../sources/sn-0959.md, ../sources/sn-0964.md, ../sources/sn-0967.md, ../sources/sn-0971.md, ../sources/sn-0978.md, ../sources/sn-0979.md, ../sources/sn-0803.md, ../sources/sn-0804.md, ../sources/sn-0811.md, ../sources/sn-0813.md, ../sources/sn-0831.md, ../sources/sn-0835.md, ../sources/sn-0838.md, ../sources/sn-0839.md, ../sources/sn-0840.md, ../sources/sn-0858.md, ../sources/sn-0865.md, ../sources/sn-0871.md, ../sources/sn-0875.md, ../sources/sn-0879.md, ../sources/sn-0880.md, ../sources/sn-0701.md, ../sources/sn-0703.md, ../sources/sn-0711.md, ../sources/sn-0729.md, ../sources/sn-0730.md, ../sources/sn-0731.md, ../sources/sn-0732.md, ../sources/sn-0736.md, ../sources/sn-0740.md, ../sources/sn-0741.md, ../sources/sn-0761.md, ../sources/sn-0762.md, ../sources/sn-0764.md, ../sources/sn-0767.md, ../sources/sn-0785.md, ../sources/sn-0788.md, ../sources/sn-0792.md, ../sources/sn-0796.md, ../sources/sn-0644.md, ../sources/sn-0647.md, ../sources/sn-0650.md, ../sources/sn-0651.md, ../sources/sn-0652.md, ../sources/sn-0657.md, ../sources/sn-0673.md, ../sources/sn-0676.md, ../sources/sn-0681.md, ../sources/sn-0684.md, ../sources/sn-0500.md, ../sources/sn-0503.md, ../sources/sn-0510.md, ../sources/sn-0511.md, ../sources/sn-0513.md, ../sources/sn-0546.md, ../sources/sn-0547.md, ../sources/sn-0548.md, ../sources/sn-0549.md, ../sources/sn-0550.md, ../sources/sn-0551.md, ../sources/sn-0552.md, ../sources/sn-0553.md, ../sources/sn-0554.md, ../sources/sn-0555.md, ../sources/sn-0414.md, ../sources/sn-0420.md, ../sources/sn-0421.md, ../sources/sn-0423.md, ../sources/sn-0427.md, ../sources/sn-0430.md, ../sources/sn-0434.md, ../sources/sn-0437.md, ../sources/sn-0440.md, ../sources/sn-0441.md, ../sources/sn-0444.md, ../sources/sn-0445.md, ../sources/sn-0446.md, ../sources/sn-0447.md, ../sources/sn-0448.md, ../sources/sn-0452.md, ../sources/sn-0454.md, ../sources/sn-0471.md, ../sources/sn-0472.md, ../sources/sn-0473.md, ../sources/sn-0474.md, ../sources/sn-0475.md, ../sources/sn-0477.md, ../sources/sn-0478.md, ../sources/sn-0479.md, ../sources/sn-1091.md]
+sources: [../sources/sn-1036.md, ../sources/sn-1045.md, ../sources/sn-1046.md, ../sources/sn-1047.md, ../sources/sn-1028.md, ../sources/sn-1030.md, ../sources/sn-1031.md, ../sources/sn-1040.md, ../sources/sn-1041.md, ../sources/sn-1043.md, ../sources/sn-0901.md, ../sources/sn-0902.md, ../sources/sn-0907.md, ../sources/sn-0908.md, ../sources/sn-0911.md, ../sources/sn-0916.md, ../sources/sn-0918.md, ../sources/sn-0920.md, ../sources/sn-0922.md, ../sources/sn-0923.md, ../sources/sn-0924.md, ../sources/sn-0926.md, ../sources/sn-0927.md, ../sources/sn-0929.md, ../sources/sn-0932.md, ../sources/sn-0938.md, ../sources/sn-0941.md, ../sources/sn-0949.md, ../sources/sn-0950.md, ../sources/sn-0952.md, ../sources/sn-0955.md, ../sources/sn-0956.md, ../sources/sn-0959.md, ../sources/sn-0964.md, ../sources/sn-0967.md, ../sources/sn-0971.md, ../sources/sn-0978.md, ../sources/sn-0979.md, ../sources/sn-0803.md, ../sources/sn-0804.md, ../sources/sn-0811.md, ../sources/sn-0813.md, ../sources/sn-0831.md, ../sources/sn-0835.md, ../sources/sn-0838.md, ../sources/sn-0839.md, ../sources/sn-0840.md, ../sources/sn-0858.md, ../sources/sn-0865.md, ../sources/sn-0871.md, ../sources/sn-0875.md, ../sources/sn-0879.md, ../sources/sn-0880.md, ../sources/sn-0701.md, ../sources/sn-0703.md, ../sources/sn-0711.md, ../sources/sn-0729.md, ../sources/sn-0730.md, ../sources/sn-0731.md, ../sources/sn-0732.md, ../sources/sn-0736.md, ../sources/sn-0740.md, ../sources/sn-0741.md, ../sources/sn-0761.md, ../sources/sn-0762.md, ../sources/sn-0764.md, ../sources/sn-0767.md, ../sources/sn-0785.md, ../sources/sn-0788.md, ../sources/sn-0792.md, ../sources/sn-0796.md, ../sources/sn-0644.md, ../sources/sn-0647.md, ../sources/sn-0650.md, ../sources/sn-0651.md, ../sources/sn-0652.md, ../sources/sn-0657.md, ../sources/sn-0673.md, ../sources/sn-0676.md, ../sources/sn-0681.md, ../sources/sn-0684.md, ../sources/sn-0500.md, ../sources/sn-0503.md, ../sources/sn-0510.md, ../sources/sn-0511.md, ../sources/sn-0513.md, ../sources/sn-0546.md, ../sources/sn-0547.md, ../sources/sn-0548.md, ../sources/sn-0549.md, ../sources/sn-0550.md, ../sources/sn-0551.md, ../sources/sn-0552.md, ../sources/sn-0553.md, ../sources/sn-0554.md, ../sources/sn-0555.md, ../sources/sn-0414.md, ../sources/sn-0420.md, ../sources/sn-0421.md, ../sources/sn-0423.md, ../sources/sn-0427.md, ../sources/sn-0430.md, ../sources/sn-0434.md, ../sources/sn-0437.md, ../sources/sn-0440.md, ../sources/sn-0441.md, ../sources/sn-0444.md, ../sources/sn-0445.md, ../sources/sn-0446.md, ../sources/sn-0447.md, ../sources/sn-0448.md, ../sources/sn-0452.md, ../sources/sn-0454.md, ../sources/sn-0471.md, ../sources/sn-0472.md, ../sources/sn-0473.md, ../sources/sn-0474.md, ../sources/sn-0475.md, ../sources/sn-0477.md, ../sources/sn-0478.md, ../sources/sn-0479.md, ../sources/sn-1091.md, ../sources/sn-0317.md, ../sources/sn-0318.md, ../sources/sn-0322.md, ../sources/sn-0335.md, ../sources/sn-0346.md, ../sources/sn-0347.md, ../sources/sn-0348.md, ../sources/sn-0351.md, ../sources/sn-0352.md, ../sources/sn-0358.md, ../sources/sn-0364.md, ../sources/sn-0372.md, ../sources/sn-0385.md, ../sources/sn-0387.md, ../sources/sn-0397.md]
 ---
 
 # Apple
@@ -64,6 +64,36 @@ Goto fail bug, extensive iOS Security white paper, iMessage trust tradeoff, iClo
 Fixed Find My iPhone rate limiting after the iCloud photo leak, launched Apple Pay on tokenization, shipped iOS 8 with weak MAC randomization and the Shellshock patch for OS X, and claimed iMessage keys are not held by Apple.
 
 Capped open bug reports per researcher amid AI-generated submissions; its latest updates carried about five times the usual number of fixes (#1091).
+
+In September 2011 (episodes 316 and 317) Apple was alone among major vendors in saying nothing about DigiNotar more than a week after Microsoft, Mozilla and Google revoked its roots. Steve advised Mac users to stop using Safari until Apple responded.
+
+Apple finally responded to DigiNotar in September 2011 (episode 318) with a 188 KB Mac OS X update that removed all DigiNotar trust. Steve verified it by checking that the DigiNotar root was no longer trusted in Safari's certificate chain. iOS remained unpatched, which Steve attributed to Apple shipping only full iOS images until iOS 5's promised incremental updates.
+
+In October 2011 Apple shipped iOS 5 with incremental over-the-air updates, an iTunes update fixing 75 security flaws in the Windows version, Safari 5.1.1 and an OS X update, the same month Steve Jobs died.
+
+In January 2012 Forbes reported an Apple patent for password recovery via a laptop's charger, which would act as an extra authentication factor; Steve noted Apple patents many ideas it never ships.
+
+In 2012 researchers found that iPhones, iPads and other Apple WiFi devices, unlike Android or BlackBerry phones, broadcast the MAC addresses of previously joined access points to speed reconnection, a location privacy leak Steve expected Apple to fix in its networking stack.
+
+In 2012 Steve praised Apple's progress in iOS device security, from UI-only locking on the first iPhone to full file system encryption with hardware crypto on the iPhone 4S and iPad 2, and on-device encryption of iTunes backups. He warned that devices upgraded from iOS 3 without a wipe may lack file system encryption and that jailbreaking breaks the protections.
+
+The 2012 Flashback outbreak, about 1 percent of Macs by some reports, led Steve to argue that Macs are not fundamentally more secure than PCs now that attackers target cross-platform plug-ins like Java and browser exploits rather than open ports, and that Apple's slow Java patching was a black eye.
+
+In May 2012 Eugene Kaspersky claimed Apple was 10 years behind Microsoft on security; Steve disagreed with the timeframe, saying Apple's ecosystem, including users who believe Macs cannot get viruses, lags but benefits from having watched Microsoft learn the same lessons, and that Flashback showed what happens when Apple drags its heels.
+
+Apple's iOS 5.1.1 update in May 2012 listed only minor improvements but also fixed Safari address bar spoofing, a cross-site scripting flaw that let another domain's code run in a site's security context, and a crash-based remote code execution bug; Leo noted over-the-air updates download small deltas while iTunes downloads the full image.
+
+Apple's iOS 6 developer preview in June 2012 required explicit user permission before apps could access contacts, calendars, reminders and photos, extending the existing location prompt; Steve welcomed it after LinkedIn's calendar uploading.
+
+In August 2012 AppleCare issued a temporary iCloud password to an attacker who failed Mat Honan's security questions but supplied his billing address and the last four digits of his card, which was official Apple policy; the attacker then remotely wiped Honan's devices. After Wired reproduced it, Apple froze phone-based Apple ID resets and briefly required a device serial number.
+
+In October 2012 Steve said he found it odd that the iPhone 5 lacked NFC when about 40 million devices and nearly all new smartphones, including his BlackBerry, had it.
+
+In January 2013 (episode 385) iOS 6's Do Not Disturb feature failed to turn off on schedule after New Year's Day, just as Apple ran an ad promoting it; Steve noted Apple had New Year date bugs in the previous two years as well, and Apple said it would fix itself on January 7.
+
+In January 2013 (episode 387) Apple used its OS X plugin blacklist, the Xprotect.plist file, to declare the current and earlier Java versions unsafe as soon as the zero-day surfaced, so Safari on connected Macs stopped running Java without any user action.
+
+In March 2013 (episode 397) Apple both suffered an embarrassing iForgot password-reset bypass and launched two-step verification for Apple IDs, delivering codes via Find My iPhone (or SMS), issuing a 14-character recovery key to print and store, and removing support staff's ability to reset passwords, closing the social-engineering route used against Mat Honan. Leo enabled it immediately.
 
 # Related
 
@@ -237,6 +267,21 @@ Capped open bug reports per researcher amid AI-generated submissions; its latest
 * [SN 0478 - Poodle Bites](../sources/sn-0478.md)
 * [SN 0479 - Listener Feedback #199](../sources/sn-0479.md)
 * [SN 1091 - The Post-Black Hat State of AI](../sources/sn-1091.md)
+* [SN 0317 - TCP Part 1 - Getting Connected](../sources/sn-0317.md)
+* [SN 0318 - Listener Feedback #126](../sources/sn-0318.md)
+* [SN 0322 - Listener Feedback #128](../sources/sn-0322.md)
+* [SN 0335 - WiFi Protected (In)Security](../sources/sn-0335.md)
+* [SN 0346 - Listener Feedback #140](../sources/sn-0346.md)
+* [SN 0347 - iOS Password Mis-Managers](../sources/sn-0347.md)
+* [SN 0348 - Listener Feedback #141](../sources/sn-0348.md)
+* [SN 0351 - Three Hybrid Cloud Solutions](../sources/sn-0351.md)
+* [SN 0352 - Listener Feedback #143](../sources/sn-0352.md)
+* [SN 0358 - Listener Feedback #146](../sources/sn-0358.md)
+* [SN 0364 - Mat Honan's Weekend](../sources/sn-0364.md)
+* [SN 0372 - NFC - Near Field Communications](../sources/sn-0372.md)
+* [SN 0385 - Listener Feedback #158](../sources/sn-0385.md)
+* [SN 0387 - Listener Feedback #159](../sources/sn-0387.md)
+* [SN 0397 - Listener Feedback #164](../sources/sn-0397.md)
 
 # Citations
 
@@ -362,3 +407,18 @@ Capped open bug reports per researcher amid AI-generated submissions; its latest
 [120] [SN 0478 - Poodle Bites](../sources/sn-0478.md)
 [121] [SN 0479 - Listener Feedback #199](../sources/sn-0479.md)
 [122] [SN 1091 - The Post-Black Hat State of AI](../sources/sn-1091.md)
+[123] [SN 0317 - TCP Part 1 - Getting Connected](../sources/sn-0317.md)
+[124] [SN 0318 - Listener Feedback #126](../sources/sn-0318.md)
+[125] [SN 0322 - Listener Feedback #128](../sources/sn-0322.md)
+[126] [SN 0335 - WiFi Protected (In)Security](../sources/sn-0335.md)
+[127] [SN 0346 - Listener Feedback #140](../sources/sn-0346.md)
+[128] [SN 0347 - iOS Password Mis-Managers](../sources/sn-0347.md)
+[129] [SN 0348 - Listener Feedback #141](../sources/sn-0348.md)
+[130] [SN 0351 - Three Hybrid Cloud Solutions](../sources/sn-0351.md)
+[131] [SN 0352 - Listener Feedback #143](../sources/sn-0352.md)
+[132] [SN 0358 - Listener Feedback #146](../sources/sn-0358.md)
+[133] [SN 0364 - Mat Honan's Weekend](../sources/sn-0364.md)
+[134] [SN 0372 - NFC - Near Field Communications](../sources/sn-0372.md)
+[135] [SN 0385 - Listener Feedback #158](../sources/sn-0385.md)
+[136] [SN 0387 - Listener Feedback #159](../sources/sn-0387.md)
+[137] [SN 0397 - Listener Feedback #164](../sources/sn-0397.md)

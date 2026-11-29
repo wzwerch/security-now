@@ -4,10 +4,10 @@ title: "Key escrow"
 description: "Storing recovery or unlock keys with a provider."
 aliases: ["lawful access keys"]
 tags: [crypto, policy, security-now]
-timestamp: 2026-11-15T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0503.md, ../sources/sn-0506.md, ../sources/sn-0510.md, ../sources/sn-0535.md, ../sources/sn-0539.md, ../sources/sn-0541.md, ../sources/sn-0491.md, ../sources/sn-0492.md]
+sources: [../sources/sn-0503.md, ../sources/sn-0506.md, ../sources/sn-0510.md, ../sources/sn-0535.md, ../sources/sn-0539.md, ../sources/sn-0541.md, ../sources/sn-0491.md, ../sources/sn-0492.md, ../sources/sn-0352.md]
 ---
 
 # Key escrow
@@ -19,6 +19,8 @@ Blaze's testimony stressed new failure points; Admiral Rogers floated split-key 
 Steve distinguished per-device random keys held by a vendor from a single master backdoor; both create a high-value target. Microsoft's automatic disk-key upload is a deployed example.
 
 Steve argued this does not weaken the cryptography itself, only adds key management burden and policy risk; Skipjack is the precedent, and he says realistic legislation would make vendors keep ghost keys.
+
+In 2012 a listener's professor claimed the U.S. government holds a master key that cracks all 128-bit encryption; Steve called it patently false because modern algorithms like AES are open and publicly vetted, unlike the secret, escrowed Clipper chip of the 1990s.
 
 # Related
 
@@ -38,6 +40,7 @@ Steve argued this does not weaken the cryptography itself, only adds key managem
 * [SN 0541 - New Year's News](../sources/sn-0541.md)
 * [SN 0491 - Cryptographic Backdoors](../sources/sn-0491.md)
 * [SN 0492 - Listener Feedback #205](../sources/sn-0492.md)
+* [SN 0352 - Listener Feedback #143](../sources/sn-0352.md)
 
 # Citations
 
@@ -49,3 +52,4 @@ Steve argued this does not weaken the cryptography itself, only adds key managem
 [6] [SN 0541 - New Year's News](../sources/sn-0541.md)
 [7] [SN 0491 - Cryptographic Backdoors](../sources/sn-0491.md)
 [8] [SN 0492 - Listener Feedback #205](../sources/sn-0492.md)
+[9] [SN 0352 - Listener Feedback #143](../sources/sn-0352.md)

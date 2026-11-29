@@ -4,10 +4,10 @@ title: "Side-channel attack"
 description: "Extracting secrets from physical or microarchitectural behaviour rather than from the algorithm."
 aliases: ["timing attack"]
 tags: [cpu, cryptanalysis, crypto, cryptography, hardware, research, side-channel]
-timestamp: 2026-11-15T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1046.md, ../sources/sn-1048.md, ../sources/sn-0908.md, ../sources/sn-0910.md, ../sources/sn-0916.md, ../sources/sn-0921.md, ../sources/sn-0928.md, ../sources/sn-0929.md, ../sources/sn-0934.md, ../sources/sn-0942.md, ../sources/sn-0967.md, ../sources/sn-0970.md, ../sources/sn-0971.md, ../sources/sn-0991.md, ../sources/sn-0992.md, ../sources/sn-0877.md, ../sources/sn-0880.md, ../sources/sn-0882.md, ../sources/sn-0884.md, ../sources/sn-0705.md, ../sources/sn-0710.md, ../sources/sn-0600.md, ../sources/sn-0601.md, ../sources/sn-0608.md, ../sources/sn-0611.md, ../sources/sn-0645.md, ../sources/sn-0649.md, ../sources/sn-0651.md, ../sources/sn-0653.md, ../sources/sn-0532.md, ../sources/sn-0541.md, ../sources/sn-0411.md, ../sources/sn-0433.md, ../sources/sn-0435.md]
+sources: [../sources/sn-1046.md, ../sources/sn-1048.md, ../sources/sn-0908.md, ../sources/sn-0910.md, ../sources/sn-0916.md, ../sources/sn-0921.md, ../sources/sn-0928.md, ../sources/sn-0929.md, ../sources/sn-0934.md, ../sources/sn-0942.md, ../sources/sn-0967.md, ../sources/sn-0970.md, ../sources/sn-0971.md, ../sources/sn-0991.md, ../sources/sn-0992.md, ../sources/sn-0877.md, ../sources/sn-0880.md, ../sources/sn-0882.md, ../sources/sn-0884.md, ../sources/sn-0705.md, ../sources/sn-0710.md, ../sources/sn-0600.md, ../sources/sn-0601.md, ../sources/sn-0608.md, ../sources/sn-0611.md, ../sources/sn-0645.md, ../sources/sn-0649.md, ../sources/sn-0651.md, ../sources/sn-0653.md, ../sources/sn-0532.md, ../sources/sn-0541.md, ../sources/sn-0411.md, ../sources/sn-0433.md, ../sources/sn-0435.md, ../sources/sn-0324.md, ../sources/sn-0328.md, ../sources/sn-0355.md]
 ---
 
 # Side-channel attack
@@ -39,6 +39,12 @@ Smartwatch motion data revealed typed digits, and Sniffly inferred browsing hist
 Dropmire fax bugging example.
 
 Acoustic RSA key extraction at four metres, chassis-potential variants, cloud cache timing; Bernstein-style constant-flow crypto as defence.
+
+In 2011 Steve used the iPhone keystroke-vibration research to explain side channels, noting that modern ciphers and hashes are now judged on whether their power draw or timing varies with key material. A listener at CCS reported the attack only worked with the phone in a fixed spot on a wooden desk in a quiet room.
+
+In 2011 Steve offered a favorite analogy for side channels: a safecracker listening with a stethoscope as each notched disk lines up, recovering a combination digit by digit just as researchers recovered a triple-DES smart card key from its power consumption.
+
+In 2012 Steve described a new kind of side channel: global TCP stack counters readable by any app through Linux's /proc file system (InSegs, InErrs, PAWSEstab) let sandboxed Android malware learn about other apps' connections, which University of Michigan researchers used to hijack TCP sessions; he compared it with timing leaks in crypto, which AES was chosen to avoid.
 
 # Related
 
@@ -95,6 +101,9 @@ Acoustic RSA key extraction at four metres, chassis-potential variants, cloud ca
 * [SN 0411 - Listener Feedback #171](../sources/sn-0411.md)
 * [SN 0433 - BULLRUN: Breaking SSL](../sources/sn-0433.md)
 * [SN 0435 - Listener Feedback #180](../sources/sn-0435.md)
+* [SN 0324 - Listener Feedback #129](../sources/sn-0324.md)
+* [SN 0328 - Listener Feedback #131](../sources/sn-0328.md)
+* [SN 0355 - Poking Holes in TCP](../sources/sn-0355.md)
 
 # Citations
 
@@ -132,3 +141,6 @@ Acoustic RSA key extraction at four metres, chassis-potential variants, cloud ca
 [32] [SN 0411 - Listener Feedback #171](../sources/sn-0411.md)
 [33] [SN 0433 - BULLRUN: Breaking SSL](../sources/sn-0433.md)
 [34] [SN 0435 - Listener Feedback #180](../sources/sn-0435.md)
+[35] [SN 0324 - Listener Feedback #129](../sources/sn-0324.md)
+[36] [SN 0328 - Listener Feedback #131](../sources/sn-0328.md)
+[37] [SN 0355 - Poking Holes in TCP](../sources/sn-0355.md)

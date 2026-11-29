@@ -4,10 +4,10 @@ title: "Coordinated disclosure"
 description: "Practice of privately reporting vulnerabilities before publication."
 aliases: ["responsible disclosure"]
 tags: [disclosure, security]
-timestamp: 2026-11-22T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1082.md, ../sources/sn-1085.md, ../sources/sn-1086.md, ../sources/sn-0936.md, ../sources/sn-0942.md, ../sources/sn-0964.md, ../sources/sn-0965.md, ../sources/sn-0966.md, ../sources/sn-0969.md, ../sources/sn-0970.md, ../sources/sn-0993.md, ../sources/sn-0994.md, ../sources/sn-0865.md, ../sources/sn-0648.md, ../sources/sn-0654.md, ../sources/sn-0655.md, ../sources/sn-0656.md, ../sources/sn-0490.md, ../sources/sn-0492.md, ../sources/sn-0495.md, ../sources/sn-1102.md]
+sources: [../sources/sn-1082.md, ../sources/sn-1085.md, ../sources/sn-1086.md, ../sources/sn-0936.md, ../sources/sn-0942.md, ../sources/sn-0964.md, ../sources/sn-0965.md, ../sources/sn-0966.md, ../sources/sn-0969.md, ../sources/sn-0970.md, ../sources/sn-0993.md, ../sources/sn-0994.md, ../sources/sn-0865.md, ../sources/sn-0648.md, ../sources/sn-0654.md, ../sources/sn-0655.md, ../sources/sn-0656.md, ../sources/sn-0490.md, ../sources/sn-0492.md, ../sources/sn-0495.md, ../sources/sn-1102.md, ../sources/sn-0360.md]
 ---
 
 # Coordinated disclosure
@@ -29,6 +29,8 @@ Debate sparked by CTS Labs' 24-hour notice and Dropbox's policy.
 Google Project Zero's 90-day rule collided with Microsoft's monthly cycle; in February 2015 it added a 14-day grace period.
 
 PHP2Shell's two-month embargo collapsed two days early through a CVE leak, an accidental video and Chainguard; OpenAI proposed a five-stage coordination framework (#1102).
+
+In 2012 (episode 360) a listener described how viaForensics found that PayPal's mobile app did not validate certificates and PayPal ignored it until shown a video. Steve advised individuals to hand findings to a reputable security firm, while Leo cited Adrian Lamo and Randal Schwartz as examples of how direct reporting can lead to prosecution.
 
 # Related
 
@@ -68,6 +70,7 @@ PHP2Shell's two-month embargo collapsed two days early through a CVE leak, an ac
 * [SN 0492 - Listener Feedback #205](../sources/sn-0492.md)
 * [SN 0495 - HTTP/2](../sources/sn-0495.md)
 * [SN 1102 - A Strategic Plug Pull](../sources/sn-1102.md)
+* [SN 0360 - Listener Feedback #147](../sources/sn-0360.md)
 
 # Citations
 
@@ -92,3 +95,4 @@ PHP2Shell's two-month embargo collapsed two days early through a CVE leak, an ac
 [19] [SN 0492 - Listener Feedback #205](../sources/sn-0492.md)
 [20] [SN 0495 - HTTP/2](../sources/sn-0495.md)
 [21] [SN 1102 - A Strategic Plug Pull](../sources/sn-1102.md)
+[22] [SN 0360 - Listener Feedback #147](../sources/sn-0360.md)

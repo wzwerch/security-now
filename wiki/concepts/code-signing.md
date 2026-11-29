@@ -3,10 +3,10 @@ type: Concept
 title: "Code signing"
 description: "Cryptographically signing software to prove publisher identity and integrity."
 tags: [pki, security, windows]
-timestamp: 2026-10-09T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1034.md, ../sources/sn-1048.md, ../sources/sn-1059.md, ../sources/sn-1060.md, ../sources/sn-1070.md, ../sources/sn-1065.md, ../sources/sn-1066.md, ../sources/sn-1067.md, ../sources/sn-1076.md, ../sources/sn-1077.md, ../sources/sn-0926.md, ../sources/sn-0938.md, ../sources/sn-0940.md, ../sources/sn-0978.md, ../sources/sn-0883.md, ../sources/sn-0884.md, ../sources/sn-0707.md, ../sources/sn-0711.md, ../sources/sn-0636.md, ../sources/sn-0640.md, ../sources/sn-0652.md]
+sources: [../sources/sn-1034.md, ../sources/sn-1048.md, ../sources/sn-1059.md, ../sources/sn-1060.md, ../sources/sn-1070.md, ../sources/sn-1065.md, ../sources/sn-1066.md, ../sources/sn-1067.md, ../sources/sn-1076.md, ../sources/sn-1077.md, ../sources/sn-0926.md, ../sources/sn-0938.md, ../sources/sn-0940.md, ../sources/sn-0978.md, ../sources/sn-0883.md, ../sources/sn-0884.md, ../sources/sn-0707.md, ../sources/sn-0711.md, ../sources/sn-0636.md, ../sources/sn-0640.md, ../sources/sn-0652.md, ../sources/sn-0356.md]
 ---
 
 # Code signing
@@ -32,6 +32,8 @@ A new EV certificate triggered SmartScreen until it gained reputation; ShadowHam
 Signed malware is common and many antivirus products do not verify signatures.
 
 Fraudulently obtained but valid certificates cost $300 to $1,600 on underground markets.
+
+The 2012 Flame discovery showed that Microsoft Terminal Server licensing certificates, which chained to Microsoft's root authority, were accepted by Windows as code-signing certificates; Steve wondered whether that was a mistake or an arranged path with plausible deniability, and Microsoft revoked the three certificates involved.
 
 # Related
 
@@ -71,6 +73,7 @@ Fraudulently obtained but valid certificates cost $300 to $1,600 on underground 
 * [SN 636 - ROCA Pain](../sources/sn-0636.md)
 * [SN 640 - More News and Feedback](../sources/sn-0640.md)
 * [SN 652 - WebAssembly](../sources/sn-0652.md)
+* [SN 0356 - Listener Feedback #145](../sources/sn-0356.md)
 
 # Citations
 
@@ -95,3 +98,4 @@ Fraudulently obtained but valid certificates cost $300 to $1,600 on underground 
 [19] [SN 636 - ROCA Pain](../sources/sn-0636.md)
 [20] [SN 640 - More News and Feedback](../sources/sn-0640.md)
 [21] [SN 652 - WebAssembly](../sources/sn-0652.md)
+[22] [SN 0356 - Listener Feedback #145](../sources/sn-0356.md)

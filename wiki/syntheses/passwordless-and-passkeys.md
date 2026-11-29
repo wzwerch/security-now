@@ -3,10 +3,10 @@ type: Synthesis
 title: "Passwordless authentication and passkeys"
 description: "Evolving passkey ecosystem, lock-in worries and vendor roadmaps."
 tags: [authentication, passkeys, security-now]
-timestamp: 2026-10-09T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-0874.md, ../sources/sn-0875.md, ../sources/sn-0876.md, ../sources/sn-0877.md, ../sources/sn-0883.md, ../sources/sn-0922.md, ../sources/sn-0925.md, ../sources/sn-0993.md, ../sources/sn-0996.md, ../sources/sn-0997.md, ../sources/sn-1021.md, ../sources/sn-1024.md, ../sources/sn-1035.md]
+sources: [../sources/sn-0874.md, ../sources/sn-0875.md, ../sources/sn-0876.md, ../sources/sn-0877.md, ../sources/sn-0883.md, ../sources/sn-0922.md, ../sources/sn-0925.md, ../sources/sn-0993.md, ../sources/sn-0996.md, ../sources/sn-0997.md, ../sources/sn-1021.md, ../sources/sn-1024.md, ../sources/sn-1035.md, ../sources/sn-0388.md]
 ---
 
 # Passwordless authentication and passkeys
@@ -17,6 +17,8 @@ Evolving passkey ecosystem, lock-in worries and vendor roadmaps.
 
 # Timeline
 
+
+* **#388 (2013-01-23)** — Google's 'Authentication at Scale' paper and its YubiKey experiments in Chrome point to hardware tokens as a password replacement. ([source](../sources/sn-0388.md))
 * **#874 (2022-06-07)** — Steve criticizes FIDO2 passkeys for needing vendor cloud sync and lock-in, contrasting SQRL's deterministic per-site keys. ([source](../sources/sn-0874.md))
 * **#875 (2022-06-14)** — Apple's WWDC session described iCloud Keychain sync and AirDrop sharing only; WebAuthn server adoption will take years. ([source](../sources/sn-0875.md))
 * **#876 (2022-06-21)** — FIDO Alliance confirms bulk export is a future item; LastPass and Bitwarden plans are vague. ([source](../sources/sn-0876.md))
@@ -55,3 +57,4 @@ Evolving passkey ecosystem, lock-in worries and vendor roadmaps.
 [11] [SN 1021 - Device Bound Session Credentials](../sources/sn-1021.md)
 [12] [SN 1024 - Don't Blame Signal](../sources/sn-1024.md)
 [13] [SN 1035 - Cloudflare's 1.1.1.1 Outage](../sources/sn-1035.md)
+[14] [SN 0388 - Memory Hard Problems](../sources/sn-0388.md)

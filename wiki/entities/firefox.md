@@ -5,10 +5,10 @@ description: "Mozilla's browser; its Strict tracking protection did not block al
 aliases: ["Mozilla Firefox"]
 entity_type: software
 tags: [browser, browsers, cookies, mozilla, privacy, security-now]
-timestamp: 2026-11-22T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 domain: [security]
 status: active
-sources: [../sources/sn-1000.md, ../sources/sn-1013.md, ../sources/sn-1015.md, ../sources/sn-1017.md, ../sources/sn-1042.md, ../sources/sn-1044.md, ../sources/sn-1069.md, ../sources/sn-1075.md, ../sources/sn-1077.md, ../sources/sn-1080.md, ../sources/sn-0930.md, ../sources/sn-0934.md, ../sources/sn-0935.md, ../sources/sn-0942.md, ../sources/sn-0943.md, ../sources/sn-0950.md, ../sources/sn-0953.md, ../sources/sn-0985.md, ../sources/sn-0986.md, ../sources/sn-0988.md, ../sources/sn-0995.md, ../sources/sn-0996.md, ../sources/sn-0999.md, ../sources/sn-0801.md, ../sources/sn-0808.md, ../sources/sn-0811.md, ../sources/sn-0875.md, ../sources/sn-0876.md, ../sources/sn-0877.md, ../sources/sn-0878.md, ../sources/sn-0880.md, ../sources/sn-0700.md, ../sources/sn-0705.md, ../sources/sn-0709.md, ../sources/sn-0711.md, ../sources/sn-0713.md, ../sources/sn-0716.md, ../sources/sn-0720.md, ../sources/sn-0722.md, ../sources/sn-0723.md, ../sources/sn-0724.md, ../sources/sn-0731.md, ../sources/sn-0732.md, ../sources/sn-0734.md, ../sources/sn-0737.md, ../sources/sn-0738.md, ../sources/sn-0740.md, ../sources/sn-0759.md, ../sources/sn-0761.md, ../sources/sn-0762.md, ../sources/sn-0766.md, ../sources/sn-0768.md, ../sources/sn-0770.md, ../sources/sn-0600.md, ../sources/sn-0602.md, ../sources/sn-0608.md, ../sources/sn-0613.md, ../sources/sn-0645.md, ../sources/sn-0646.md, ../sources/sn-0649.md, ../sources/sn-0652.md, ../sources/sn-0656.md, ../sources/sn-0657.md, ../sources/sn-0658.md, ../sources/sn-0659.md, ../sources/sn-0662.md, ../sources/sn-0665.md, ../sources/sn-0673.md, ../sources/sn-0674.md, ../sources/sn-0678.md, ../sources/sn-0679.md, ../sources/sn-0681.md, ../sources/sn-0685.md, ../sources/sn-0500.md, ../sources/sn-0501.md, ../sources/sn-0502.md, ../sources/sn-0503.md, ../sources/sn-0505.md, ../sources/sn-0506.md, ../sources/sn-0509.md, ../sources/sn-0512.md, ../sources/sn-0514.md, ../sources/sn-0515.md, ../sources/sn-0520.md, ../sources/sn-0522.md, ../sources/sn-0524.md, ../sources/sn-0526.md, ../sources/sn-0542.md, ../sources/sn-0544.md, ../sources/sn-0552.md, ../sources/sn-0555.md, ../sources/sn-0405.md, ../sources/sn-0410.md, ../sources/sn-0411.md, ../sources/sn-0428.md, ../sources/sn-0434.md, ../sources/sn-0437.md, ../sources/sn-0441.md, ../sources/sn-0443.md, ../sources/sn-0447.md, ../sources/sn-0453.md, ../sources/sn-0454.md, ../sources/sn-0475.md, ../sources/sn-0477.md, ../sources/sn-0482.md, ../sources/sn-1095.md, ../sources/sn-1099.md, ../sources/sn-1104.md]
+sources: [../sources/sn-1000.md, ../sources/sn-1013.md, ../sources/sn-1015.md, ../sources/sn-1017.md, ../sources/sn-1042.md, ../sources/sn-1044.md, ../sources/sn-1069.md, ../sources/sn-1075.md, ../sources/sn-1077.md, ../sources/sn-1080.md, ../sources/sn-0930.md, ../sources/sn-0934.md, ../sources/sn-0935.md, ../sources/sn-0942.md, ../sources/sn-0943.md, ../sources/sn-0950.md, ../sources/sn-0953.md, ../sources/sn-0985.md, ../sources/sn-0986.md, ../sources/sn-0988.md, ../sources/sn-0995.md, ../sources/sn-0996.md, ../sources/sn-0999.md, ../sources/sn-0801.md, ../sources/sn-0808.md, ../sources/sn-0811.md, ../sources/sn-0875.md, ../sources/sn-0876.md, ../sources/sn-0877.md, ../sources/sn-0878.md, ../sources/sn-0880.md, ../sources/sn-0700.md, ../sources/sn-0705.md, ../sources/sn-0709.md, ../sources/sn-0711.md, ../sources/sn-0713.md, ../sources/sn-0716.md, ../sources/sn-0720.md, ../sources/sn-0722.md, ../sources/sn-0723.md, ../sources/sn-0724.md, ../sources/sn-0731.md, ../sources/sn-0732.md, ../sources/sn-0734.md, ../sources/sn-0737.md, ../sources/sn-0738.md, ../sources/sn-0740.md, ../sources/sn-0759.md, ../sources/sn-0761.md, ../sources/sn-0762.md, ../sources/sn-0766.md, ../sources/sn-0768.md, ../sources/sn-0770.md, ../sources/sn-0600.md, ../sources/sn-0602.md, ../sources/sn-0608.md, ../sources/sn-0613.md, ../sources/sn-0645.md, ../sources/sn-0646.md, ../sources/sn-0649.md, ../sources/sn-0652.md, ../sources/sn-0656.md, ../sources/sn-0657.md, ../sources/sn-0658.md, ../sources/sn-0659.md, ../sources/sn-0662.md, ../sources/sn-0665.md, ../sources/sn-0673.md, ../sources/sn-0674.md, ../sources/sn-0678.md, ../sources/sn-0679.md, ../sources/sn-0681.md, ../sources/sn-0685.md, ../sources/sn-0500.md, ../sources/sn-0501.md, ../sources/sn-0502.md, ../sources/sn-0503.md, ../sources/sn-0505.md, ../sources/sn-0506.md, ../sources/sn-0509.md, ../sources/sn-0512.md, ../sources/sn-0514.md, ../sources/sn-0515.md, ../sources/sn-0520.md, ../sources/sn-0522.md, ../sources/sn-0524.md, ../sources/sn-0526.md, ../sources/sn-0542.md, ../sources/sn-0544.md, ../sources/sn-0552.md, ../sources/sn-0555.md, ../sources/sn-0405.md, ../sources/sn-0410.md, ../sources/sn-0411.md, ../sources/sn-0428.md, ../sources/sn-0434.md, ../sources/sn-0437.md, ../sources/sn-0441.md, ../sources/sn-0443.md, ../sources/sn-0447.md, ../sources/sn-0453.md, ../sources/sn-0454.md, ../sources/sn-0475.md, ../sources/sn-0477.md, ../sources/sn-0482.md, ../sources/sn-1095.md, ../sources/sn-1099.md, ../sources/sn-1104.md, ../sources/sn-0301.md, ../sources/sn-0303.md, ../sources/sn-0306.md, ../sources/sn-0307.md, ../sources/sn-0314.md, ../sources/sn-0316.md, ../sources/sn-0323.md, ../sources/sn-0325.md, ../sources/sn-0327.md, ../sources/sn-0328.md, ../sources/sn-0332.md, ../sources/sn-0333.md, ../sources/sn-0334.md, ../sources/sn-0343.md, ../sources/sn-0345.md, ../sources/sn-0347.md, ../sources/sn-0350.md, ../sources/sn-0351.md, ../sources/sn-0352.md, ../sources/sn-0354.md, ../sources/sn-0357.md, ../sources/sn-0358.md, ../sources/sn-0360.md, ../sources/sn-0361.md, ../sources/sn-0363.md, ../sources/sn-0379.md, ../sources/sn-0386.md, ../sources/sn-0389.md, ../sources/sn-0392.md, ../sources/sn-0397.md, ../sources/sn-0398.md, ../sources/sn-0399.md]
 ---
 
 # Firefox
@@ -68,6 +68,70 @@ Firefox 155 added an AI "Smart Window" using Gemini, Qwen or Mistral models, whi
 Firefox 157 fixed 38 high-impact vulnerabilities, many use-after-free bugs and sandbox escapes (#1099).
 
 GPT-6 Cyber found 81 new high-severity Firefox vulnerabilities despite earlier AI audits (#1104).
+
+In May 2011 (episode 301) Mozilla planned to retire Firefox 3.5, still used by 12 million people. On June 21, the day Firefox 5 shipped, 3.5.19 users would be silently background-updated to 3.6.18. That would be Mozilla's first automatic major-version update, and it depended on fixing Bug 650030.
+
+In June 2011 (episode 303) Firefox nightly builds gained about:permissions, a per-site panel for controlling password storage, location sharing, cookies, pop-ups and offline storage. A listener also recommended the QuickJava add-on for toggling Java and JavaScript.
+
+Firefox 5 shipped ahead of schedule on June 21, 2011 (episode 306). It fixed five remote code execution flaws, including several WebGL crashes, and put Do Not Track first on the Privacy tab. Firefox 4.0.x users were offered 5 rather than further 4.x updates, and major-version upgrades still asked the user's consent.
+
+In June 2011 (episode 307) Mozilla announced plans to render PDFs natively in Firefox with PDF.js, first as an extension and eventually built in. Mozilla said it would be a security improvement because PDF.js uses only safe web languages, with no native code to exploit.
+
+In August 2011 (episode 314) Mozilla said Firefox 7 would use 20 to 30 percent less memory, sometimes 50 percent, thanks to the MemShrink project. It would also stop showing version numbers in the About box, leaving them at about:support, and from the Aurora channel on would require explicit user approval for add-ons installed by third-party software. Steve, running about 50 tabs, had noticed memory never being recovered after closing tabs.
+
+Firefox 6.0.1 (September 2011, episode 316) stopped trusting DigiNotar. Certificates issued during the believed compromise window cannot be overridden, while other DigiNotar certificates bring a warning the user may click past. Steve called it a softer approach than Microsoft's and Google's.
+
+In October 2011 Steve rolled back to Firefox 3.6.23, still maintained by Mozilla, because versions 4 through 6 grew to 1.6GB of memory overnight with many tabs open; he considered switching to Chrome but preferred Firefox's side tabs and NoScript.
+
+In November 2011 a listener confirmed Firefox 7.0.1 still grew to about 800MB overnight, and another recommended the Memory Fox add-on; Steve argued a browser reaching 1.5GB was egregious slop, not reasonable use of free RAM, in a debate with Leo.
+
+Firefox 8, released in November 2011, fixed seven security flaws, four critical and exploitable through drive-by downloads, added an optional Twitter search and required user approval for add-ons installed by third-party software. Mozilla said add-ons were to blame for memory bloat, but Steve stayed on Firefox 3.
+
+In November 2011 Steve watched Firefox's memory grow steadily in Task Manager until he closed an open PDF, suggesting PDF viewing as one cause of the bloat; a listener reported Firefox 4 at 4.6GB with about 85 tabs open.
+
+In December 2011 Mozilla announced background automatic updates for Firefox 12, due April 24, 2012; Steve, still on Firefox 3.6, was bemused that version 9 had arrived and noted the rapid major-version numbering.
+
+In December 2011 Mozilla released Firefox 9, claiming 36 percent faster JavaScript and fixing security issues, followed a day later by 9.0.1 after the initial release crashed some computers; Thunderbird 9 shipped alongside.
+
+In January 2012 a listener reported Firefox 9.0.1 held 30 tabs for 10 days at 200MB, but Steve noted that Mozilla could no longer link Firefox on 32-bit Windows build machines even with the /3gb switch and was backing out code and moving to 64-bit builds, which he called bloat with no end.
+
+In March 2012 listeners reported that SPDY could be enabled in Firefox 11 through about:config and was expected to be on by default in Firefox 13.
+
+In March 2012 Steve finally moved from Firefox 3 to Firefox 11, saying memory leaks were finally fixed, and enabled SPDY via about:config. He also pointed out network.cookie.thirdparty.sessionOnly, which keeps third-party cookies only for the session so they are never written to disk.
+
+In April 2012 Steve pointed to Mozilla's AreWeSlimYet.com, which charts Firefox's memory consumption across versions, as evidence of the effort that made him comfortable upgrading to Firefox 11.
+
+Firefox 12 (April 2012) added an on-demand Windows service with system privileges so Firefox can update without a User Account Control prompt, which Steve hoped Mozilla had secured; Firefox 13 was to bring seamless background updates. Mozilla's JavaScript pdf.js viewer also arrived but Steve found it too slow and stayed with the Sumatra PDF plug-in.
+
+In May 2012 Firefox 13, then in beta, enabled SPDY by default, joining Chrome, and Mozilla began proactively disabling outdated vulnerable Java versions so users had to update Java to use it.
+
+In May 2012 Mozilla fixed a class of memory leaks caused by add-ons holding resources in the chrome privilege zone after pages closed (bug 695480), cutting leaks in its test suite by 80 percent without add-on authors needing to change anything.
+
+In 2012 listeners shared Firefox tips: running PortableApps Firefox from a Dropbox folder syncs tabs and history across machines, and the Cookie Whitelist With Buttons add-on replaces the broken Permit Cookies add-on by surfacing Firefox's own cookie whitelist on toolbar buttons.
+
+In June 2012 Mozilla announced per-site opt-in activation of plug-ins, in beta in Firefox 14 and targeted for version 16, bringing NoScript-like control into the browser because outdated plug-ins drive so many exploits.
+
+In June 2012 Firefox 13.0.1 fixed a conflict between the new sandboxing for Flash and the RealPlayer Browser Record add-on that had broken the latest Flash.
+
+In July 2012 Steve was surprised to learn that Firefox, since version 4, restores logged-in session cookies after a normal shutdown; he recommended changing browser.sessionstore.privacy_level to 2.
+
+Firefox 13 (June 2012) enabled SPDY and most-visited thumbnails; Firefox 14 (July 2012) made AwesomeBar Google searches use HTTPS, added Mac OS X Lion full-screen and shipped a disabled click-to-play plugin option (plugins.click_to_play) targeted for Firefox 16.
+
+Computerworld reported in 2012 that one week after Firefox 14's release, 46 percent of all Mozilla browsers were already on it, a result of background updates.
+
+Firefox 17 (November 2012) moved click-to-play into the release channel, blocking outdated or vulnerable plugins such as old Flash, Adobe Reader and Silverlight until the user clicks; added a social API with Facebook Messenger support; supported the HTML5 iframe sandbox attribute; dropped Mac OS X 10.5; and claimed more than 20 performance improvements.
+
+Firefox 18 (January 2013, episode 386) brought a new JavaScript JIT (transcribed as 'IronMonkey') about 25 percent faster, which optimizes an intermediate language before generating machine code; preliminary WebRTC support; full Retina display support on Macs; and on Android, search suggestions over a secure channel and a malicious-site warning system.
+
+Episode 389 (2013) noted that Firefox, unlike IE and Chrome, uses its own NSS security library with its own fully populated certificate authority store.
+
+Firefox 19 (February 2013, episode 392) made its built-in PDF viewer the default, replacing Steve's Sumatra PDF plugin and offering to render with an alternative if a page looked wrong.
+
+In episode 397 (2013) Steve reported Firefox 22 nightlies adding the OdinMonkey ahead-of-time compiler for asm.js code, while he stayed on stable Firefox 19 with his 88 open tabs.
+
+Firefox 20 (April 2013, episode 398) added per-window private browsing marked by a mask icon, a redesigned download manager, the ability to stop hung plugins individually, more ECMAScript 6 support, a JavaScript profiler and getUserMedia access to the camera and microphone; Steve found telemetry opt-in and crash reporting on by default.
+
+In episode 399 (2013) Steve noted Firefox 23's schedule (pre-beta May 17, release August 6) and its default blocking of active mixed content on secure pages.
 
 # Related
 
@@ -209,6 +273,38 @@ GPT-6 Cyber found 81 new high-severity Firefox vulnerabilities despite earlier A
 * [SN 1095 - AI-Driven Expertise Loss](../sources/sn-1095.md)
 * [SN 1099 - An Alien Mind](../sources/sn-1099.md)
 * [SN 1104 - The Hole in OpenSSH](../sources/sn-1104.md)
+* [SN 0301 - Going Random, Part 2 of 2](../sources/sn-0301.md)
+* [SN 0303 - Password Haystacks](../sources/sn-0303.md)
+* [SN 0306 - Listener Feedback #120](../sources/sn-0306.md)
+* [SN 0307 - The Future of Identity](../sources/sn-0307.md)
+* [SN 0314 - Listener Feedback #124](../sources/sn-0314.md)
+* [SN 0316 - Listener Feedback #125](../sources/sn-0316.md)
+* [SN 0323 - TCP Pt. 2 - Attacking TCP](../sources/sn-0323.md)
+* [SN 0325 - TCP Pt. 3 - Necessary Refinements](../sources/sn-0325.md)
+* [SN 0327 - Internet Privacy Update](../sources/sn-0327.md)
+* [SN 0328 - Listener Feedback #131](../sources/sn-0328.md)
+* [SN 0332 - Listener Feedback #133](../sources/sn-0332.md)
+* [SN 0333 - Holiday Science Fiction Special Edition](../sources/sn-0333.md)
+* [SN 0334 - Listener Feedback #134](../sources/sn-0334.md)
+* [SN 0343 - HTTP & SPDY](../sources/sn-0343.md)
+* [SN 0345 - Buffer Bloat](../sources/sn-0345.md)
+* [SN 0347 - iOS Password Mis-Managers](../sources/sn-0347.md)
+* [SN 0350 - Q&A #142 / Cloud Security](../sources/sn-0350.md)
+* [SN 0351 - Three Hybrid Cloud Solutions](../sources/sn-0351.md)
+* [SN 0352 - Listener Feedback #143](../sources/sn-0352.md)
+* [SN 0354 - Listener Feedback #144](../sources/sn-0354.md)
+* [SN 0357 - Flame On!](../sources/sn-0357.md)
+* [SN 0358 - Listener Feedback #146](../sources/sn-0358.md)
+* [SN 0360 - Listener Feedback #147](../sources/sn-0360.md)
+* [SN 0361 - Paul Vixie & DNS Changer](../sources/sn-0361.md)
+* [SN 0363 - Ali Baba's Cave ... and Zero-Knowledge Interactive Proofs](../sources/sn-0363.md)
+* [SN 0379 - Listener Feedback #155](../sources/sn-0379.md)
+* [SN 0386 - Disconnect WidgetJacking](../sources/sn-0386.md)
+* [SN 0389 - Listener Feedback #160](../sources/sn-0389.md)
+* [SN 0392 - The Internet Underworld](../sources/sn-0392.md)
+* [SN 0397 - Listener Feedback #164](../sources/sn-0397.md)
+* [SN 0398 - Distributed Hash Tables](../sources/sn-0398.md)
+* [SN 0399 - Listener Feedback #165](../sources/sn-0399.md)
 
 # Citations
 
@@ -320,3 +416,35 @@ GPT-6 Cyber found 81 new high-severity Firefox vulnerabilities despite earlier A
 [106] [SN 1095 - AI-Driven Expertise Loss](../sources/sn-1095.md)
 [107] [SN 1099 - An Alien Mind](../sources/sn-1099.md)
 [108] [SN 1104 - The Hole in OpenSSH](../sources/sn-1104.md)
+[109] [SN 0301 - Going Random, Part 2 of 2](../sources/sn-0301.md)
+[110] [SN 0303 - Password Haystacks](../sources/sn-0303.md)
+[111] [SN 0306 - Listener Feedback #120](../sources/sn-0306.md)
+[112] [SN 0307 - The Future of Identity](../sources/sn-0307.md)
+[113] [SN 0314 - Listener Feedback #124](../sources/sn-0314.md)
+[114] [SN 0316 - Listener Feedback #125](../sources/sn-0316.md)
+[115] [SN 0323 - TCP Pt. 2 - Attacking TCP](../sources/sn-0323.md)
+[116] [SN 0325 - TCP Pt. 3 - Necessary Refinements](../sources/sn-0325.md)
+[117] [SN 0327 - Internet Privacy Update](../sources/sn-0327.md)
+[118] [SN 0328 - Listener Feedback #131](../sources/sn-0328.md)
+[119] [SN 0332 - Listener Feedback #133](../sources/sn-0332.md)
+[120] [SN 0333 - Holiday Science Fiction Special Edition](../sources/sn-0333.md)
+[121] [SN 0334 - Listener Feedback #134](../sources/sn-0334.md)
+[122] [SN 0343 - HTTP & SPDY](../sources/sn-0343.md)
+[123] [SN 0345 - Buffer Bloat](../sources/sn-0345.md)
+[124] [SN 0347 - iOS Password Mis-Managers](../sources/sn-0347.md)
+[125] [SN 0350 - Q&A #142 / Cloud Security](../sources/sn-0350.md)
+[126] [SN 0351 - Three Hybrid Cloud Solutions](../sources/sn-0351.md)
+[127] [SN 0352 - Listener Feedback #143](../sources/sn-0352.md)
+[128] [SN 0354 - Listener Feedback #144](../sources/sn-0354.md)
+[129] [SN 0357 - Flame On!](../sources/sn-0357.md)
+[130] [SN 0358 - Listener Feedback #146](../sources/sn-0358.md)
+[131] [SN 0360 - Listener Feedback #147](../sources/sn-0360.md)
+[132] [SN 0361 - Paul Vixie & DNS Changer](../sources/sn-0361.md)
+[133] [SN 0363 - Ali Baba's Cave ... and Zero-Knowledge Interactive Proofs](../sources/sn-0363.md)
+[134] [SN 0379 - Listener Feedback #155](../sources/sn-0379.md)
+[135] [SN 0386 - Disconnect WidgetJacking](../sources/sn-0386.md)
+[136] [SN 0389 - Listener Feedback #160](../sources/sn-0389.md)
+[137] [SN 0392 - The Internet Underworld](../sources/sn-0392.md)
+[138] [SN 0397 - Listener Feedback #164](../sources/sn-0397.md)
+[139] [SN 0398 - Distributed Hash Tables](../sources/sn-0398.md)
+[140] [SN 0399 - Listener Feedback #165](../sources/sn-0399.md)
