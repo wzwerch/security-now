@@ -1,0 +1,277 @@
+{
+  "defaultProvider": "gemini",
+  "features": {
+    "chat": {
+      "provider": "gemini",
+      "model": ""
+    },
+    "summary": {
+      "provider": "gemini",
+      "model": ""
+    },
+    "completions": {
+      "provider": "gemini",
+      "model": ""
+    },
+    "rewrite": {
+      "provider": "gemini",
+      "model": ""
+    },
+    "webSearch": {
+      "provider": "gemini",
+      "model": ""
+    },
+    "deepResearch": {
+      "provider": "gemini",
+      "model": ""
+    },
+    "rag": {
+      "provider": "gemini",
+      "model": ""
+    },
+    "imageGen": {
+      "provider": "gemini",
+      "model": ""
+    }
+  },
+  "providerModelMemory": {},
+  "ollamaBaseUrl": "http://localhost:11434",
+  "ollamaApiKeySecretName": "",
+  "customBaseUrl": "",
+  "apiKeySecretName": "gemini",
+  "openaiBaseUrl": "https://api.openai.com/v1",
+  "openaiApiKeySecretName": "",
+  "anthropicApiKeySecretName": "",
+  "openrouterApiKeySecretName": "",
+  "summaryFrontmatterKey": "summary",
+  "userName": "User",
+  "chatHistory": false,
+  "historyFolder": "gemini-scribe",
+  "debugMode": false,
+  "fileLogging": false,
+  "stopOnToolError": true,
+  "toolPolicy": {
+    "activePreset": "cautious",
+    "toolPermissions": {}
+  },
+  "lastSeenVersion": "4.15.0",
+  "ragIndexing": {
+    "enabled": false,
+    "fileSearchStoreName": null,
+    "excludeFolders": [],
+    "autoSync": true,
+    "includeAttachments": false
+  },
+  "mcpServers": [],
+  "contextCompactionThreshold": 20,
+  "showTokenUsage": false,
+  "alwaysShowDiffView": false,
+  "logToolExecution": true,
+  "autoRunCatchUp": false,
+  "hooksEnabled": false,
+  "settingsSchemaVersion": 2,
+  "remoteModelCache": {
+    "models": [
+      {
+        "value": "gemini-flash-latest",
+        "label": "Gemini Flash Latest",
+        "provider": "gemini",
+        "maxTemperature": 2,
+        "contextWindow": 1048576,
+        "defaultForRoles": [
+          "chat",
+          "summary",
+          "rewrite"
+        ]
+      },
+      {
+        "value": "gemini-flash-lite-latest",
+        "label": "Gemini Flash-Lite Latest",
+        "provider": "gemini",
+        "maxTemperature": 2,
+        "contextWindow": 1048576,
+        "defaultForRoles": [
+          "completions"
+        ]
+      },
+      {
+        "value": "gemini-pro-latest",
+        "label": "Gemini Pro Latest",
+        "provider": "gemini",
+        "maxTemperature": 2,
+        "contextWindow": 1048576
+      },
+      {
+        "value": "gemini-2.5-flash",
+        "label": "Gemini 2.5 Flash",
+        "provider": "gemini",
+        "maxTemperature": 2,
+        "contextWindow": 1048576
+      },
+      {
+        "value": "gemini-2.5-pro",
+        "label": "Gemini 2.5 Pro",
+        "provider": "gemini",
+        "maxTemperature": 2,
+        "contextWindow": 1048576
+      },
+      {
+        "value": "gemma-4-26b-a4b-it",
+        "label": "Gemma 4 26B A4B IT",
+        "provider": "gemini",
+        "maxTemperature": 2,
+        "contextWindow": 262144
+      },
+      {
+        "value": "gemma-4-31b-it",
+        "label": "Gemma 4 31B IT",
+        "provider": "gemini",
+        "maxTemperature": 2,
+        "contextWindow": 262144
+      },
+      {
+        "value": "gemini-2.5-flash-lite",
+        "label": "Gemini 2.5 Flash-Lite",
+        "provider": "gemini",
+        "maxTemperature": 2,
+        "contextWindow": 1048576
+      },
+      {
+        "value": "gemini-2.5-flash-image",
+        "label": "Nano Banana",
+        "provider": "gemini",
+        "maxTemperature": 1,
+        "supportsImageGeneration": true,
+        "contextWindow": 32768,
+        "defaultForRoles": [
+          "image"
+        ]
+      },
+      {
+        "value": "gemini-3-flash-preview",
+        "label": "Gemini 3 Flash Preview",
+        "provider": "gemini",
+        "maxTemperature": 2,
+        "contextWindow": 1048576
+      },
+      {
+        "value": "gemini-3.1-pro-preview",
+        "label": "Gemini 3.1 Pro Preview",
+        "provider": "gemini",
+        "maxTemperature": 2,
+        "contextWindow": 1048576
+      },
+      {
+        "value": "gemini-3.1-pro-preview-customtools",
+        "label": "Gemini 3.1 Pro Preview Custom Tools",
+        "provider": "gemini",
+        "maxTemperature": 2,
+        "contextWindow": 1048576
+      },
+      {
+        "value": "gemini-3.1-flash-lite",
+        "label": "Gemini 3.1 Flash Lite",
+        "provider": "gemini",
+        "maxTemperature": 2,
+        "contextWindow": 1048576
+      },
+      {
+        "value": "gemini-3-pro-image",
+        "label": "Nano Banana Pro",
+        "provider": "gemini",
+        "maxTemperature": 1,
+        "supportsImageGeneration": true,
+        "contextWindow": 131072
+      },
+      {
+        "value": "gemini-3.1-flash-image",
+        "label": "Nano Banana 2",
+        "provider": "gemini",
+        "maxTemperature": 1,
+        "supportsImageGeneration": true,
+        "contextWindow": 65536
+      },
+      {
+        "value": "gemini-3.1-flash-lite-image",
+        "label": "Nano Banana 2 Lite",
+        "provider": "gemini",
+        "maxTemperature": 1,
+        "supportsImageGeneration": true,
+        "contextWindow": 65536
+      },
+      {
+        "value": "gemini-nano-banana-2.1",
+        "label": "Nano Banana 2.1",
+        "provider": "gemini",
+        "maxTemperature": 1,
+        "supportsImageGeneration": true,
+        "contextWindow": 65536
+      },
+      {
+        "value": "gemini-3.5-flash",
+        "label": "Gemini 3.5 Flash",
+        "provider": "gemini",
+        "maxTemperature": 2,
+        "contextWindow": 1048576
+      },
+      {
+        "value": "gemini-3.5-flash-lite",
+        "label": "Gemini 3.5 Flash Lite",
+        "provider": "gemini",
+        "maxTemperature": 2,
+        "contextWindow": 1048576
+      },
+      {
+        "value": "gemini-3.6-flash",
+        "label": "Gemini 3.6 Flash",
+        "provider": "gemini",
+        "maxTemperature": 2,
+        "contextWindow": 1048576
+      },
+      {
+        "value": "gemini-3.7-flash",
+        "label": "Gemini 3.7 Flash",
+        "provider": "gemini",
+        "maxTemperature": 2,
+        "contextWindow": 1048576
+      },
+      {
+        "value": "gemini-3.8-flash",
+        "label": "Gemini 3.8 Flash",
+        "provider": "gemini",
+        "maxTemperature": 2,
+        "contextWindow": 1048576
+      },
+      {
+        "value": "gemini-4-argon",
+        "label": "Gemini 4 Argon",
+        "provider": "gemini",
+        "maxTemperature": 2,
+        "contextWindow": 1048576
+      },
+      {
+        "value": "gemini-4-carbon",
+        "label": "Gemini 4 Carbon",
+        "provider": "gemini",
+        "maxTemperature": 2,
+        "contextWindow": 1048576
+      },
+      {
+        "value": "gemini-4-hydrogen",
+        "label": "Gemini 4 Hydrogen",
+        "provider": "gemini",
+        "maxTemperature": 2,
+        "contextWindow": 1048576
+      },
+      {
+        "value": "gemini-4-neon",
+        "label": "Gemini 4 Neon",
+        "provider": "gemini",
+        "maxTemperature": 2,
+        "contextWindow": 1048576
+      }
+    ],
+    "timestamp": 1795963989205,
+    "endpoint": "https://generativelanguage.googleapis.com#ecdabed3"
+  }
+}
